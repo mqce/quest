@@ -10180,5 +10180,270 @@
         "poster": "media/candidates/needle-in-a-haystack-varvara-mar/01.jpg"
       }
     ]
+  },
+  {
+    "id": "cant-help-myself-sun-yuan-peng-yu",
+    "title": "Can't Help Myself（自分を抑えられない）",
+    "artist": "Sun Yuan & Peng Yu（孫原＆彭禹）",
+    "year": 2016,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.guggenheim.org/artwork/34812",
+    "sourceSite": "Solomon R. Guggenheim Museum（コレクション）",
+    "summary": "透明なアクリルの囲いの中で、黒く塗られたKUKA製の産業用ロボットアーム（KR180）が、床からじわじわと広がっていく血のような赤い粘性液体を、先端のショベルとスクイージーで延々と中心へかき集め続けるロボティック・インスタレーション。天井のCognex画像認識カメラが液体の位置を検出し、液体が外へ漏れ出すほどロボットの動きはせわしなくなり、合間には踊るような・観客に見せつけるようなジェスチャーも行う。国境・領域の監視や暴力、終わりのない管理労働を想起させる作品で、グッゲンハイム美術館の委嘱により2016年に制作。2019年ヴェネツィア・ビエンナーレ本展（May You Live in Interesting Times）でも展示され、世界的に話題となった。",
+    "tags": [
+      "ロボットアーム",
+      "産業用ロボット",
+      "KUKA",
+      "画像認識",
+      "カメラ",
+      "液体",
+      "中国"
+    ],
+    "thumbnail": "media/candidates/cant-help-myself-sun-yuan-peng-yu/01.jpg",
+    "addedDate": "2026-11-29",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/cant-help-myself-sun-yuan-peng-yu/01.jpg",
+        "origin": "https://www.guggenheim.org/wp-content/uploads/2016/10/art-sun-yuan-peng-yu-cant-help-myself-2016.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cant-help-myself-sun-yuan-peng-yu/02.jpg",
+        "origin": "https://www.guggenheim.org/wp-content/uploads/2019/10/sun_yuan_peng_yu_cant_help_myself_view_2-1024x756.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cant-help-myself-sun-yuan-peng-yu/03.jpg",
+        "origin": "https://www.guggenheim.org/wp-content/uploads/2019/10/sun_yuan_peng_yu_cant_help_myself_view_3-1024x683.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cant-help-myself-sun-yuan-peng-yu/04.jpg",
+        "origin": "https://www.guggenheim.org/wp-content/uploads/2019/10/sun_yuan_peng_yu_cant_help_myself_view_4-1024x683.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cant-help-myself-sun-yuan-peng-yu/05.jpg",
+        "origin": "https://www.inexhibit.com/wp-content/uploads/2019/05/Sun-Yuan-Peng-Yu-Cant-help-myself-robotic-arm-58th-Venice-Art-Biennale-2019-Inexhibit-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cant-help-myself-sun-yuan-peng-yu/06.jpg",
+        "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Can%27t_Help_Myself_Robot_02.jpg/1280px-Can%27t_Help_Myself_Robot_02.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/jRjrI42WsH4",
+        "poster": "media/candidates/cant-help-myself-sun-yuan-peng-yu/01.jpg"
+      }
+    ]
+  },
+  {
+    "id": "hysterical-machines-bill-vorn",
+    "title": "Hysterical Machines（ヒステリカル・マシーンズ）",
+    "artist": "Bill Vorn（ビル・ヴォーン）",
+    "year": 2006,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://billvorn.concordia.ca/robography/hysterical.html",
+    "sourceSite": "Bill Vorn（作家サイト／Concordia University）",
+    "summary": "球状の胴体からアルミパイプ製の8本の腕を伸ばした、クモや甲殻類のような機械が天井から吊られ、暗闇とスモーク、照明の中で観客の接近に反応して痙攣するように腕を振り回すインタラクティブ・ロボット・インスタレーション。腕は空気圧バルブとシリンダーで駆動され、焦電型赤外線センサーで来場者の存在を検知、受け取る刺激の量に応じて反射的な「神経系」のように振る舞う。機能する機械にあえて機能不全・不条理・逸脱した振る舞いをさせる「人工的な行動の美学」研究の一環で、モントリオールのロボット・アーティスト、ビル・ヴォーンの代表作。試作機Prehysterical Machine（2002）を経て最大11台の群れとして展示され、巨大版Mega Hysterical Machineも制作された。",
+    "tags": [
+      "ロボット",
+      "空気圧",
+      "センサー",
+      "照明",
+      "インタラクティブ",
+      "人工生命",
+      "カナダ"
+    ],
+    "thumbnail": "media/candidates/hysterical-machines-bill-vorn/01.jpg",
+    "addedDate": "2026-11-29",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/hysterical-machines-bill-vorn/01.jpg",
+        "origin": "https://billvorn.concordia.ca/robography/images/downloads/Hysterical01.tif.zip"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hysterical-machines-bill-vorn/02.jpg",
+        "origin": "https://billvorn.concordia.ca/robography/images/downloads/Hysterical02.tif.zip"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hysterical-machines-bill-vorn/03.jpg",
+        "origin": "https://billvorn.concordia.ca/robography/images/downloads/Hysterical03.tif.zip"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hysterical-machines-bill-vorn/04.jpg",
+        "origin": "https://billvorn.concordia.ca/robography/images/downloads/Hysterical04.tif.zip"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hysterical-machines-bill-vorn/05.jpg",
+        "origin": "https://billvorn.concordia.ca/robography/images/downloads/Hysterical05.tif.zip"
+      }
+    ]
+  },
+  {
+    "id": "eighty-eight-2-nils-voelker",
+    "title": "Eighty Eight #2",
+    "artist": "Nils Völker（ニルス・フェルカー）",
+    "year": 2013,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.designboom.com/art/inflatable-garbage-bag-installation-by-nils-volker/",
+    "sourceSite": "designboom",
+    "summary": "壁から床へと格子状に並べた黒いゴミ袋が、一つずつ膨らんではしぼみ、波のようなアニメーションを空間に描き出すキネティック・インスタレーション。各袋は固定されたまま動かないが、袋ごとに取り付けた冷却ファンを自作の電子回路（マイコン制御）で順番に駆動して吸排気を切り替えることで、表面から形が浮かび上がっては消え、まるで生き物の群れが呼吸しているように見える。ベルリンを拠点に「ありふれた素材×電子制御」で動く作品を作るメディアアーティスト、ニルス・フェルカーが、ゴミ袋をテーマにしたローザンヌのmudac（現代デザイン・応用美術館）の展覧会「Coup de sac!」（2013年6〜10月）のためにサイトスペシフィックに制作した『Eighty Eight』の続編。サイズ約6.5×2.7×2m。",
+    "tags": [
+      "ファン",
+      "マイコン",
+      "電子回路",
+      "インフレータブル",
+      "ゴミ袋",
+      "キネティック",
+      "ドイツ"
+    ],
+    "thumbnail": "media/candidates/eighty-eight-2-nils-voelker/01.jpg",
+    "addedDate": "2026-11-29",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/eighty-eight-2-nils-voelker/01.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2013/06/nils-voelker-eighty-eight-designboom01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/eighty-eight-2-nils-voelker/02.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2013/06/nils-voelker-eighty-eight-designboom02.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/eighty-eight-2-nils-voelker/03.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2013/06/nils-voelker-eighty-eight-designboom03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/eighty-eight-2-nils-voelker/04.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2013/06/nils-voelker-eighty-eight-designboom04.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/eighty-eight-2-nils-voelker/05.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2013/06/nils-voelker-eighty-eight-designboom05.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mimus-madeline-gannon",
+    "title": "Mimus（ミムス）— 好奇心をもつ産業用ロボット",
+    "artist": "Madeline Gannon（マデリン・ギャノン）／ATONATON",
+    "year": 2016,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://atonaton.com/mimus",
+    "sourceSite": "ATONATON（作家スタジオ）",
+    "summary": "全長数メートルのABB製産業用ロボット（IRB 6700）を「周囲の世界に好奇心をもつ生き物」に変えたインタラクティブ・インスタレーション。あらかじめ決められた動作は一切なく、ガラスの囲いの天井に埋め込んだ8台の深度センサーで周囲の来場者を同時に追跡し、興味を引いた人がいると近寄ってきて後をついて回る。じっとしていると飽きて別の人を探しに行き、遠くの人には熊のように見下ろし、近づくと子犬のように下から覗き込むなど、姿勢で感情を表現する。openFrameworksによる点群トラッキング、行動シミュレーション、ロボット制御の3層の自作ソフトで動く。ロンドンのデザイン・ミュージアム新館の開館展「Fear and Love」（2016〜17年）のために委嘱され、現在はワルシャワのコペルニクス科学センターに常設されている。",
+    "tags": [
+      "ロボットアーム",
+      "産業用ロボット",
+      "ABB",
+      "深度センサー",
+      "openFrameworks",
+      "インタラクティブ",
+      "アメリカ"
+    ],
+    "thumbnail": "media/candidates/mimus-madeline-gannon/01.jpg",
+    "addedDate": "2026-11-29",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/mimus-madeline-gannon/01.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5758289d27d4bdf581e1c031/1481666675846-QL3Q77MX64T19U8TFNPY/mimus_luke-hayes-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mimus-madeline-gannon/02.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5758289d27d4bdf581e1c031/1481666792246-2Z62GY6AATU069PU8HJ6/mimus_luke-hayes-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mimus-madeline-gannon/03.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5758289d27d4bdf581e1c031/1481668331826-J0AUDR0X7MIBQV5TK38P/charlie-longexposure-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mimus-madeline-gannon/04.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5758289d27d4bdf581e1c031/1479334119040-SWD3Q94DZWQC80CZRF4H/image-asset.png"
+      }
+    ]
+  },
+  {
+    "id": "bit-fall-julius-popp",
+    "title": "bit.fall（ビット・フォール）",
+    "artist": "Julius Popp（ユリウス・ポップ）",
+    "year": 2001,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.illuminateproductions.co.uk/bitfall",
+    "sourceSite": "Illuminate Productions（ロンドン）／Ludwig Museum",
+    "summary": "横一列に並んだ多数のノズルから、電磁バルブで制御された水滴を一斉に落とし、落下する一瞬だけ空中に文字を浮かび上がらせる「水のディスプレイ」。表示される言葉は、統計ベースのプログラムがインターネットのニュースサイトからリアルタイムに抽出した流行語で、水滴が地面に落ちる頃には文字はもう崩れ始めている。流れ落ちた水はポンプで再びバルブへ戻る閉じた循環系になっており、絶え間なく押し寄せては消えていく情報の洪水を体感させる。ドイツの作家ユリウス・ポップが2001年に8本のノズルから始めたシリーズで、2010年のテート・モダン前、2012年ロンドン五輪パークの45m版などを経て、2016年からはロンドン・カナリーワーフのDLR高架下に10m版が常設され冬の夜に稼働している。",
+    "tags": [
+      "電磁バルブ",
+      "水",
+      "ポンプ",
+      "ニュースフィード",
+      "タイポグラフィ",
+      "パブリックアート",
+      "ドイツ"
+    ],
+    "thumbnail": "media/candidates/bit-fall-julius-popp/01.jpg",
+    "addedDate": "2026-11-29",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/01.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1542207504895-4ANLVPTCHSQ0KR8J7MSK/bitfall7.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/02.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1542207522130-O8G0EWR507K91KSTSRLP/bitfall5.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/03.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1542207536542-4ONWTLXNGGX382H86A09/bitfall6.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/04.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1546551897822-YS3L9Z1BCVLA2UDXVN66/bitfall.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/05.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1558441677078-5E7H1G3HTW1H12Z16904/Bitfall2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/06.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1558441680518-6UP774ZKUUD7XL1AXAYM/Bitfall1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/07.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1558441681321-FUWTHHOP58LEQ72V9A9R/Bitfall3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bit-fall-julius-popp/08.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1558441683825-JQAKSN276BGL5R8O304U/Bitfall4.jpg"
+      }
+    ]
   }
 ]
