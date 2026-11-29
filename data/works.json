@@ -10445,5 +10445,283 @@
         "origin": "https://images.squarespace-cdn.com/content/v1/5a03220be9bfdf7715c5e8c1/1558441683825-JQAKSN276BGL5R8O304U/Bitfall4.jpg"
       }
     ]
+  },
+  {
+    "id": "murmuring-minds-drift",
+    "title": "Murmuring Minds（マーマリング・マインズ）",
+    "artist": "DRIFT（Lonneke Gordijn & Ralph Nauta／ロネケ・ゴルダイン＆ラルフ・ナウタ）",
+    "year": 2024,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://studiodrift.com/work/murmuring-minds",
+    "sourceSite": "Studio DRIFT（作家公式）／designboom／Colossal",
+    "summary": "床の上を自律的に走り回る60個の黒い直方体ブロックが、鳥や魚、ハチの群れの知性を手本にしたアルゴリズムで「群れ」として振る舞うインタラクティブ・パフォーマンス・インスタレーション。ブロックは来場者の位置と動きに反応し、後をついて来たり、一斉に逃げ散ったり、渦を巻いたり、整列したりする。DRIFTは群れの振る舞いを「リーダー」「ハンター」「ヴォルテックス（渦）」「マシン」の4タイプに分けてプログラムしており、一人ひとりの選択や動きがブロック全体の構成を目に見えて変えていく。人が集団の中でどう意思決定し、リーダーシップや支配がどう生まれるかを体感させる作品。2024年にLUMA Arles（フランス）の展覧会「Living Landscape」で初公開され、2026年12月のArt Basel Miami Beach「Zero 10」で30台版が米国初公開される。",
+    "tags": [
+      "自律移動ロボット",
+      "群ロボット",
+      "スウォーム・アルゴリズム",
+      "トラッキング",
+      "インタラクティブ",
+      "パフォーマンス",
+      "オランダ"
+    ],
+    "thumbnail": "media/candidates/murmuring-minds-drift/05.jpg",
+    "addedDate": "2026-11-30",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/murmuring-minds-drift/01.jpg",
+        "origin": "https://static.designboom.com/wp-content/uploads/2024/09/murmuring-minds-drift-designboom-07.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/murmuring-minds-drift/02.jpg",
+        "origin": "https://static.designboom.com/wp-content/uploads/2024/09/murmuring-minds-drift-designboom-06.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/murmuring-minds-drift/03.jpg",
+        "origin": "https://static.designboom.com/wp-content/uploads/2024/09/murmuring-minds-drift-designboom-03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/murmuring-minds-drift/04.jpg",
+        "origin": "https://static.designboom.com/wp-content/uploads/2024/09/murmuring-minds-drift-designboom-05.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/murmuring-minds-drift/05.jpg",
+        "origin": "https://www.thisiscolossal.com/wp-content/uploads/2024/09/drift-1.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kinetic-rain-artcom",
+    "title": "Kinetic Rain（キネティック・レイン）",
+    "artist": "ART+COM Studios（アート・プラス・コム）",
+    "year": 2012,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://artcom.de/en?project=kinetic-rain",
+    "sourceSite": "ART+COM Studios（作家公式）／Changi Airport",
+    "summary": "シンガポール・チャンギ空港第1ターミナル出発ホールの吹き抜けに常設された、世界最大級のキネティック彫刻。2基のエスカレーターの上空に左右対称の2つのユニットが吊られ、各608個、計1,216個の銅めっきアルミの「雨粒」が、それぞれ細いスチールワイヤーで1台ずつのコンピュータ制御の高精度モーターにつながっている。モーターが雨粒を一つずつ上下させることで、2つの群れは15分のシークエンスの中で抽象的な波から飛行機、熱気球、凧、龍など16の形へと滑らかに変化し、ときに同期し、ときに鏡像になって互いを追いかける。全体は75㎡超・高さ7.3mにおよび、下・上・横のどこから見るかで見え方が大きく変わる。ベルリンのART+COMが20か月かけて開発し、製作・設置はMKT（オルヒング）が担当した。",
+    "tags": [
+      "ステッピングモーター",
+      "コンピュータ制御",
+      "ワイヤー昇降",
+      "1216個の雨粒",
+      "パブリックアート",
+      "空港",
+      "ドイツ",
+      "シンガポール"
+    ],
+    "thumbnail": "media/candidates/kinetic-rain-artcom/02.jpg",
+    "addedDate": "2026-11-30",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-rain-artcom/01.jpg",
+        "origin": "https://artcom.de/wp-content/uploads/2015/03/2012_kinetic_rain_01-1360x595.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-rain-artcom/02.jpg",
+        "origin": "https://artcom.de/wp-content/uploads/2015/02/2012_kinetic_rain_02-1360x765.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-rain-artcom/03.jpg",
+        "origin": "https://artcom.de/wp-content/uploads/2015/02/2012_kinetic_rain_03-1360x765.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-rain-artcom/04.jpg",
+        "origin": "https://artcom.de/wp-content/uploads/2015/02/2012_kinetic_rain_04-1360x765.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-rain-artcom/05.jpg",
+        "origin": "https://artcom.de/wp-content/uploads/2015/02/2012_kinetic_rain_05-1360x765.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-rain-artcom/06.jpg",
+        "origin": "https://artcom.de/wp-content/uploads/2015/02/2012_kinetic_rain_06-1360x765.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-rain-artcom/07.jpg",
+        "origin": "https://artcom.de/wp-content/uploads/2015/02/2012_kinetic_rain_07-1360x765.jpg"
+      }
+    ]
+  },
+  {
+    "id": "nebula-reuben-margolin",
+    "title": "Nebula（ネビュラ）",
+    "artist": "Reuben Margolin（ルーベン・マーゴリン）",
+    "year": 2010,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.reubenmargolin.com/waves/nebula/",
+    "sourceSite": "Reuben Margolin（作家公式）／Gizmo Art Production",
+    "summary": "ダラスのヒルトン・アナトール・ホテルのアトリウムに吊られた、長さ約27m（90フィート）の巨大な波のキネティック彫刻。14,064個の琥珀色の自転車用リフレクターと陽極酸化アルミの部品で作られた「結晶」が多層の六角形パターンに並び、全体がゆっくりとうねる雲や星雲のように波打つ。動力はたった1台の電動モーターで、その回転が機構から放射状に広がり、約16kmの航空機用ケーブルと1,780個のプーリーを通じて445本の吊りケーブルに伝わり、2つの正弦波を重ねた複雑な波形を生み出す。昼は天窓からの自然光を、夜は照明を受けてきらめく。波の数学的表現を機械で物理化してきた米カリフォルニアのキネティック・アーティスト、ルーベン・マーゴリンの代表作で、構造設計にはGizmo Art Productionが協力した。",
+    "tags": [
+      "電動モーター",
+      "プーリー",
+      "ケーブル機構",
+      "波",
+      "メカニカル",
+      "パブリックアート",
+      "アメリカ"
+    ],
+    "thumbnail": "media/candidates/nebula-reuben-margolin/01.jpg",
+    "addedDate": "2026-11-30",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/nebula-reuben-margolin/01.jpg",
+        "origin": "https://www.reubenmargolin.com/wp-content/uploads/2016/04/nebulaFront_2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/nebula-reuben-margolin/02.jpg",
+        "origin": "https://www.reubenmargolin.com/wp-content/uploads/2016/04/nebulaFront_3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/nebula-reuben-margolin/03.jpg",
+        "origin": "https://www.reubenmargolin.com/wp-content/uploads/2016/04/nebulaFront_4.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/nebula-reuben-margolin/04.jpg",
+        "origin": "https://www.reubenmargolin.com/wp-content/uploads/2016/04/nebulaFront_5.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/nebula-reuben-margolin/05.jpg",
+        "origin": "https://www.reubenmargolin.com/wp-content/uploads/2016/04/nebulaFront_6.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/nebula-reuben-margolin/06.jpg",
+        "origin": "https://www.reubenmargolin.com/wp-content/uploads/2016/04/nebulaFront_7.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/nebula-reuben-margolin/07.jpg",
+        "origin": "https://gizmosf.com/wp-content/uploads/2017/06/Nebula-sculpture.jpg"
+      }
+    ]
+  },
+  {
+    "id": "chroma-v-yunchul-kim",
+    "title": "Chroma V（クロマ V）",
+    "artist": "Yunchul Kim（김윤철／キム・ユンチョル）",
+    "year": 2022,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://yunchulkim.net/work/chroma-v",
+    "sourceSite": "Yunchul Kim（作家公式）／STIRworld／ARKO（韓国館）",
+    "summary": "第59回ヴェネチア・ビエンナーレ（2022）韓国館の個展「Gyre」の中心に据えられた、全長約50mの蛇のようなキネティック彫刻。重力と衝突のアルゴリズムで生成した「結び目」の曲線をパラメトリックな構造に変換し、魚の鱗のような382個のセルを連ねている。各セルにはモーターとマイコン制御のキネティック装置が1つずつ組み込まれ、作家のスタジオが開発した透明な積層ポリマーを曲げることで、光の干渉による虹色のスペクトルや模様が呼吸するように明滅する。同じ展示室の《Argos – The Swollen Suns》が宇宙線由来のミューオン粒子を検出すると信号が送られ、Chroma Vが脈動し始めるという、作品群全体が一つの神経系のようにつながった構成になっている。デカルトの「充満（プレヌム）」や自らの尾を噛むウロボロス、結び目理論に着想を得た作品。",
+    "tags": [
+      "モーター",
+      "マイコン",
+      "LED",
+      "積層ポリマー",
+      "構造色",
+      "ミューオン検出",
+      "ヴェネチア・ビエンナーレ",
+      "韓国"
+    ],
+    "thumbnail": "media/candidates/chroma-v-yunchul-kim/01.jpg",
+    "addedDate": "2026-11-30",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/chroma-v-yunchul-kim/01.jpg",
+        "origin": "https://yunchulkim.net/w/wp-content/uploads/2022/07/Yunchul-Kim-Chroma-V.-Korean-Pavilion-2022.-Courtesy-of-the-artist.-Photo-by-Roman-Ma%CC%88rz.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/chroma-v-yunchul-kim/02.jpg",
+        "origin": "https://yunchulkim.net/w/wp-content/uploads/2022/07/Yunchul-Kim-Chroma-V.-Korean-Pavilion-2022.-Courtesy-of-the-artist.-Photo-by-Roman-Ma%CC%88rz-4.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/chroma-v-yunchul-kim/03.jpg",
+        "origin": "https://yunchulkim.net/w/wp-content/uploads/2022/07/Yunchul-Kim-Chroma-V.-Korean-Pavilion-2022.-Courtesy-of-the-artist.-Photo-by-Roman-Ma%CC%88rz3.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/chroma-v-yunchul-kim/04.jpg",
+        "origin": "https://www.stirworld.com/images/see/3631_YunchulKim_6.jpg"
+      }
+    ]
+  },
+  {
+    "id": "on-air-van-haaften-montanaro-willis",
+    "title": "ON AIR（オン・エア）",
+    "artist": "Peter van Haaften、Michael Montanaro、Garnet Willis（ピーター・ヴァン・ハーフテン／マイケル・モンタナロ／ガーネット・ウィリス）",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://ars.electronica.art/panic/en/view/on-air-22138ddb450c814fb7facc5870dfe697",
+    "sourceSite": "Ars Electronica Festival 2025／Lumen Prize 2026／Fisheye Immersive",
+    "summary": "来場者の声を光に変える、錬金術の装置のようなキネティック・サウンド・インスタレーション。観客が2本のフレンチホルンのベルに向かって話すと、声は装置に「吸い込まれ」、膨らんでいくラテックスの風船の中に溜め込まれて、言葉同士がぶつかり合い断片化・再結合したサウンドスケープとなる。圧力が限界に達するとバルブが開き、声は鏡面仕上げのスチール製コルネットを通って弾性膜へ送られ、機械的な摩擦によって「発光」する。膜の奥でアイリス（絞り）が開き、光はレンズと鏡の列へ放たれ、最後はそれぞれRaspberry PiとSuperColliderで自ら演奏する5台の「歌う鏡」が光と音を反射し合う、約5分の合唱へと展開する。モントリオールの3人による作品で、メカトロニクスと彫刻はウィリスが担当。2025年Prix Ars Electronica（デジタル音楽＆サウンドアート部門）栄誉賞、Lumen Prize 2026ファイナリスト。Ars Electronica 2025、Biennale Némo（パリ）、Zero1（ラ・ロシェル）などで展示された。",
+    "tags": [
+      "メカトロニクス",
+      "Raspberry Pi",
+      "SuperCollider",
+      "声",
+      "鏡",
+      "レンズ",
+      "サウンドアート",
+      "カナダ"
+    ],
+    "thumbnail": "media/candidates/on-air-van-haaften-montanaro-willis/02.jpg",
+    "addedDate": "2026-11-30",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/01.jpg",
+        "origin": "https://ars.electronica.art/panic/files/2025/09/vog_5661_1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/02.jpg",
+        "origin": "https://fisheyeimmersive.com/wp-content/uploads/sites/2/2025/12/petercolour-arselectronica2025-on-air-by-andreas-kolb-1608.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/03.jpg",
+        "origin": "https://ars.electronica.art/panic/files/2025/08/g_2_01_lens_array_photo_by_jonathan_goulet.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/04.jpg",
+        "origin": "https://fisheyeimmersive.com/wp-content/uploads/sites/2/2025/12/05-membrane.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/05.jpg",
+        "origin": "https://fisheyeimmersive.com/wp-content/uploads/sites/2/2025/12/11-iris.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/06.jpg",
+        "origin": "https://fisheyeimmersive.com/wp-content/uploads/sites/2/2025/12/him50612-credit-martin-hieslmair.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/07.jpg",
+        "origin": "https://www.michaelmontanaro.com/uploads/1/5/2/0/15204262/01-horns.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/on-air-van-haaften-montanaro-willis/08.jpg",
+        "origin": "https://fisheyeimmersive.com/wp-content/uploads/sites/2/2025/12/09-mirrors.jpg"
+      }
+    ]
   }
 ]
