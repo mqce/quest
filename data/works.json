@@ -11013,5 +11013,285 @@
         "origin": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0399/usr/exhibitions/images/exhibitions/274/_s5a2220.jpg"
       }
     ]
+  },
+  {
+    "id": "follow-the-light-roll-ateliers",
+    "title": "Follow the Light（フォロー・ザ・ライト）",
+    "artist": "Roll Ateliers（Thiadmer van Galen, Jasper van Roden & Olav van Enkhuijzen／ロール・アトリエ）",
+    "year": 2022,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://lightart-collection.com/artworks/follow-the-light",
+    "sourceSite": "Light Art Collection／Amsterdam Light Festival／Roll Ateliers（作家サイト）／World of Winter",
+    "summary": "光る球が巨大な金属製のマーブルコース（玉転がし）を延々と巡り続けるキネティック・ライト・インスタレーション。光の球は高さ4mのリフトでゆっくりと持ち上げられ、頂上で放たれると、ループやカーブ、らせんを描くレールを駆け下りて再びリフトへ戻る。球の色は時間とともに変わり、レールに映る光の軌跡が混ざり合う。舞台装置の工房を営むThiadmer van GalenとJasper van Roden、電気工学と照明デザインを独学で身につけたOlav van Enkhuijzenのオランダの3人組による作品。Amsterdam Light Festival第11回（2022〜23年、エントレポットドック運河沿い）で初公開され、その後Light Art Collectionの巡回作品として、Bright Brussels 2025やフェス「Down the Rabbit Hole 2025」、米グランドラピッズの「World of Winter」などで展示されている。",
+    "tags": [
+      "モーター",
+      "リフト",
+      "LED",
+      "マーブルマシン",
+      "ライトアート",
+      "光のフェスティバル",
+      "オランダ"
+    ],
+    "thumbnail": "media/candidates/follow-the-light-roll-ateliers/01.jpg",
+    "addedDate": "2026-12-02",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/follow-the-light-roll-ateliers/01.jpg",
+        "origin": "https://worldofwintergr.com/wp-content/uploads/2026/10/large-Follow-the-Light-Copyright-Janus-van-den-Eijnden-1-1536x1024.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/follow-the-light-roll-ateliers/02.jpg",
+        "origin": "https://lightart-collection.com/storage/dscf2651.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/follow-the-light-roll-ateliers/03.jpg",
+        "origin": "https://lightart-collection.com/storage/dscf2654.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/follow-the-light-roll-ateliers/04.jpg",
+        "origin": "https://rollateliers.com/wp-content/uploads/2025/06/20250212Bright-27-1536x1026.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/follow-the-light-roll-ateliers/05.jpg",
+        "origin": "https://rollateliers.com/wp-content/uploads/2025/06/Follow-2-1536x1024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/follow-the-light-roll-ateliers/06.jpg",
+        "origin": "https://rollateliers.com/wp-content/uploads/2025/07/dtrh2-1536x1024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/follow-the-light-roll-ateliers/07.jpg",
+        "origin": "https://amsterdamlightfestival.com/storage/artworks/December2022/Follow1.jpg"
+      }
+    ]
+  },
+  {
+    "id": "shouting-is-breathing-honore-do",
+    "title": "Shouting is breathing（in circumstances）",
+    "artist": "Honoré δ’O（オノレ・ドー）",
+    "year": 2006,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://collectie-in-het-park.middelheimmuseum.be/en/bewegingen/shoutingisbreathing",
+    "sourceSite": "Middelheim Museum（アントワープ）／Apollo Magazine「Four things to see: Kinetic art」",
+    "summary": "野外彫刻公園の芝生に立つ金属の柱の頂部に4台のモーターが取り付けられ、そこから放射状に張られた何本ものワイヤーが周囲の生きた木々の枝や葉につながっているキネティック・インスタレーション。モーターがときおりワイヤーを震わせると、その動きが梢まで伝わり、風ではなく機械によって木々がさわさわと揺れる。速さとタイミングは呼吸や思考のように変化し、ある木は静かに、別の木はせわしなく応じる。そこへ本物の風が吹くと、機械の動きと自然の揺れの見分けがつかなくなり、作品の作者の一部が天候へと移っていく。ベルギーの作家による作品で、アントワープのミデルハイム美術館の常設コレクション（「Motion」ゾーン）。2025年にはモーターの周波数制御器（インバーター）が更新され、2026年11月にはApollo誌のキネティックアート特集で取り上げられた。",
+    "tags": [
+      "モーター",
+      "ワイヤー",
+      "樹木",
+      "屋外彫刻",
+      "風",
+      "パブリックアート",
+      "ベルギー"
+    ],
+    "thumbnail": "media/candidates/shouting-is-breathing-honore-do/01.jpg",
+    "addedDate": "2026-12-02",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/shouting-is-breathing-honore-do/01.jpg",
+        "origin": "https://apollo-magazine.com/wp-content/uploads/2026/11/lead-kinetic-8_a.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/shouting-is-breathing-honore-do/02.jpg",
+        "origin": "https://dams.antwerpen.be/iiif/ZamrWfcYgYaoXGWSbXLkVTQI/full/1200,/0/default.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/shouting-is-breathing-honore-do/03.jpg",
+        "origin": "https://middelheimmuseum.be/sites/middelheimmuseum/files/styles/hero_banner/public/2025-09/2024_05_28_MuseumMiddelheim_Catalogus_Bewegingen-06749-mXkbbBDa8QbtcRdVNv1prrI7.jpg?h=ce8c067d&itok=dc28X7qW"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/shouting-is-breathing-honore-do/04.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Honor%C3%A9_d%27O%2C_Shouting_is_Breathing_01.jpg/1280px-Honor%C3%A9_d%27O%2C_Shouting_is_Breathing_01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/shouting-is-breathing-honore-do/05.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Honor%C3%A9_d%27O%2C_Shouting_is_Breathing_02.jpg/1280px-Honor%C3%A9_d%27O%2C_Shouting_is_Breathing_02.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/shouting-is-breathing-honore-do/06.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Honor%C3%A9_d%27O_-_Shouting_is_Breathing_-_2006_-_Middelheimmuseum.jpg/1280px-Honor%C3%A9_d%27O_-_Shouting_is_Breathing_-_2006_-_Middelheimmuseum.jpg"
+      }
+    ]
+  },
+  {
+    "id": "colloquy-of-mobiles-gordon-pask",
+    "title": "Colloquy of Mobiles（コロキー・オブ・モバイルズ）",
+    "artist": "Gordon Pask（ゴードン・パスク）／2018年再制作：Paul Pangaro & TJ McLeish",
+    "year": 1968,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://zkm.de/en/artworks/the-colloquy-of-mobiles",
+    "sourceSite": "ZKM（カールスルーエ）／Paul Pangaro「Design+Conversation」／colloquyofmobiles.com",
+    "summary": "天井から吊られた5体の人間大の「モバイル（可動体）」が、光と音で互いに“会話”するサイバネティック・インスタレーション。2体の「オス」は回転しながら光のビームを放ち、同じ“欲求”をもつ「メス」を探す。3体の「メス」は鏡を動かしてその光を反射し返し、うまく呼応すると音を鳴らして満足度が下がる――まるでカクテルパーティーの雑談か、奇妙な生き物の求愛儀式のように振る舞う。来場者も懐中電灯や鏡で会話に割り込める。イギリスのサイバネティシャンが1968年、ロンドンICAの伝説的な展覧会「Cybernetic Serendipity」のために制作し、機械同士が会話する最初期の作品とされる（メスの造形は舞台美術家Yolanda Sonnabend）。50周年の2018年にデトロイトのCollege for Creative Studiesで、サーボモーター9基、フォトセル11個、マイク5本、LED、Arduino Pro MiniとOpenCM 9.04で忠実に再制作され、2020年にポンピドゥー・センター「Neurones」展で展示、2021年からはZKMの所蔵品となっている。",
+    "tags": [
+      "サーボモーター",
+      "フォトセル",
+      "マイク",
+      "Arduino",
+      "サイバネティクス",
+      "名作",
+      "イギリス"
+    ],
+    "thumbnail": "media/candidates/colloquy-of-mobiles-gordon-pask/01.jpg",
+    "addedDate": "2026-12-02",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/01.jpg",
+        "origin": "https://i0.wp.com/pangaro.com/designconversation/wp-content/uploads/Colloquy-Pompidou-Galllery-shot-left-female-forward-cropped-IMG_2716-copy-scaled.jpg?resize=1024%2C628&ssl=1"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/02.jpg",
+        "origin": "https://zkm.de/system/files/field_media_image/2023/02/27/082649/zkm000192830.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/03.jpg",
+        "origin": "https://zkm.de/system/files/field_media_image/2023/02/27/082649/ZKM000176075.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/04.jpg",
+        "origin": "https://i0.wp.com/pangaro.com/designconversation/wp-content/uploads/Colloquy-ZKM-Gallery-toward-blue-wall-2000x1200-1.png?fit=1200%2C720&ssl=1"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/05.jpg",
+        "origin": "https://i0.wp.com/pangaro.com/designconversation/wp-content/uploads/Colloquy-Pompidou-gallery-wide-dark-IMG_5317-copy-scaled-e1583069832908.jpg?fit=1200%2C605&ssl=1"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/06.jpg",
+        "origin": "https://i0.wp.com/pangaro.com/designconversation/wp-content/uploads/Colloquy-Pompidou-gallery-shot-bright-with-2-side-panels-cropped-IMG_2624-copy-2-scaled.jpg?resize=1024%2C609&ssl=1"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/07.jpg",
+        "origin": "https://i0.wp.com/pangaro.com/designconversation/wp-content/uploads/Colloquy-1968-main-gallery-view-plus-backwall-with-credit-scaled.png?resize=1024%2C576&ssl=1"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/colloquy-of-mobiles-gordon-pask/08.jpg",
+        "origin": "https://i0.wp.com/pangaro.com/designconversation/wp-content/uploads/Colloquy-2018-main-gallery-view-with-credit-scaled.png?resize=1024%2C576&ssl=1"
+      }
+    ]
+  },
+  {
+    "id": "tour-cybernetique-liege-schoffer",
+    "title": "Tour cybernétique de Liège（リエージュのサイバネティック・タワー）",
+    "artist": "Nicolas Schöffer（ニコラ・シェフェール）",
+    "year": 1961,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.liege.be/mes-services/culture/art-public/tour-schoffer",
+    "sourceSite": "Ville de Liège（リエージュ市）／Wikipedia（フランス語）／Architectural Histories／SITEM",
+    "summary": "ベルギー・リエージュのムーズ川沿い、ボヴリー公園に立つ高さ52mの「空間力学的・サイバネティック・音響」彫刻。角形鋼管で組んだ骨組みに、さまざまな形と大きさの鏡やパネル（羽根）が取り付けられ、それらがモーターで回転して光を反射する。隣接する会議場に置かれた「電子頭脳」が、マイク、光センサー、湿度計、風速計などで周囲の明るさ・雨・風・温度・騒音を読み取り、羽根の動き・音楽・照明を自律的に変化させる。「サイバネティック・アートの父」と呼ばれるハンガリー出身のフランスの作家が1961年に建てた、自身最大のサイバネティック・タワー。40年以上動かなくなっていたが、2015〜16年に約250万ユーロをかけて修復され、照明のLED化や制御系の更新を経て2016年に再起動。現在は街の活動データやウェブサイト経由でも反応する。",
+    "tags": [
+      "モーター",
+      "鏡",
+      "センサー",
+      "電子頭脳",
+      "サイバネティクス",
+      "名作",
+      "ベルギー／フランス"
+    ],
+    "thumbnail": "media/candidates/tour-cybernetique-liege-schoffer/01.jpg",
+    "addedDate": "2026-12-02",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/01.jpg",
+        "origin": "https://www.sitem.fr/wp-content/uploads/2017/03/Tour-SCHu%CC%82FFER-2016-05-%C2%AE-Urbanisme-Ville-de-Liege-JP.ERS-4.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/02.jpg",
+        "origin": "https://www.sitem.fr/wp-content/uploads/2017/03/Tour-SCHu%CC%82FFER-2016-05-Urbanisme-Ville-de-Liege-Jean-Pierre-ERS-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/03.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tour_cybern%C3%A9tique_de_nuit.jpg/1280px-Tour_cybern%C3%A9tique_de_nuit.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/04.jpg",
+        "origin": "https://www.sitem.fr/wp-content/uploads/2017/03/Tour-SCHu%CC%82FFER-2016-05-%C2%AEUrbanisme-Ville-de-Liege-JP.ERS-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/05.jpg",
+        "origin": "https://www.sitem.fr/wp-content/uploads/2017/03/Tour-SCHO%CC%88FFER-2016-05-Urbanisme-Ville-de-Liege-Jean-Pierre-ERS-13.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/06.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tour_cybernetique_de_N._SCH%C3%96FFER_-_Li%C3%A8ge.jpg/1280px-Tour_cybernetique_de_N._SCH%C3%96FFER_-_Li%C3%A8ge.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/07.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tour_cybern%C3%A9tique_-_Li%C3%A8ge_2018_3.jpg/1280px-Tour_cybern%C3%A9tique_-_Li%C3%A8ge_2018_3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tour-cybernetique-liege-schoffer/08.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Li%C3%A8ge_-_Tour_cybern%C3%A9tique_%2849356708411%29.jpg/1280px-Li%C3%A8ge_-_Tour_cybern%C3%A9tique_%2849356708411%29.jpg"
+      }
+    ]
+  },
+  {
+    "id": "standards-and-double-standards-lozano-hemmer",
+    "title": "Standards and Double Standards（Subsculpture 3）",
+    "artist": "Rafael Lozano-Hemmer（ラファエル・ロサノ＝ヘメル）",
+    "year": 2004,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.lozano-hemmer.com/standards_and_double_standards.php",
+    "sourceSite": "Atelier Lozano-Hemmer（作家サイト）／Fondation Daniel Langlois／bitforms gallery／IEEE Robotics and Automation Magazine（arXiv）",
+    "summary": "天井のステッピングモーターから腰の高さに吊り下げられた、留め金をはめた輪の形の革ベルト10〜100本によるロボティック・インスタレーション。部屋の四隅の監視カメラとトラッキング・システムが来場者の位置を捉え、近くのベルトから順にバックルをその人の方へゆっくり向けていく。動きはセル・オートマトンの規則で隣どうし影響し合うため、波のような連鎖が広がり、何人も入ると乱流や渦、静かな領域が入り混じる予測不能なパターンになる。父権の象徴としてのベルトで「不在の群衆」をつくり、監視の仕組みを制御のきかない接続システムへと反転させる。メキシコ出身でモントリオールを拠点とする作家の作品で、2004年のArt Basel Unlimitedで初公開、同年の上海ビエンナーレ、MUAC（メキシコシティ、2015）、モントリオール現代美術館（2018）などで展示。2024年にはチェコの研究機関と共同で、ベルトの振れを抑える入力整形制御を組み込む改修が行われ、その成果が2026年にIEEE Robotics and Automation Magazineに論文として掲載された。",
+    "tags": [
+      "ステッピングモーター",
+      "カメラ",
+      "トラッキング",
+      "セル・オートマトン",
+      "インタラクティブ",
+      "監視",
+      "メキシコ／カナダ"
+    ],
+    "thumbnail": "media/candidates/standards-and-double-standards-lozano-hemmer/01.jpg",
+    "addedDate": "2026-12-02",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/standards-and-double-standards-lozano-hemmer/01.jpg",
+        "origin": "https://www.fondation-langlois.org/media/projets/1539-5-2003/Rafael-Lozano-Hemmer-Standards-and-Double-Standards-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/standards-and-double-standards-lozano-hemmer/02.jpg",
+        "origin": "https://arxiv.org/html/2509.03238v2/img/standards_comp.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/standards-and-double-standards-lozano-hemmer/03.jpg",
+        "origin": "https://www.meer.com/attachments/522e60737155d7356d66b1429e1499b5aa554823/store/fill/1380/2070/9d1be6819dee84b75a1f486b2d1dede97d9478b1f1fb8185d80ea5ca7d0c/Rafael-Lozano-Hemmer-Standards-and-double-standards-single-belt-version-2004-Courtesy-of.jpg"
+      }
+    ]
   }
 ]
