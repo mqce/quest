@@ -11293,5 +11293,335 @@
         "origin": "https://www.meer.com/attachments/522e60737155d7356d66b1429e1499b5aa554823/store/fill/1380/2070/9d1be6819dee84b75a1f486b2d1dede97d9478b1f1fb8185d80ea5ca7d0c/Rafael-Lozano-Hemmer-Standards-and-double-standards-single-belt-version-2004-Courtesy-of.jpg"
       }
     ]
+  },
+  {
+    "id": "rain-room-random-international",
+    "title": "Rain Room（レイン・ルーム）",
+    "artist": "Random International（ランダム・インターナショナル／Hannes Koch、Florian Ortkrass ほか）",
+    "year": 2012,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.random-international.com/rain-room",
+    "sourceSite": "RANDOM INTERNATIONAL（作家サイト）／Hyundai Artlab（LACMA展示）",
+    "summary": "約100m²の暗い空間の天井から絶え間なく雨が降り続けるのに、中を歩く人だけは濡れないインタラクティブ・インスタレーション。天井の3Dトラッキングカメラが来場者の位置と動きを捉え、その頭上にあるソレノイドバルブだけを瞬時に閉じることで、人の周りにだけ雨の降らない空間ができる。雨音や湿った匂いは強烈なのに、水には触れられない――人間が自然を「制御」する感覚と、テクノロジーを信頼して雨の中へ踏み出す体験を通して、人と機械・自然の関係を問う。ロンドンを拠点とするアート・スタジオの代表作で、2012年にロンドンのバービカン・センター「The Curve」で初公開。その後MoMA（ニューヨーク）、上海の余徳耀美術館、LACMA（ロサンゼルス）、メルボルンなどを巡回し、シャルジャ芸術財団（UAE）では常設展示されている。素材は水、射出成形タイル、ソレノイドバルブ、圧力調整器、カスタムソフトウェア、3Dトラッキングカメラ、鉄骨梁、水循環システム、グレーチング床。",
+    "tags": [
+      "3Dトラッキングカメラ",
+      "ソレノイドバルブ",
+      "水",
+      "インタラクティブ",
+      "没入型",
+      "名作",
+      "イギリス"
+    ],
+    "thumbnail": "media/candidates/rain-room-random-international/01.jpg",
+    "addedDate": "2026-12-03",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/rain-room-random-international/01.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/67edb3b03001878d88c6e2e30a70e1c8830b0f21-2100x1400.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/rain-room-random-international/02.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/663ca532b3e3797d82159fe2/a7ad32f2-8097-40b4-a2b3-efa464d2cf80/RAIN+ROOM%2C+2012++.jpeg?format=1500w"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/rain-room-random-international/03.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/e69a0f6932eebb34190fa62b06ca99dea1d4b15b-2100x1400.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/rain-room-random-international/04.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/f97dfed269b4f967c8ef654f518015c0555d353f-2100x1400.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/rain-room-random-international/05.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/663ca532b3e3797d82159fe2/c9efcea4-41be-4740-95fd-a6c83fe2bc35/RAIN+ROOM%2C+2012++2.jpeg?format=1500w"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/FslABAyj2OA",
+        "poster": "https://img.youtube.com/vi/FslABAyj2OA/maxresdefault.jpg"
+      }
+    ]
+  },
+  {
+    "id": "halo-kimchi-and-chips",
+    "title": "Halo（ヘイロー）",
+    "artist": "Kimchi and Chips（キムチ・アンド・チップス／Mimi Son & Elliot Woods）",
+    "year": 2018,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.kimchiandchips.com/works/halo",
+    "sourceSite": "Kimchi and Chips（作家サイト）／designboom／Media Architecture Biennale Awards",
+    "summary": "太陽を追ってひまわりのように一日中動き続ける99枚のロボティック・ミラーが、それぞれ一筋の日光を水の霧の中へ反射し、空中に光の輪（ハロー）を描く屋外インスタレーション。ミラーは高さ5mの2基のタワーと長さ15mのトラックに並び、太陽光発電所で使われるヘリオスタットの仕組みを応用して、位置・回転軸・補正パラメータを個別に計算されたうえでDynamixelのサーボで制御される。輪が現れるのは太陽・風・水・技術がそろった瞬間だけで、雲が日差しを遮れば止まり、風が霧を運べば揺らぐ。ソウルを拠点とする韓英デュオが初めて自然光だけを素材にした作品で、2018年の夏至の時期にロンドンのサマセット・ハウス中庭で初公開され、2021年には韓国国立現代美術館（MMCA）ソウル館の中庭でも展示された。Light Design Awards 2019 ライトアート・プロジェクト・オブ・ザ・イヤー受賞。",
+    "tags": [
+      "サーボモーター",
+      "ヘリオスタット",
+      "ミラー",
+      "太陽光",
+      "ミスト",
+      "屋外",
+      "韓国／イギリス"
+    ],
+    "thumbnail": "media/candidates/halo-kimchi-and-chips/01.jpg",
+    "addedDate": "2026-12-03",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/01.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-02.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/02.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-05.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/03.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-04.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/04.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-08.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/05.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/06.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-06.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/07.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/halo-kimchi-and-chips/08.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2018/07/halo-kimchi-chips-designboom-07.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/q7nzL44CfF0",
+        "poster": "https://img.youtube.com/vi/q7nzL44CfF0/maxresdefault.jpg"
+      }
+    ]
+  },
+  {
+    "id": "hylozoic-ground-philip-beesley",
+    "title": "Hylozoic Ground（ヒロゾイック・グラウンド）",
+    "artist": "Philip Beesley（フィリップ・ビーズリー／PBAI・ウォータールー大学）",
+    "year": 2010,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.philipbeesleystudioinc.com/sculpture/hylozoic-ground-venice-biennale",
+    "sourceSite": "Philip Beesley Studio（作家サイト）／VernissageTV",
+    "summary": "透明なアクリルの微細なメッシュ部材を何万個も組み合わせた「人工の森」が、来場者の存在に反応して呼吸するようにうごめく、レスポンシブ・アーキテクチャのインスタレーション。羽根のようなフロンド（葉状体）やヒゲ状の部材、フィルターが格子状の網に取り付けられ、マイクロプロセッサと近接センサー・タッチセンサーのネットワークが人の接近を感知すると、形状記憶合金のアクチュエーターが共感するような波となって動きを周囲へ伝え、空間全体がゆっくりと膨らみ縮む巨大な肺のように振る舞う。ガラス容器に入った化学物質を用いた「生きた」化学交換の仕組みも組み込まれている。カナダの建築家・彫刻家による作品で、国内公募を経て2010年ヴェネチア・ビエンナーレ国際建築展のカナダ館代表に選ばれた。ヒロゾイズム（物質にも生命が宿るという思想）にちなむシリーズの代表作。",
+    "tags": [
+      "マイクロプロセッサ",
+      "近接センサー",
+      "形状記憶合金",
+      "アクチュエーター",
+      "レスポンシブ建築",
+      "名作",
+      "カナダ"
+    ],
+    "thumbnail": "media/candidates/hylozoic-ground-philip-beesley/01.jpg",
+    "addedDate": "2026-12-03",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/01.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_02-29.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/02.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_10-12.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/03.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_03-28.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/04.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_08-17.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/05.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_09-16.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/06.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_04-24.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/07.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_07-17.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/hylozoic-ground-philip-beesley/08.jpg",
+        "origin": "https://www.philipbeesleystudioinc.com/wp-content/uploads/2021/06/PBAI_11-7.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/v86B9Nz_LVU",
+        "poster": "https://img.youtube.com/vi/v86B9Nz_LVU/maxresdefault.jpg"
+      }
+    ]
+  },
+  {
+    "id": "little-ark-choe-u-ram",
+    "title": "Little Ark（小さな方舟）ほか「MMCA Hyundai Motor Series 2022」出品作",
+    "artist": "Choe U-Ram（チェ・ウラム／최우람）",
+    "year": 2022,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.mmca.go.kr/eng/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202208240001557",
+    "sourceSite": "韓国国立現代美術館（MMCA）／Hyundai Artlab／e-flux",
+    "summary": "重い鉄とリサイクル段ボールでつくられた全長約12.7mの方舟の両舷に35対のオールが壁のように立ち並び、やがて翼を広げるように壮大に漕ぎ始めるキネティック彫刻。内部のCPUボードとモーターが20分間の「航海」の振り付けを制御する。同じ展示室の中央には、藁でできた18体の頭のない人物が支える黒い円卓「Round Table」があり、天板の上を一つの丸い頭が転がり続け（モーションキャプチャ・カメラで制御）、その上空を段ボールの「Black Birds」が旋回する。白い巨大な花「One」や、赤い光を放ちながら咲いてはしぼむ「Red」など、LEDとモーターで生き物のように動く“アニマ・マシン”で知られる韓国の作家が、気候危機と分断の時代に「私たちはどこへ向かうのか」を問いかけた。韓国国立現代美術館ソウル館での個展（2022年9月〜2023年2月、約50点）の中心作品。",
+    "tags": [
+      "モーター",
+      "CPUボード",
+      "LED",
+      "モーションキャプチャ",
+      "段ボール",
+      "キネティック彫刻",
+      "韓国"
+    ],
+    "thumbnail": "media/candidates/little-ark-choe-u-ram/01.jpg",
+    "addedDate": "2026-12-03",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/01.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/98e636dd2570a762fffa44a563a9fb57b66686e3-11648x8736.jpg?w=1600"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/02.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/a3afdc12ece10aa18cc28af504bf201d87891321-3000x2250.jpg?w=1600"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/03.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/4d1da1c200303f28fb37967867039bbadcee4a7e-3000x2250.jpg?w=1600"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/04.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/0543076f0a4007b37017f194f485095ac17a0ed3-2250x3000.jpg?w=1600"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/05.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/16a6d9e87f98b85887cbcf9f0a63bbb9bf868430-3000x2250.jpg?w=1600"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/06.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/9dd13ae44f3e65cecc931f0f706a7727e1ef1ed5-2250x3000.jpg?w=1600"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/07.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/6a91532994ce11310cd9ff48fecf5ec69c65bf62-3000x2250.jpg?w=1600"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/little-ark-choe-u-ram/08.jpg",
+        "origin": "https://cdn.sanity.io/images/se13eur7/redesign/7d90115d781d5271565011ce7a53bc5b5ae5c789-3000x2250.jpg?w=1600"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/zjO-aZN_BfI",
+        "poster": "https://img.youtube.com/vi/zjO-aZN_BfI/maxresdefault.jpg"
+      }
+    ]
+  },
+  {
+    "id": "autopoiesis-ken-rinaldo",
+    "title": "Autopoiesis（オートポイエーシス）",
+    "artist": "Ken Rinaldo（ケン・リナルド）",
+    "year": 2000,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.kenrinaldo.com/portfolio/autopoiesis",
+    "sourceSite": "Ken Rinaldo（作家サイト）／Mitchell Whitelaw『Metacreation』",
+    "summary": "天井から吊られた15本のロボット・アームが、来場者の存在や互いの「会話」に応じて振る舞いを変えていく人工生命のロボティック・インスタレーション。アームは長さ約3mで、カベルネ・ソーヴィニヨンのブドウの蔓をスチールワイヤーで張力をかけて束ね、青や赤の樹脂製ジョイントでつないだ有機的な形をしている。各アームの頂部にはマイコンと赤外線センサー、音源定位用の4本のマイクがあり、人に近づきつつも先端の赤外線センサーで触れる直前に止まる。アーム同士はRS485ネットワークと、可聴の電話のプッシュトーンで来場者の位置を伝え合い、群れのような協調した動きが生まれる。2本のアームの先端にはカメラが付き、その映像が壁に投影されて「見られている」感覚を生む。アメリカの作家がキアズマ現代美術館（ヘルシンキ）の展覧会「Alien Intelligence」（2000年、キュレーター：Erkki Huhtamo）のために制作し、2010年にはスイス・イヴェルドンのMaison d’Ailleursでも展示された。",
+    "tags": [
+      "マイコン",
+      "赤外線センサー",
+      "マイク",
+      "モーター",
+      "人工生命",
+      "名作",
+      "アメリカ"
+    ],
+    "thumbnail": "media/candidates/autopoiesis-ken-rinaldo/01.jpg",
+    "addedDate": "2026-12-03",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/01.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/04/Autopoieis3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/02.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/06/atp2_4k.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/03.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/06/Autopoiesis-Children2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/04.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/06/autopo_interaction_shot-.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/05.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/08/JOA_1609_LES-ROBOTS-REVENT-ILS-DU-PRINTEMPS_05.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/06.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/08/JOA_1609_LES-ROBOTS-REVENT-ILS-DU-PRINTEMPS_07.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/07.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/08/JOA_1609_LES-ROBOTS-REVENT-ILS-DU-PRINTEMPS_09.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/autopoiesis-ken-rinaldo/08.jpg",
+        "origin": "https://www.kenrinaldo.com/wp-content/uploads/2015/08/JOA_1609_LES-ROBOTS-REVENT-ILS-DU-PRINTEMPS_08.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/qLYvF83Qrrc",
+        "poster": "https://img.youtube.com/vi/qLYvF83Qrrc/maxresdefault.jpg"
+      }
+    ]
   }
 ]
