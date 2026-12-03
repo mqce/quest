@@ -11623,5 +11623,265 @@
         "poster": "https://img.youtube.com/vi/qLYvF83Qrrc/maxresdefault.jpg"
       }
     ]
+  },
+  {
+    "id": "fanion-locomotion-pinaffo-pluvinage",
+    "title": "Fanion Locomotion（ファニオン・ロコモーション）",
+    "artist": "Pinaffo & Pluvinage（Marion Pinaffo & Raphaël Pluvinage／ピナッフォ＆プリュヴィナージュ）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://pinaffo-pluvinage.com/fanion-locomotion-plus/",
+    "sourceSite": "Pinaffo & Pluvinage（作家サイト）／Maintenant Festival 2026",
+    "summary": "礼拝堂の身廊に一列に並んだ7体のオートマタ（自動機械）が、工房で染めた大きなシルクの布を振り、空気の流れを可視化するキネティック・インスタレーション。市松模様に塗られた木製の塔は、鉄塔やアンテナ、腕木通信（シャップの信号機）や狼煙といった「遠くへ合図を送る機械」のシルエットを借りている。モーターと電子制御でプログラムされた6分30秒の振付に沿って、布はわずかな揺れ、止まりかけるほどゆっくりした回転、ふわりと漂う動き、流れ落ちる動きを見せるが、乱流の影響で同じ軌跡は二度と描かれず、ときに絡まり、ふいにほどける。マイブリッジの連続写真『Animal Locomotion』に着想し、目に見えない空気という素材を捉えようとする作品。全長約26.6m。フランスのデュオがLes 3 CHAアートセンター（シャトージロン）の委嘱でMaintenant Festival 2026のために制作し、2026年10月2日〜12月13日に展示。",
+    "tags": [
+      "モーター",
+      "電子制御",
+      "布",
+      "オートマタ",
+      "振付",
+      "フランス"
+    ],
+    "thumbnail": "media/candidates/fanion-locomotion-pinaffo-pluvinage/01.jpg",
+    "addedDate": "2026-12-04",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/01.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-h00001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/02.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-h00002.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/03.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-h00003.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/04.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-h00004.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/05.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-h00005.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/06.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-h00006.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/07.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-v00001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fanion-locomotion-pinaffo-pluvinage/08.jpg",
+        "origin": "https://pinaffo-pluvinage.com/images/fanion-locomotion-plus/fanion-locomotion-v00002.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://player.vimeo.com/video/1245233762",
+        "poster": "media/candidates/fanion-locomotion-pinaffo-pluvinage/01.jpg"
+      }
+    ]
+  },
+  {
+    "id": "petting-zoo-minimaforms",
+    "title": "Petting Zoo（ペッティング・ズー）",
+    "artist": "Minimaforms（ミニマフォームズ／Stephen & Theodore Spyropoulos）",
+    "year": 2013,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://minimaforms.com/project/petting-zoo",
+    "sourceSite": "Minimaforms（作家サイト）／VICE（The Creators Project）",
+    "summary": "天井から吊られた光る触手のようなロボット「ペット」たちが、近づく人に興味を示し、身をくねらせて寄ってきたり、撫でられるのを求めたりする生成的ロボット・インスタレーション。リアルタイムのカメラ・トラッキングで来場者の位置やジェスチャー、活動量を検出し、各ペットは動き（キネシス）・音・光で反応する。人やペット同士とのやり取りを記憶として蓄積し、振る舞いのパターンを学習・変化させていくため、会期中にそれぞれ固有の「性格」が育っていく。ロボットを生産の道具ではなく、感情や関係性を結ぶ相手として捉え直す試み。ロンドンの建築・デザインスタジオが2013年にFRAC Centre（オルレアン）のArchiLabで発表し、2014年にはバービカン・センターの展覧会「Digital Revolution」でも展示された。支持構造のエンジニアリングはAKT II。",
+    "tags": [
+      "ロボティクス",
+      "カメラトラッキング",
+      "LED",
+      "人工知能",
+      "インタラクティブ",
+      "イギリス"
+    ],
+    "thumbnail": "media/candidates/petting-zoo-minimaforms/01.jpg",
+    "addedDate": "2026-12-04",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/01.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/01/pettingzoo_barbican_01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/02.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/01/pettingzoo_barbican_16-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/03.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/01/pettingzoo_barbican_02.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/04.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/01/pettingzoo_barbican_06.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/05.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/01/pettingzoo_barbican_04.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/06.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/01/pettingzoo_barbican_12.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/07.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/01/pettingzoo_barbican_10.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/petting-zoo-minimaforms/08.jpg",
+        "origin": "https://minimaforms.com/wp-content/uploads/2021/02/pettingzoo_barbican_09.jpg"
+      }
+    ]
+  },
+  {
+    "id": "human-study-1-patrick-tresset",
+    "title": "Human Study #1（ヒューマン・スタディ #1）",
+    "artist": "Patrick Tresset（パトリック・トレセ）",
+    "year": 2012,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://patricktresset.com/new/project/5-rnp",
+    "sourceSite": "Patrick Tresset（作家サイト）／Frankfurter Kunstverein",
+    "summary": "デッサン教室のような場で、椅子に座ったモデルを複数台のロボット「RNP（Paul IVシリーズ）」が観察し、ボールペンで肖像を描くパフォーマティブなインスタレーション。各ロボットの体は古い英国の学校机で、天板に左利きの平面ロボットアーム（4つの関節）がボルトで固定され、黒のビックのボールペンを握る。目は旧式のデジタルカメラやウェブカメラで、モデルと描きかけの絵を交互に見ながら最長40分ほど描き続け、モーターの駆動音がそのまま即興のサウンドトラックになる。ロボットは同じ顔でもそれぞれ異なる筆致で描き、完成したドローイングは会期中に展示室の壁を埋めていく。画家としての制作の行き詰まりを補う「創造の義肢」として生まれ、人間とロボットによる表現の違いや作者性を問う。フランス出身でブリュッセルを拠点とする作家が2012年にロンドンのMerge Festival（テート・モダン連携）で初公開し、その後アルス・エレクトロニカ（2014年）、韓国国立現代美術館、BOZAR、文化庁メディア芸術祭などで展示。",
+    "tags": [
+      "ロボットアーム",
+      "カメラ",
+      "ドローイングロボット",
+      "コンピュータビジョン",
+      "名作",
+      "フランス",
+      "ベルギー"
+    ],
+    "thumbnail": "media/candidates/human-study-1-patrick-tresset/01.jpg",
+    "addedDate": "2026-12-04",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/01.jpg",
+        "origin": "https://www.fkv.de/wp-content/uploads/2018/03/FKV_2018_I-am-here-to-learn_Ausstellungsansicht_Patrick-Tresset_2_Gallery_1-1920x1281.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/02.jpg",
+        "origin": "https://www.fkv.de/wp-content/uploads/2018/03/FKV_2018_I-am-here-to-learn_Ausstellungsansicht_Patrick-Tresset_1-1920x1281.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/03.jpg",
+        "origin": "https://patricktresset.com/new/wp-content/uploads/Human_Study_1_5RNP_International_Digital_Art_Biennial_Montreal_2016_photo_Sabina_Tupan-1.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/04.jpg",
+        "origin": "https://patricktresset.com/new/wp-content/uploads/Human_Study_1_5RNP_International_Digital_Art_Biennial_Montreal_2016_photo_Sabina_Tupan_1-1.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/05.jpg",
+        "origin": "https://patricktresset.com/new/wp-content/uploads/3rnp_machines_studies_photo_tommo_merge_festival_2018-1.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/06.jpg",
+        "origin": "https://patricktresset.com/new/wp-content/uploads/DSC01739_.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/07.jpg",
+        "origin": "https://patricktresset.com/new/wp-content/uploads/IMG_8594.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/human-study-1-patrick-tresset/08.jpg",
+        "origin": "https://patricktresset.com/new/wp-content/uploads/IMG_9708.webp"
+      }
+    ]
+  },
+  {
+    "id": "cybernetic-sculpture-wen-ying-tsai",
+    "title": "Cybernetic Sculpture（サイバネティック・スカルプチャー）シリーズ（Umbrella、Square Tops ほか）",
+    "artist": "Wen-Ying Tsai（蔡文穎／ツァイ・ウェンイン）",
+    "year": 1968,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.getty.edu/publications/keepitmoving/case-studies/5-lawson/",
+    "sourceSite": "Getty Conservation Institute『Keep It Moving?』／Tsai Foundation／Studio International",
+    "summary": "台座に立てた多数のステンレス棒をモーターの偏心おもりで毎秒20〜30回振動させ、高周波のストロボ光で照らすことで、棒がゆっくりうねる「定在波」のように見せるサイバネティック彫刻のシリーズ。マイクと音声フィードバック制御装置がストロボの点滅周波数を変えるため、観客が手を叩いたり声を出したりすると棒は興奮したように激しく震え、静かになると穏やかなうねりへ戻る（ホメオスタシス）。代表作『Umbrella』（1971年、テート所蔵）は中央の棒から13本の細い棒が傘の骨のように広がり、先端の重りで調和振動する。機械工学出身の中国生まれのアメリカ人作家が1960年代半ばから制作し、1968年のハワード・ワイズ画廊での個展、ICAの「Cybernetic Serendipity」、MoMAの「The Machine as Seen at the End of the Mechanical Age」に出品。近年もテート・モダン「Electric Dreams」（2024〜25年）やLUMA Arles「Sensing the Future」（2025〜26年）で展示された、インタラクティブなキネティック・アートの先駆。",
+    "tags": [
+      "モーター",
+      "ストロボ",
+      "マイク",
+      "音声フィードバック",
+      "サイバネティクス",
+      "名作",
+      "アメリカ",
+      "台湾"
+    ],
+    "thumbnail": "media/candidates/cybernetic-sculpture-wen-ying-tsai/01.jpg",
+    "addedDate": "2026-12-04",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/cybernetic-sculpture-wen-ying-tsai/01.jpg",
+        "origin": "https://tsaifoundation.org/wp-content/uploads/2025/10/04_HarmonicSculpture-1024x666.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cybernetic-sculpture-wen-ying-tsai/02.jpg",
+        "origin": "https://tsaifoundation.org/wp-content/uploads/2025/10/08_GroveOfSlenderRods_Tsai_3_14_2016_038_b-0-1024x796.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cybernetic-sculpture-wen-ying-tsai/03.jpg",
+        "origin": "https://tsaifoundation.org/wp-content/uploads/2025/10/07_Tsai_3_16_2016_002_stmpd-1024x1003.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cybernetic-sculpture-wen-ying-tsai/04.jpg",
+        "origin": "https://www.getty.edu/publications/keepitmoving/assets/img/figures/fig-5-1-video-lawson.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cybernetic-sculpture-wen-ying-tsai/05.jpg",
+        "origin": "https://www.getty.edu/publications/keepitmoving/assets/img/figures/fig-5-4-lawson.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cybernetic-sculpture-wen-ying-tsai/06.jpg",
+        "origin": "https://tsaifoundation.org/wp-content/uploads/2025/10/Tsai-MIT-years003_for_Book-1024x815.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cybernetic-sculpture-wen-ying-tsai/07.jpg",
+        "origin": "https://www.getty.edu/publications/keepitmoving/assets/img/figures/fig-5-2-lawson.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/gj42ZITk7EM",
+        "poster": "https://img.youtube.com/vi/gj42ZITk7EM/hqdefault.jpg"
+      }
+    ]
   }
 ]
