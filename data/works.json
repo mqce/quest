@@ -11883,5 +11883,324 @@
         "poster": "https://img.youtube.com/vi/gj42ZITk7EM/hqdefault.jpg"
       }
     ]
+  },
+  {
+    "id": "enfants-du-vent-romain-tardy",
+    "title": "Les Enfants du vent（風の子どもたち）",
+    "artist": "Romain Tardy（ロマン・タルディ）／キュレーション：Daily tous les jours",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://qdsinternational.com/les-enfants-du-vent-creation-internationale/",
+    "sourceSite": "Quartier des spectacles International／Plaisirs d’Hiver（Brussels Major Events）／Ville de Bruxelles",
+    "summary": "パリ・ラ・デファンスで過ごした子ども時代の記憶から生まれた、人の背丈ほどに縮めた「オフィスタワー」型のキネティック・ライト・インスタレーション。外壁を覆う多数のミラー／LEDパネルが、リアルタイムで計測される風速・風向に応じて角度を変えて動き、昼は空や周囲の建築を映し込み、夜は光と動きとジェネレーティブ・サウンド（Before Tigers）が一体となって変化し続ける。周囲に置かれた4基の小さなインタラクティブ風車に観客が息を吹きかけると、光と動きにバリエーションが生まれる。モントリオールのQuartier des spectacles、Brussels Major Events、ル・アーヴル市による国際共同制作（2025年の公募で選出）で、ブリュッセルの冬の祭典「Plaisirs d’Hiver」で市庁舎中庭に2026年11月27日〜2027年1月3日展示、その後ル・アーヴル（2027年1〜4月）、モントリオールのLUMINO（2028年冬）を巡回する。ソフトウェア：Léo Huet、技術設計・制作：Ateliers Triplan。",
+    "tags": [
+      "キネティック",
+      "風センサー",
+      "ミラーパネル",
+      "LED",
+      "ジェネレーティブサウンド",
+      "インタラクティブ",
+      "パブリックアート",
+      "光の祭典",
+      "フランス",
+      "ベルギー",
+      "カナダ"
+    ],
+    "thumbnail": "media/candidates/enfants-du-vent-romain-tardy/01.jpg",
+    "addedDate": "2026-12-05",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/enfants-du-vent-romain-tardy/01.jpg",
+        "origin": "https://www.bruxelles.be/sites/default/files/bxl/enfants-vent.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/enfants-du-vent-romain-tardy/02.jpg",
+        "origin": "https://krtf2dl3ysu1xdai.public.blob.vercel-storage.com/9c7c0d98-7ee0-4c30-bddb-2f162b32ab0f/BME27-11_MatthieuLabey-4626-2245x2560.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/enfants-du-vent-romain-tardy/03.jpg",
+        "origin": "https://qdsinternational.com/wp-content/uploads/2026/11/les-enfants-du-vent-communique-camille-crucifix-1024x576.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/enfants-du-vent-romain-tardy/04.jpg",
+        "origin": "https://qdsinternational.com/wp-content/uploads/2026/11/les-enfants-du-vent-communique-camille-crucifix-1024x576.png"
+      }
+    ]
+  },
+  {
+    "id": "phase-transition-sarah-meyohas",
+    "title": "Phase Transition（フェイズ・トランジション）",
+    "artist": "Sarah Meyohas（サラ・メヨハス）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://design-milk.com/friday-five-sarah-meyohas-phase-transition/",
+    "sourceSite": "Design Milk／Artnet News／The Art Newspaper／Boesky Gallery",
+    "summary": "アザラシやナメクジのようにも見える黒い有機的な彫刻群に小さなガラス槽が埋め込まれ、その中の磁性流体（フェロフルイド）が、下に仕込まれたモーター駆動の磁石によってトゲ状に盛り上がったり流れたりする。各彫刻はそれぞれ固有の「人格」を持つAIエージェントに制御され、哲学・倫理・宗教のテキストを処理しながら互いに対話し、そのやりとりが磁石の動きを操り、クジラの鳴き声のような音に合成されてスピーカーから流れる。エージェント同士が合意に達すると声が重なり合うという。素材はフェロフルイド、懸濁液、ガラス、磁石、モーター、XPSフォーム、エポキシ、FRP、スピーカー、カスタム電子回路とソフトウェア（出品作『Monad』ほか）。Boesky Galleryが Art Basel Miami Beach 2026 のデジタルアート部門「Zero 10: Generation」（2026年12月4〜6日、キュレーション：Karen Archey）で発表した新作インスタレーション。",
+    "tags": [
+      "磁性流体",
+      "モーター",
+      "磁石",
+      "AIエージェント",
+      "LLM",
+      "サウンド",
+      "アートフェア",
+      "Art Basel",
+      "アメリカ"
+    ],
+    "thumbnail": "media/candidates/phase-transition-sarah-meyohas/01.jpg",
+    "addedDate": "2026-12-05",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/phase-transition-sarah-meyohas/01.jpg",
+        "origin": "https://design-milk.com/images/2026/11/Sarah-Meyohas-Phase-Transition-2026-CREDIT-LINE-copyright-Sarah-Meyohas-and-courtesy-of-the-artist-and-Boesky-Gallery-New-York_3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/phase-transition-sarah-meyohas/02.jpg",
+        "origin": "https://design-milk.com/images/2026/11/3_Sarah-Meyohas-Phase-Transition-2026-CREDIT-LINE-copyright-Sarah-Meyohas-and-courtesy-of-the-artist-and-Boesky-Gallery-New-York_2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/phase-transition-sarah-meyohas/03.jpg",
+        "origin": "https://design-milk.com/images/2026/11/Sarah-Meyohas-Phase-Transition-2026-CREDIT-LINE-copyright-Sarah-Meyohas-and-courtesy-of-the-artist-and-Boesky-Gallery-New-York_7.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/phase-transition-sarah-meyohas/04.jpg",
+        "origin": "https://design-milk.com/images/2026/11/Sarah-Meyohas-Monad-2026-CREDIT-LINE-copyright-Sarah-Meyohas-and-courtesy-of-the-artist-and-Boesky-Gallery-New-York_3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/phase-transition-sarah-meyohas/05.jpg",
+        "origin": "https://design-milk.com/images/2026/11/Sarah-Meyohas-Monad-2026-CREDIT-LINE-copyright-Sarah-Meyohas-and-courtesy-of-the-artist-and-Boesky-Gallery-New-York_4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "floralis-generica-eduardo-catalano",
+    "title": "Floralis Genérica（フロラリス・ヘネリカ）",
+    "artist": "Eduardo Catalano（エドゥアルド・カタラーノ）",
+    "year": 2002,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Floralis_Gen%C3%A9rica",
+    "sourceSite": "Wikipedia／ブエノスアイレス市公式観光サイト／NC State University Libraries／Wikimedia Commons",
+    "summary": "ブエノスアイレス・レコレータ地区の国連広場の水盤に立つ、高さ約20〜23m・重さ18トンのステンレスとアルミの巨大な金属の花。油圧システムと光電センサーで6枚の花弁が開閉し、毎朝8時に開いて夜には閉じ、閉じた花の内側からは赤い光がこぼれる。強風時は保護のために自動で閉じ、愛国記念日には終日開いたままになる。「すべての花の総合であり、毎日開くたびに生まれ変わる希望」として建築家カタラーノが設計・寄贈し、2002年4月13日に除幕。可動する公共彫刻としては世界初期の例とされ、街の象徴となった。2023年12月の嵐で花弁2枚が損傷したが、構造解析を経て修復された。",
+    "tags": [
+      "油圧",
+      "光電センサー",
+      "キネティック",
+      "パブリックアート",
+      "巨大彫刻",
+      "名作",
+      "アルゼンチン"
+    ],
+    "thumbnail": "media/candidates/floralis-generica-eduardo-catalano/01.jpg",
+    "addedDate": "2026-12-05",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/floralis-generica-eduardo-catalano/01.jpg",
+        "origin": "https://www.lib.ncsu.edu/sites/default/files/inline-images/image1_0.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floralis-generica-eduardo-catalano/02.jpg",
+        "origin": "https://www.lib.ncsu.edu/sites/default/files/inline-images/image6_0.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floralis-generica-eduardo-catalano/03.jpg",
+        "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Calmo_brillo.jpg/1280px-Calmo_brillo.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floralis-generica-eduardo-catalano/04.jpg",
+        "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Closed_flower_under_the_moon_%28335982213%29.jpg/1280px-Closed_flower_under_the_moon_%28335982213%29.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floralis-generica-eduardo-catalano/05.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Floralis_Gen%C3%A9rica_%2827547134408%29.jpg/1280px-Floralis_Gen%C3%A9rica_%2827547134408%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floralis-generica-eduardo-catalano/06.jpg",
+        "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Closed_flower_in_the_park_%28335983859%29.jpg/1280px-Closed_flower_in_the_park_%28335983859%29.jpg"
+      }
+    ]
+  },
+  {
+    "id": "protrude-flow-sachiko-kodama",
+    "title": "Protrude, Flow（突き出す、流れる）",
+    "artist": "児玉幸子（Sachiko Kodama）＋竹野美奈子（Minako Takeno）",
+    "year": 2001,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.kodama.hc.uec.ac.jp/project/protrude.html",
+    "sourceSite": "児玉幸子研究室（電気通信大学）／Sachiko Kodama 公式サイト",
+    "summary": "黒い磁性流体を電磁石で操り、トゲの山のような形や柔らかな有機的形態、粒子の流れへと次々に変化させるインタラクティブ・インスタレーション。天井から吊るしたマイクが会場の音（作家による音と観客の声）を拾い、コンピュータが音量を電磁石の電圧に変換して磁場の強さを決めるため、液体は音に同期して脈打つように変形する。同時にビデオカメラが磁性流体の動きを捉えて大型スクリーンに投影する。構成は磁性流体、電磁石、鉄、銅、アクリルの円卓、蛍光灯、騒音計、マイク、マイコン、PC、スピーカー、プロジェクター、スクリーン、ビデオカメラ（電磁石とテーブル 2×2×1.7m）。SIGGRAPH 2001アートギャラリー、Interaction’01、Mood River（2002）、Ars Electronica 2003などで展示され、第5回文化庁メディア芸術祭デジタルアート（インタラクティブ）部門大賞を受賞。以後の児玉の磁性流体彫刻シリーズの出発点となった作品。",
+    "tags": [
+      "磁性流体",
+      "電磁石",
+      "マイク",
+      "マイコン",
+      "プロジェクション",
+      "サウンドインタラクション",
+      "メディア芸術祭",
+      "名作",
+      "日本"
+    ],
+    "thumbnail": "media/candidates/protrude-flow-sachiko-kodama/01.jpg",
+    "addedDate": "2026-12-05",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/protrude-flow-sachiko-kodama/01.jpg",
+        "origin": "https://www.sachikokodama.com/wp-content/uploads/exhibitions/protrude1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/protrude-flow-sachiko-kodama/02.jpg",
+        "origin": "https://www.sachikokodama.com/wp-content/uploads/exhibitions/protrude3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/protrude-flow-sachiko-kodama/03.jpg",
+        "origin": "https://www.sachikokodama.com/wp-content/uploads/exhibitions/protrude0.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/protrude-flow-sachiko-kodama/04.jpg",
+        "origin": "https://www.sachikokodama.com/wp-content/uploads/exhibitions/protrude5.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/protrude-flow-sachiko-kodama/05.jpg",
+        "origin": "https://www.sachikokodama.com/wp-content/uploads/exhibitions/protrude6.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/protrude-flow-sachiko-kodama/06.jpg",
+        "origin": "https://www.sachikokodama.com/wp-content/uploads/exhibitions/protrude7.jpg"
+      }
+    ]
+  },
+  {
+    "id": "lotus-dome-studio-roosegaarde",
+    "title": "Lotus Dome（ロータス・ドーム）",
+    "artist": "Studio Roosegaarde（Daan Roosegaarde／スタジオ・ローズガーデ）",
+    "year": 2012,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.studioroosegaarde.net/project/lotus",
+    "sourceSite": "Studio Roosegaarde／Dezeen／ArchDaily／Media Architecture Biennale",
+    "summary": "数百枚の「スマートな花」で覆われた銀色のドーム。人が近づくとセンサーが動きを検知し、ドーム内部の照明がその人の方へ向けて光を当て、光を受けた花びらがゆっくりと開く。来場者が増えるほど、静かな「呼吸」からよりダイナミックな動きへと振る舞いが変わり、光と影の相互作用が壁一面に広がる。花びらは同スタジオがメーカーと共同開発した、複数の薄いマイラー（ポリエステル）層からなる「Lotus foil」で、光に触れると折り開く。2012年にフランス・リールの17世紀のサント＝マリー＝マドレーヌ教会で初公開され、低音のサウンドとともにルネサンス建築を「テクノ・チャーチ」に変えた。2010年に始まったLOTUSシリーズ（Lotus Oculus、Lotus Maffei、Lotus 7.0 など）の代表作で、エルサレムや韓国でも展示されている。",
+    "tags": [
+      "センサー",
+      "照明",
+      "スマートマテリアル",
+      "マイラー",
+      "インタラクティブ",
+      "光",
+      "名作",
+      "オランダ",
+      "フランス"
+    ],
+    "thumbnail": "media/candidates/lotus-dome-studio-roosegaarde/01.jpg",
+    "addedDate": "2026-12-05",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/01.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66e870fca00fe85789d6ab95_LOTUSROOSEGAARDELILLE%2001.avif"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/02.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66cc3750351ef8f537cbf664_LOTUSROOSEGAARDELILLE%2006_new.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/03.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66cc3750721166bc2c06d6f8_LOTUSROOSEGAARDELILLE%2007_new.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/04.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66cc3750eab1797348bcbd07_LOTUSROOSEGAARDELILLE%2003_new.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/05.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66cc37503bcce152c2e46945_LOTUSROOSEGAARDELILLE%2005_new.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/06.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66eebc98fd5fecee18a3829b_LotusDome_Roosegaarde_Lille_hands.avif"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/07.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66dd82a48bca0eba46ee7e17_LOTUSROOSEGAARDEJERUSALEM%2001.avif"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/lotus-dome-studio-roosegaarde/08.jpg",
+        "origin": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66dd835fd8240ad0705136f5_LOTUSROOSEGAARDEJERUSALEMDetail2.avif"
+      }
+    ]
+  },
+  {
+    "id": "machine-with-concrete-arthur-ganson",
+    "title": "Machine with Concrete（コンクリート付きの機械）",
+    "artist": "Arthur Ganson（アーサー・ガンソン）",
+    "year": 1992,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.arthurganson.com/concrete-1",
+    "sourceSite": "Arthur Ganson（作家サイト）／Exploratorium／Wikimedia Commons（Ars Electronica Center）",
+    "summary": "約200rpmで回るモーターに、ウォームギアとウォームホイールの組を12段直列につないだキネティック彫刻。1段ごとに回転が1/50に減速されるため、最終段の減速比は(1/50)の12乗となり、最後の歯車が1回転するには2兆年以上かかる。そのため最終歯車はコンクリートの塊に埋め込まれているが、機械は何の問題もなく動き続ける。手前では目にも止まらぬ速さで回る歯車が、奥に行くにつれて静止と見分けがつかなくなり、「動き」が指数関数的に「静止」へと溶けていく様子を見せる。MITミュージアムでの展示で知られる米国のキネティック・アーティストの代表作で、リンツのArs Electronica Centerやサンフランシスコのエクスプロラトリアムでも展示されている。後に減速比を宇宙の年齢（約137億年）に合わせた『Beholding the Big Bang』へと発展した。",
+    "tags": [
+      "モーター",
+      "ウォームギア",
+      "歯車",
+      "コンクリート",
+      "キネティック",
+      "名作",
+      "アメリカ"
+    ],
+    "thumbnail": "media/candidates/machine-with-concrete-arthur-ganson/01.jpg",
+    "addedDate": "2026-12-05",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/machine-with-concrete-arthur-ganson/01.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Arthur_Ganson-Machine_with_Concrete-AEC-001.jpg/1280px-Arthur_Ganson-Machine_with_Concrete-AEC-001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/machine-with-concrete-arthur-ganson/02.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Arthur_Ganson-Machine_with_Concrete-AEC-003.jpg/1280px-Arthur_Ganson-Machine_with_Concrete-AEC-003.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/machine-with-concrete-arthur-ganson/03.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Arthur_Ganson-Machine_with_Concrete-AEC-004.jpg/1280px-Arthur_Ganson-Machine_with_Concrete-AEC-004.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/machine-with-concrete-arthur-ganson/04.jpg",
+        "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Arthur_Ganson-Machine_with_Concrete-AEC-002.jpg/1280px-Arthur_Ganson-Machine_with_Concrete-AEC-002.jpg"
+      }
+    ]
   }
 ]
