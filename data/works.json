@@ -12202,5 +12202,244 @@
         "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Arthur_Ganson-Machine_with_Concrete-AEC-002.jpg/1280px-Arthur_Ganson-Machine_with_Concrete-AEC-002.jpg"
       }
     ]
+  },
+  {
+    "id": "babel-uncharted-limbo",
+    "title": "Babel（バベル）",
+    "artist": "Uncharted Limbo Collective（Eleana Polychronaki & George Adamopoulos）／演出・脚本：Yota Argyropoulou（blindspot theatre group）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.uncharted-limbo.com/babel",
+    "sourceSite": "Uncharted Limbo Collective（作家サイト）",
+    "summary": "アテネのクリエイティブ・テクノロジー集団 Uncharted Limbo Collective が、演劇『BABEL』のために制作した「手で持てるAI」。感情的な危機や孤独の相談を処理する緊急コールセンターのAI〈Babel〉を、舞台奥の1枚のスクリーンではなく、24枚の独立したLEDパネルの群れとして具現化した。各パネルは64×32ピクセルのLEDマトリクスを3Dプリントの筐体に収め、ESP32ベースのオープンソース制御基板 Livegrid（Dhruv Kumar）を元にした独自回路・バッテリー・UPSを内蔵し、ケーブルなしでWi-Fi経由の映像を同期受信する。TouchDesignerでレンダリングした1枚の映像を24枚が分担して表示するため、俳優が持ち上げ、運び、並べ替えるたびに、壁はリングにもグリッドにも散らばった画面群にもなり、顔や「Contempt: 89. Trust: 0.」といったデータを映し続ける。ファームウェア、ネットワークプロトコル、100キューのショーシステムまでスタジオで一から開発した。2026年11月、ピレウス市立劇場で初演。（展示：Piraeus Municipal Theatre（Omega Stage）, ギリシャ）",
+    "tags": [
+      "ESP32",
+      "LEDマトリクス",
+      "Wi-Fi同期",
+      "TouchDesigner",
+      "3Dプリント",
+      "舞台",
+      "AI",
+      "ギリシャ"
+    ],
+    "thumbnail": "media/babel-uncharted-limbo.jpg",
+    "addedDate": "2026-12-06",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/babel-uncharted-limbo/01.jpg",
+        "origin": "https://www.uncharted-limbo.com/content/media/images/projects/babel/babel_cover_dzeST8tqbq8.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/babel-uncharted-limbo/02.jpg",
+        "origin": "https://www.uncharted-limbo.com/content/media/images/projects/babel/babel_studio_05.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/babel-uncharted-limbo/03.jpg",
+        "origin": "https://www.uncharted-limbo.com/content/media/images/projects/babel/babel_studio_06.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/babel-uncharted-limbo/04.jpg",
+        "origin": "https://www.uncharted-limbo.com/content/media/images/projects/babel/babel_studio_07.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/babel-uncharted-limbo/05.jpg",
+        "origin": "https://www.uncharted-limbo.com/content/media/images/projects/babel/babel_studio_08.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/babel-uncharted-limbo/06.jpg",
+        "origin": "https://www.uncharted-limbo.com/content/media/images/projects/babel/babel_studio_09.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/babel-uncharted-limbo/07.jpg",
+        "origin": "https://www.uncharted-limbo.com/content/media/images/projects/babel/babel_studio_10.webp"
+      }
+    ]
+  },
+  {
+    "id": "define-moon-whyixd",
+    "title": "#define moon_（観月計画）",
+    "artist": "WHYIXD（何理互動）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.nuitsdelumiere.com/oeuvres/define-moon",
+    "sourceSite": "Nuits de Lumière au Château de Vincennes／WHYIXD／Colossal",
+    "summary": "台湾のテクノロジーアート集団 WHYIXD（何理互動）の代表作となったキネティック・ライト・インスタレーション。ポールの先に取り付けた9基の回転灯具が、モーターで高速回転するLEDの残像（視覚暫留）によって空中に満月・半月・三日月を描き出し、並んだ灯具全体で月の満ち欠けを再現する。2018年に国立交通大学で初公開（後に北京798芸術区に永久設置）されたのち、2026年版ではパリ近郊ヴァンセンヌ城の光の祭典「Nuits de Lumière」（10/15〜11/8）と台北・松山文創園区（11/6〜15）の2会場に同時展開。各会場の気温・天候をリアルタイムに取得し、温度で光の色、晴れ・雨・風などの天気で回転リズムと動きのモードを切り替える。さらに毎正時に両会場が気象データを交換し、ヴァンセンヌの月が一時的に台北の空を映すことで、1万km離れた2つの歴史的空間を「同じ月」でつないだ。（展示：Château de Vincennes（Nuits de Lumière 2026）／松山文創園区（2026原創基地節））",
+    "tags": [
+      "モーター",
+      "LED",
+      "視覚暫留",
+      "気象データ",
+      "リアルタイム",
+      "光の祭典",
+      "台湾",
+      "フランス"
+    ],
+    "thumbnail": "media/define-moon-whyixd.jpg",
+    "addedDate": "2026-12-06",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/define-moon-whyixd/01.jpg",
+        "origin": "https://www.thisiscolossal.com/wp-content/uploads/2019/01/whyixd_01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/define-moon-whyixd/02.jpg",
+        "origin": "https://www.thisiscolossal.com/wp-content/uploads/2019/01/whyixd_03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/define-moon-whyixd/03.jpg",
+        "origin": "https://www.thisiscolossal.com/wp-content/uploads/2019/01/whyixd_04.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/define-moon-whyixd/04.jpg",
+        "origin": "https://www.thisiscolossal.com/wp-content/uploads/2019/01/whyixd_05.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/define-moon-whyixd/05.jpg",
+        "origin": "https://www.thisiscolossal.com/wp-content/uploads/2019/01/whyixd_06.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/define-moon-whyixd/06.jpg",
+        "origin": "https://www.thisiscolossal.com/wp-content/uploads/2019/01/whyixd_07.jpg"
+      }
+    ]
+  },
+  {
+    "id": "aura-hellobastworkshop",
+    "title": "AURA",
+    "artist": "hellobastworkshop（Bast）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.hellobastworkshop.com/hellobastworkshop/aura/",
+    "sourceSite": "hellobastworkshop（作家サイト）",
+    "summary": "リヨンと桃園を拠点とするニューメディアアート集団 hellobastworkshop による、光の回廊型インタラクティブ・インスタレーション。長さ約7mの鋼製フレームの両側に312枚のLEDパネルを壁状に並べ、狭い通路を挟んで向かい合わせた。音楽が流れるとソフトウェアが曲の拍・盛り上がり・ブレイクをリアルタイムに解析し、動く光として組み直すため、同じ演出は二度と現れない。天井のカメラが通路を歩く来場者を追跡し、その人の「オーラ」を柔らかな光として壁に描き、二人が出会うと光が混ざり、去った後もしばらく残像が漂う。15分ごとに1曲を軸にした光と音のショーが行われ、来場者はQRコードからスマートフォンで投影映像の世界観を切り替えることもできる。DMXムービングヘッド、プロジェクター、独自のリアルタイムソフトを組み合わせ、「機械は音楽をどう感じるのか」を問う。2026年の桃園科技芸術節「Be Tokens」で初公開され、台北の松菸文創園区へ巡回した。（展示：2026 TAxT 桃園科技芸術節「Be Tokens」（中原文創園区）／2026 Songyanland Festival（松山文創園区））",
+    "tags": [
+      "LEDパネル",
+      "カメラトラッキング",
+      "音楽解析",
+      "DMX",
+      "インタラクティブ",
+      "光の回廊",
+      "台湾",
+      "フランス"
+    ],
+    "thumbnail": "media/aura-hellobastworkshop.jpg",
+    "addedDate": "2026-12-06",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/aura-hellobastworkshop/01.jpg",
+        "origin": "https://www.hellobastworkshop.com/images/works/aura-bg.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/aura-hellobastworkshop/02.jpg",
+        "origin": "https://www.hellobastworkshop.com/images/aura/20261106-1383.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/aura-hellobastworkshop/03.jpg",
+        "origin": "https://www.hellobastworkshop.com/images/aura/20261106-2219.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/aura-hellobastworkshop/04.jpg",
+        "origin": "https://www.hellobastworkshop.com/images/aura/20261106-2238.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/aura-hellobastworkshop/05.jpg",
+        "origin": "https://www.hellobastworkshop.com/images/aura/20261106-2300.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/aura-hellobastworkshop/06.jpg",
+        "origin": "https://www.hellobastworkshop.com/images/aura/20261106-2359.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/aura-hellobastworkshop/07.jpg",
+        "origin": "https://www.hellobastworkshop.com/images/aura/aura-bg-2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mechatronic-bat-fernando-palma",
+    "title": "Mazque tlein nochi omitzpanolo… / A pesar de lo que has pasado…（それでもあなたは…）",
+    "artist": "Fernando Palma Rodríguez（フェルナンド・パルマ・ロドリゲス）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://houseofgaga.com/fernando-palma-rodriguez-mazque-tlein-nochi-omitzpanolo-a-pesar-de-lo-que-has-pasado/",
+    "sourceSite": "House of Gaga（ギャラリー）／Meer",
+    "summary": "機械工学を学んだメキシコのナワ族出身アーティストが、日用品や廃材から組み上げた「メカトロニクスの生き物」たちによる個展形式のインスタレーション。中心作は、ギャラリーの天井構造から吊られた巨大なプラスチック製の機械仕掛けのコウモリで、センサーで起動するプログラムに従って翼を動かし、ときおり大量のペットボトルのキャップを「グアノ（糞）」のように床へ降らせる。冥界や夜、死と結びつく一方で受粉を担う豊穣の象徴でもあるコウモリに、雨の神トラロックのイメージを重ね、環境破壊の時代に「それでも生き延びている」自然を語る。もう一つの作品『Muro de botas』では、脚立に取り付けた使い古しの作業靴一つひとつが口を開閉して身振りし、絶滅した鳥の声を発する。剥き出しのケーブルや回路が日用品と共存する彫刻群は、ナワトル語の世界観に根ざした儀式のように反復運動を続ける。メキシコシティのHouse of Gagaで2026年11月7日から展示。（展示：House of Gaga, メキシコシティ）",
+    "tags": [
+      "メカトロニクス",
+      "センサー",
+      "モーター",
+      "廃材",
+      "キネティック",
+      "先住民文化",
+      "メキシコ"
+    ],
+    "thumbnail": "media/mechatronic-bat-fernando-palma.jpg",
+    "addedDate": "2026-12-06",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/01.jpg",
+        "origin": "https://www.meer.com/attachments/41dc5db69d17b27df3b5ac2c4dc99c68a908c748/store/fill/3444/1937/a42edd33ee7ff4460df17d9d3ea8b6fd8b1e8b589891d09035ad16e0418d/Fernando-Palma-Rodriguez-exhibition-view-Courtesy-of-the-artist-and-House-of-Gaga-Photo-by.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/02.jpg",
+        "origin": "https://www.meer.com/attachments/b80f1a75a3fc3a8583e496c19e5dbab6049f40bc/store/fill/1380/1035/46e635b7c8af3ece2fd780162beffb77191d0ea78754e3260212eee83e55/Fernando-Palma-Rodriguez-exhibition-view-Courtesy-of-the-artist-and-House-of-Gaga-Photo-by.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/03.jpg",
+        "origin": "https://www.meer.com/attachments/e9220f3861d716e4a7c6508f93775dc9c9a6c9f1/store/fill/1380/1035/cca7ca398bf1048c5a2a14a1dc23aae8191f7144692a86bf11f12adf0f59/Fernando-Palma-Rodriguez-exhibition-view-Courtesy-of-the-artist-and-House-of-Gaga-Photo-by.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/04.jpg",
+        "origin": "https://www.meer.com/attachments/c5c4cdbf1657214376bd274aed582487cff147bd/store/fill/1860/1395/7f48a950d9de6bf9aa3a1188cbfe7ad8f967b946e725d358d30fe11a121f/Fernando-Palma-Rodriguez-exhibition-view-Courtesy-of-the-artist-and-House-of-Gaga-Photo-by.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/05.jpg",
+        "origin": "https://houseofgaga.com/wp-content/uploads/2026/11/GLR4544.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/06.jpg",
+        "origin": "https://houseofgaga.com/wp-content/uploads/2026/11/GLR4587-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/07.jpg",
+        "origin": "https://houseofgaga.com/wp-content/uploads/2026/11/GLR4652.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechatronic-bat-fernando-palma/08.jpg",
+        "origin": "https://houseofgaga.com/wp-content/uploads/2026/11/GLR4654-1.jpg"
+      }
+    ]
   }
 ]
