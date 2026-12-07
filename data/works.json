@@ -12661,5 +12661,226 @@
         "origin": "https://www.afmuseet.no/content/uploads/sites/2/2026/12/Artist_Tree_inline_2.jpg"
       }
     ]
+  },
+  {
+    "id": "threads-xenofontos",
+    "title": "Threads（スレッズ）",
+    "artist": "Marina Xenofontos（マリナ・クセノフォントス）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://cyprusinvenice.org.cy/exhibitions/it-rests-to-the-bones",
+    "sourceSite": "Cyprus in Venice（第61回ヴェネチア・ビエンナーレ キプロス館）",
+    "summary": "第61回ヴェネチア・ビエンナーレ国際美術展でキプロス代表を務めた Marina Xenofontos の個展『It rests to the bones』（キュレーション：Kyle Dancewicz）の中心をなすキネティック・インスタレーション。銅板を巻いた大きな円筒21基をスチールの架台に載せ、モーターと制御基板で各円筒をそれぞれの軸まわりにゆっくり回転させ続ける。剥き出しのレンガ壁の古い倉庫空間に整然と並ぶ銅のドラムは、糸巻きや工場の機械を思わせつつ、何も生み出さない反復運動を繰り返す。オートマタや20世紀キネティック彫刻が物質に「生命感」を与えようとしたのに対し、作家の機械は生命に近いが生命ではないもの——機械的な耐久、反復の身体性、終わりのないループ——を前景化する。同展には瀕死のスズメを模したアニマトロニクス彫刻『Passer』も出品された。（展示：キプロス館（Associazione Culturale Spiazzi）, 第61回ヴェネチア・ビエンナーレ（2026/5/9〜11/22））",
+    "tags": [
+      "モーター",
+      "制御基板",
+      "銅",
+      "回転",
+      "キネティック",
+      "ヴェネチア・ビエンナーレ",
+      "キプロス"
+    ],
+    "thumbnail": "media/threads-xenofontos.jpg",
+    "addedDate": "2026-12-08",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/threads-xenofontos/01.jpg",
+        "origin": "https://cyprusinvenice.org.cy/wp-content/uploads/JPG_LaForgia_PavilionOfCyprus2026_MarinaXenofontos_0021-1500x1001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/threads-xenofontos/02.jpg",
+        "origin": "https://cyprusinvenice.org.cy/wp-content/uploads/JPG_LaForgia_PavilionOfCyprus2026_MarinaXenofontos_0031-1500x1001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/threads-xenofontos/03.jpg",
+        "origin": "https://cyprusinvenice.org.cy/wp-content/uploads/JPG_LaForgia_PavilionOfCyprus2026_MarinaXenofontos_0035-1500x1001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/threads-xenofontos/04.jpg",
+        "origin": "https://cyprusinvenice.org.cy/wp-content/uploads/JPG_LaForgia_PavilionOfCyprus2026_MarinaXenofontos_0036-1500x1001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/threads-xenofontos/05.jpg",
+        "origin": "https://cyprusinvenice.org.cy/wp-content/uploads/JPG_LaForgia_PavilionOfCyprus2026_MarinaXenofontos_0038-1500x1001.jpg"
+      }
+    ]
+  },
+  {
+    "id": "organysmo-living-temple-ledpulse",
+    "title": "ORGANYSMO — The Living Temple（オルガニスモ／生ける神殿）",
+    "artist": "LedPulse（Juan Barrera, Jesus Ortega ほか／Verum Tempus Studio）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.organysmo.com/2026/the-living-temple-sonar-barcelona",
+    "sourceSite": "ORGANYSMO（公式サイト）／Sónar+D／CC Magazine",
+    "summary": "ボリュメトリックLEDディスプレイを手がける LedPulse が、Sónar+D 2026 のためにバルセロナの Fira Gran Via に構築した30×30mの反応型建築彫刻。独自の「DragonO」モジュール165基（うち13基が可動）に97万個を超えるLED「ニューロン」を詰め込み、空間そのものに立体映像を浮かべる。160台のDMXキネティック・モーターが光の柱を昇降させ、50台の赤外線カメラが群衆の位置と動きを読み取って、人が集まり同調して動くほど神殿全体の状態が変化する。中央では光の柱が黒い水盤へ降り、タングステンの錘が水面に触れ、モーター駆動のコアが微振動の波紋を広げる。16ch以上の立体音響もリアルタイム生成され、TouchDesigner などで光・動き・音を統合。2023年にベルリンの Monopol で始まった「生きた実験場」Organysmo の第3章にあたる。（展示：Sónar 2026, Fira Gran Via, バルセロナ（2026/6/18〜20））",
+    "tags": [
+      "DMXモーター",
+      "ボリュメトリックLED",
+      "赤外線カメラ",
+      "群衆センシング",
+      "TouchDesigner",
+      "立体音響",
+      "Sónar",
+      "スペイン"
+    ],
+    "thumbnail": "media/organysmo-living-temple-ledpulse.jpg",
+    "addedDate": "2026-12-08",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/organysmo-living-temple-ledpulse/01.jpg",
+        "origin": "https://cdn.prod.website-files.com/62682e93fec0406277095e64%2F6a217ddf57f8ca647cf2c03f_Organysmo_LedPulse_Sonar_Barcelona_2026_1_poster.0000000.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/organysmo-living-temple-ledpulse/02.jpg",
+        "origin": "https://cdn.prod.website-files.com/62682e93fec0406277095e64%2F6a20755c0589323989cf4ac7_So%CC%81nar%2BD%20presents%20ORGANYSMO%20by%20LedPulse%20_%20So%CC%81nar%202026_poster.0000000.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/organysmo-living-temple-ledpulse/03.jpg",
+        "origin": "https://cdn.prod.website-files.com/62682e93fec0406277095e64%2F6a208302dd487a7419dee7ae_The_Nartex_Organysmo_LedPulse_poster.0000000.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/organysmo-living-temple-ledpulse/04.jpg",
+        "origin": "https://cdn-acn.watchity.net/acn/images/e3321203-d403-4f3f-a46f-7608ed251594/7913ab47-b29d-492b-b3aa-6b8916d7ed74.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/organysmo-living-temple-ledpulse/05.jpg",
+        "origin": "https://ccmagazine.es/wp-content/uploads/2026/06/Organysmo_SonarD_Ledpulse2.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/organysmo-living-temple-ledpulse/06.jpg",
+        "origin": "https://ccmagazine.es/wp-content/uploads/2026/06/Organysmo_SonarD_Ledpulse19.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "sol-machina-h3",
+    "title": "SOL MACHINA（ソル・マキナ）",
+    "artist": "H3（ブカレスト）／サウンド：Vlad Gîrbacia",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://h3.ro/project/sol-machina/",
+    "sourceSite": "H3（作家サイト）／Nobel Prize Museum（Nobel Week Lights 2026）",
+    "summary": "建築・インダストリアルデザイン・ロボティクスを横断するルーマニアの集団 H3 による光と音のインスタレーション。透明な大径ディスクとLEDの光輪を一列に連ね、プログラム制御された光のシーケンスと Vlad Gîrbacia のサウンドトラックによって、太陽コロナやハロ、太陽嵐を思わせる「渦」やエネルギーの核の錯視を生み出す。太陽の抽象的なエネルギーを目に見え、感じられるものへ変換する「機械」として構想され、エネルギーを受け取り、変換し、動きや感情や意味として次へ渡す人間自身を「SOL MACHINAE」と重ねる。2025年にブカレストの Spotlight で初公開、2026年にヴィリニュス光の祭典とフィレンツェの Bright Festival を巡回し、同年12月にはストックホルムの Nobel Week Lights でノーベル賞博物館の中庭に展示（核融合による恒星のエネルギー生成を解明したハンス・ベーテに関連づけて紹介）。映像：https://www.youtube.com/watch?v=n2iBZOiDXLQ（展示：Nobel Week Lights 2026, ノーベル賞博物館中庭, ストックホルム（2026/12/5〜13）／初公開：Spotlight, ブカレスト（2025））",
+    "tags": [
+      "LED",
+      "光のシーケンス",
+      "サウンド",
+      "ライトアート",
+      "光の祭典",
+      "ルーマニア"
+    ],
+    "thumbnail": "media/sol-machina-h3.jpg",
+    "addedDate": "2026-12-08",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/sol-machina-h3/01.jpg",
+        "origin": "https://h3.ro/wp-content/uploads/2026/09/20251012-DSC01617-1-1536x1024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/sol-machina-h3/02.jpg",
+        "origin": "https://h3.ro/wp-content/uploads/2026/09/20251012-DSC01725-1-1536x1024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/sol-machina-h3/03.jpg",
+        "origin": "https://h3.ro/wp-content/uploads/2026/09/20251012-DSC01738-1-1536x1024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/sol-machina-h3/04.jpg",
+        "origin": "https://h3.ro/wp-content/uploads/2026/09/20251012-DSC01745-1-1536x1024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/sol-machina-h3/05.jpg",
+        "origin": "https://h3.ro/wp-content/uploads/2026/09/20251012-DSC01767-1-1536x1024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/sol-machina-h3/06.jpg",
+        "origin": "https://h3.ro/wp-content/uploads/2026/09/20251012-DSC01814-1-1536x1024.jpg"
+      }
+    ]
+  },
+  {
+    "id": "molecular-cloud-wireframe-leroy",
+    "title": "Molecular Cloud Wireframe（モレキュラー・クラウド・ワイヤーフレーム）",
+    "artist": "Vincent Leroy（ヴァンサン・ルロワ）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.designboom.com/art/vincent-leroy-kinetic-molecular-cloud-wireframe-morocco-desert/",
+    "sourceSite": "designboom",
+    "summary": "コーチェラでも展示された球体群のキネティック彫刻「Molecular Cloud」シリーズを、フランスのキネティック・アーティスト Vincent Leroy が開いた金属格子へと翻訳した新作。モロッコ・マラケシュ近郊のアガファイ砂漠に設置され、湾曲した細いリブが交差する多数の球体の輪郭だけを描き出す。雲のような量塊を線と空隙に分解した構造は立体のマシュラビーヤ（イスラム建築の格子窓）のように視線を濾過し、鑑賞者が歩くにつれて背後の砂漠の景色を断片化する。球体群は絶えずゆっくりと動き、流動と形のあいだを行き来する。日中は重なり合う球の奥行きが際立ち、夕暮れには空とのコントラストで平面的なシルエットへと変わる、光と運動による「空間のドローイング」。（展示：アガファイ砂漠, モロッコ）",
+    "tags": [
+      "キネティック",
+      "回転",
+      "金属格子",
+      "パブリックアート",
+      "砂漠",
+      "モロッコ",
+      "フランス"
+    ],
+    "thumbnail": "media/molecular-cloud-wireframe-leroy.jpg",
+    "addedDate": "2026-12-08",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/01.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2026/11/vincent-leroy-porous-molecular-cloud-wireframe-kinetic-installation-morocco-agafay-desert-designboom-1800-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/02.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2026/11/vincent-leroy-porous-molecular-cloud-wireframe-kinetic-installation-morocco-agafay-desert-designboom-1800-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/03.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2026/11/vincent-leroy-porous-molecular-cloud-wireframe-kinetic-installation-morocco-agafay-desert-designboom-1800-3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/04.jpg",
+        "origin": "https://www.designboom.com/wp-content/dbsub/381116/2026-11-05/vincent-leroys-molecular-cloud-wireframe-explores-materiality-and-immateriality-in-moroccos-agafay-desert-1-6aec7b6a845c4.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/05.jpg",
+        "origin": "https://www.designboom.com/wp-content/dbsub/381116/2026-11-05/vincent-leroys-molecular-cloud-wireframe-explores-materiality-and-immateriality-in-moroccos-agafay-desert-2-6aec7b6a84647.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/06.jpg",
+        "origin": "https://www.designboom.com/wp-content/dbsub/381116/2026-11-05/vincent-leroys-molecular-cloud-wireframe-explores-materiality-and-immateriality-in-moroccos-agafay-desert-3-6aec7b6a8469c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/07.jpg",
+        "origin": "https://www.designboom.com/wp-content/dbsub/381116/2026-11-05/vincent-leroys-molecular-cloud-wireframe-explores-materiality-and-immateriality-in-moroccos-agafay-desert-5-6aec7b6a84757.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/molecular-cloud-wireframe-leroy/08.jpg",
+        "origin": "https://www.designboom.com/wp-content/dbsub/381116/2026-11-05/vincent-leroys-molecular-cloud-wireframe-explores-materiality-and-immateriality-in-moroccos-agafay-desert-6-6aec7b6a8479e.jpg"
+      }
+    ]
   }
 ]
