@@ -12882,5 +12882,232 @@
         "origin": "https://www.designboom.com/wp-content/dbsub/381116/2026-11-05/vincent-leroys-molecular-cloud-wireframe-explores-materiality-and-immateriality-in-moroccos-agafay-desert-6-6aec7b6a8479e.jpg"
       }
     ]
+  },
+  {
+    "id": "londe-du-midi-crespin",
+    "title": "L'Onde du Midi（ロンド・デュ・ミディ／正午の波）",
+    "artist": "Elias Crespin（エリアス・クレスピン）",
+    "year": 2020,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.eliascrespin.net/en/work/londe-du-midi-2/",
+    "sourceSite": "Elias Crespin（作家サイト）／ルーヴル美術館プレスリリース",
+    "summary": "ルーヴル美術館がピラミッド完成30周年を記念して委嘱した、ベネズエラ出身のキネティック・アーティスト Elias Crespin による常設作品。シュリー翼・方形中庭（クール・カレ）南東角の「正午の階段（Escalier du Midi）」上部の吹き抜けに、128本の塗装アルミ管を見えないほど細いナイロン糸で吊り、それぞれの糸をモーターで巻き上げ・繰り出す。静止時には長さ約9.5mの水平な一枚の面になる管の列が、数値アルゴリズムで制御されたシーケンスに従って高さ3〜4.5mの空間をゆっくりとうねり、重力から解き放たれたかのような非線形の波を描き続ける。コンピューター科学者だった両親の影響を受けた作家の「Plano Flexionante（たわむ平面）」シリーズの一作で、古典建築の柱列のなかに数学と運動の詩を持ち込む。素材：塗装アルミニウム、ナイロン、モーター、コンピューター、電子インターフェース。（展示：ルーヴル美術館（シュリー翼・正午の階段）, パリ（2020年1月25日〜常設））",
+    "tags": [
+      "モーター",
+      "アルゴリズム制御",
+      "吊り下げ",
+      "キネティック",
+      "常設",
+      "美術館",
+      "ルーヴル",
+      "フランス",
+      "ベネズエラ"
+    ],
+    "thumbnail": "media/londe-du-midi-crespin.jpg",
+    "addedDate": "2026-12-09",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/londe-du-midi-crespin/01.jpg",
+        "origin": "https://www.eliascrespin.net/wp-content/uploads/2020/06/Onde-du-midi-4.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/londe-du-midi-crespin/02.jpg",
+        "origin": "https://www.eliascrespin.net/wp-content/uploads/2020/06/Onde-du-midi-2.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/londe-du-midi-crespin/03.jpg",
+        "origin": "https://www.eliascrespin.net/wp-content/uploads/2020/06/Onde-du-midi-b.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/londe-du-midi-crespin/04.jpg",
+        "origin": "https://www.archaeology.wiki/wp-content/uploads/2020/01/Louvre_crespin.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/londe-du-midi-crespin/05.jpg",
+        "origin": "https://collections.louvre.fr/media/cache/medium/0000000021/0000472801/0001341166_OG.JPG"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/londe-du-midi-crespin/06.jpg",
+        "origin": "https://nathalie-david.de/wp-content/uploads/2017/09/%C2%A96_NATHALIE_DAVID_CRESPIN.png"
+      }
+    ]
+  },
+  {
+    "id": "floating-codes-deep-red-baecker",
+    "title": "Floating Codes – deep red edition（フローティング・コード 深紅版）",
+    "artist": "Ralf Baecker（ラルフ・ベッカー）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://rlfbckr.io/project/fcr",
+    "sourceSite": "Ralf Baecker（作家サイト）",
+    "summary": "機械と知覚の内部構造を物理的な装置として可視化してきたドイツのアーティスト Ralf Baecker が、人工ニューラルネットワーク——現代の機械学習の基盤となる構造——の内部の働きと隠れた美学を露わにする光と音のサイト・スペシフィック・インスタレーション『Floating Codes』を、深紅の光で再構成した新版。暗い展示室の床一面に細いロッドと赤い光点が林立し、ネットワークの「ニューロン」として明滅しながら光と音を生み出すことで、展示空間そのものがひとつの「人工神経有機体（Artificial Neural Organism）」になる。鑑賞者はその内部を歩き回り、意識の外側で進む機械の認知（N・キャサリン・ヘイルズのいう「非意識的認知」）を身体で体験する。2026年、リュブリャナの Kapelica Gallery／Kersnikova Institute で発表され、同年に深圳国際美術館（SIMoA）の第1回深圳アート＆テクノロジー・ビエンナーレにも出品。（展示：Kapelica Gallery／Kersnikova Institute, リュブリャナ（2026）／深圳アート＆テクノロジー・ビエンナーレ, 深圳国際美術館 SIMoA（2026））",
+    "tags": [
+      "ニューラルネットワーク",
+      "LED",
+      "光",
+      "サウンド",
+      "電子回路",
+      "人工生命",
+      "メディアアート",
+      "ドイツ"
+    ],
+    "thumbnail": "media/floating-codes-deep-red-baecker.jpg",
+    "addedDate": "2026-12-09",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/01.jpg",
+        "origin": "https://rlfbckr.io/images/project/head/fcr/fc_red_shenzhen-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/02.jpg",
+        "origin": "https://rlfbckr.io/images/project/head/fcr/fc_red_shenzhen-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/03.jpg",
+        "origin": "https://rlfbckr.io/images/project/head/fcr/fc_red_shenzhen-3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/04.jpg",
+        "origin": "https://rlfbckr.io/images/project/2/fcr/fc_red_ljub-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/05.jpg",
+        "origin": "https://rlfbckr.io/images/project/2/fcr/fc_red_ljub-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/06.jpg",
+        "origin": "https://rlfbckr.io/images/project/2/fcr/fc_red_ljub-3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/07.jpg",
+        "origin": "https://rlfbckr.io/images/project/2/fcr/fc_red_ljub-4.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/floating-codes-deep-red-baecker/08.jpg",
+        "origin": "https://rlfbckr.io/images/project/2/fcr/fc_red_ljub-5.jpg"
+      }
+    ]
+  },
+  {
+    "id": "in-all-chaos-random-international",
+    "title": "In all chaos there is a cosmos（すべての混沌のなかに秩序がある）",
+    "artist": "Random International（ランダム・インターナショナル／Hannes Koch、Florian Ortkrass）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://newswell.ghost.io/random-international-in-all-chaos-there-is-a-cosmos-zero-10-art-basel-miami-beach",
+    "sourceSite": "Random International／HOFA.io プレスリリース（Art Basel Zero 10）",
+    "summary": "『Rain Room』で知られる Random International が、アート・バーゼル・マイアミビーチ2026のデジタル時代の芸術のためのプラットフォーム「Zero 10」（キュレーション：Karen Archey、Eli Scheinman）で初公開した、3点組の反応型ライト・スカルプチャーの新シリーズ。暗い空間に浮かぶ無数の光点が群れのように集まり、目の前に立つ鑑賞者の動きを光の人影として映し返したかと思うと、やがてその人の形を離れて独自に動き出す。作家はこの「群れる光」を、一人ひとりの人間の姿を一時的にまとう集合知性と位置づけ、身体化されたAIが急速に日常へ入り込む時代に、自分のように動きながら自律して存在する「見知らぬ知性」と本能や動きや感覚を通じて出会う体験を提示する。鏡が鑑賞者を追って向きを変える『Audience』（2008）、LEDの立体グリッドに身体を描く『Future Self』シリーズに連なる作品で、Hannes Koch は「ピクセルの解放」により厳格なグリッドから素材を自由にすることを語っている。映像：https://www.dailymotion.com/video/xc24b0e（展示：Zero 10『Generation』, Art Basel Miami Beach 2026, ブースZ7, マイアミビーチ（2026/12/2〜6））",
+    "tags": [
+      "LED",
+      "光点の群れ",
+      "モーション反応",
+      "インタラクティブ",
+      "AI",
+      "ライト・スカルプチャー",
+      "アート・バーゼル",
+      "イギリス",
+      "ドイツ"
+    ],
+    "thumbnail": "media/in-all-chaos-random-international.jpg",
+    "addedDate": "2026-12-09",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/in-all-chaos-random-international/01.jpg",
+        "origin": "https://media-vault-usw1.s3.us-west-1.amazonaws.com/4499373/primary-photo.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/in-all-chaos-random-international/02.jpg",
+        "origin": "https://media-vault-usw1.s3.us-west-1.amazonaws.com/4500300/random-secondary-originals.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/in-all-chaos-random-international/03.jpg",
+        "origin": "https://fadmagazine.com/wp-content/uploads/Random-International.-copy-scaled.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kinetic-walkers-backes",
+    "title": "Kinetic Walkers（キネティック・ウォーカーズ）",
+    "artist": "Martin Backes（マーティン・バックス）／ロボット開発・プログラミング：Michael Ang, Martin Backes",
+    "year": 2020,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.martinbackes.com/portfolio/kinetic-walkers",
+    "sourceSite": "Martin Backes（作家サイト）",
+    "summary": "ベルリンを拠点とするアーティスト Martin Backes が、振付家 Moritz Ostruschnjak と劇場ビーレフェルト（Tanz Bielefeld）のために制作したダンス作品『NOOSTOPIA』から生まれたインタラクティブ・ロボット・インスタレーション。皮をむいた木の枝を組んだ三脚状の骨格を、関節部のサーボモーターと3Dプリント部品でつなぎ、複数の「歩く枝」の群れとして床の上を這い、立ち上がり、よろめかせる。ロボットはリアルタイムのライブ操作のほか、動きを記録して再生する機能を含むプリプログラム制御でも動き、舞台ではダンサーと共演した。自然から生まれたものと人がつくったものの境界、そして非常に長い時間軸で見たとき技術もまた人間と絡み合う一種の「進化」なのではないかという問いを、枝という素朴な素材と機械の動きで投げかける。素材：木の枝、サーボモーター、3Dプリント部品、電子部品、ケーブル、コンピューター、自作プログラム、コントローラー。映像：https://youtu.be/bZLszG9fiNc（展示：Theater Bielefeld（NOOSTOPIA）, ビーレフェルト, ドイツ（2020））",
+    "tags": [
+      "サーボモーター",
+      "3Dプリント",
+      "木の枝",
+      "リアルタイム制御",
+      "モーション記録",
+      "ダンス",
+      "劇場",
+      "ドイツ"
+    ],
+    "thumbnail": "media/kinetic-walkers-backes.jpg",
+    "addedDate": "2026-12-09",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-walkers-backes/01.jpg",
+        "origin": "https://www.martinbackes.com/images/2019/12/Kinetic-Walker_01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-walkers-backes/02.jpg",
+        "origin": "https://www.martinbackes.com/images/2019/12/Kinetic-Walker_03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-walkers-backes/03.jpg",
+        "origin": "https://www.martinbackes.com/images/2019/12/Kinetic-Walker_07.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-walkers-backes/04.jpg",
+        "origin": "https://www.martinbackes.com/images/2019/12/Kinetic-Walker_08.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-walkers-backes/05.jpg",
+        "origin": "https://www.martinbackes.com/images/2019/12/Kinetic-Walker_09.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-walkers-backes/06.jpg",
+        "origin": "https://www.martinbackes.com/images/2020/05/Kinetic_Walkers_880px.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kinetic-walkers-backes/07.jpg",
+        "origin": "https://www.martinbackes.com/images/2019/12/NOOSTOPIA_2235.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/bZLszG9fiNc",
+        "poster": "https://img.youtube.com/vi/bZLszG9fiNc/hqdefault.jpg"
+      }
+    ]
   }
 ]
