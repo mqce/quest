@@ -13109,5 +13109,309 @@
         "poster": "https://img.youtube.com/vi/bZLszG9fiNc/hqdefault.jpg"
       }
     ]
+  },
+  {
+    "id": "seven-suns-uva",
+    "title": "Seven Suns（セブン・サンズ／七つの太陽）",
+    "artist": "United Visual Artists（UVA）／制作・プログラミング：Vincent de Belleval、サウンド：Daniel Junior Thibault",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.uva.co.uk/features/seven-suns",
+    "sourceSite": "UVA（作家サイト）",
+    "summary": "ロンドンを拠点とするアート・スタジオ United Visual Artists（UVA）が、バルセロナのガウディ建築カサ・バトリョの現代美術プログラム「Casa Batlló Contemporary」の委嘱で制作したキネティック・インスタレーション。細い三脚に支えられた7枚の円形ミラーが展示室に一列に並び、モーターで絶えずゆっくりと回転する。鏡の向きが揃って一瞬だけ秩序ある隊形が現れては、またほどけていく。7という数は人類最古の時間の単位である「週」を、動きそのものは不規則でゆるやかな自然の周期を思わせ、鏡に映り込む窓や鑑賞者の姿が回転とともに入れ替わることで、空間と時間の感覚が少しずつ見慣れないものに変わっていく。素材：ミラー、モーター、アルミニウム、電子回路、コード。映像：https://vimeo.com/1206782755（展示：Casa Batlló Contemporary, バルセロナ（2026））",
+    "tags": [
+      "モーター",
+      "ミラー",
+      "回転",
+      "アルゴリズム制御",
+      "サウンド",
+      "キネティック",
+      "カサ・バトリョ",
+      "スペイン",
+      "イギリス"
+    ],
+    "thumbnail": "media/seven-suns-uva.jpg",
+    "addedDate": "2026-12-10",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/01.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747082876-P3J08IPCRSV0AFJFGZET/SS01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/02.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747082935-9OHN40QQWYT55NCPME18/SS02.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/03.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747085154-PJ30J1RANOLCSWQ2VQ2B/SS03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/04.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747086276-QGWF1976WN7A7H9TU5F6/SS04.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/05.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747088632-D0N8DSW0P268UDQJ42U8/SS05.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/06.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747089213-0K023JH0HSJENIYZP9FS/SS06.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/07.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747090329-5B0WKT368RTSOS85HZIJ/SS07.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/seven-suns-uva/08.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1783087171728-DSB07XGKYBZTJ78KQAJV/thumb.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://player.vimeo.com/video/1206782755",
+        "poster": "media/candidates/seven-suns-uva/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": "photon-spectra-studio",
+    "title": "PHOTON（フォトン）",
+    "artist": "SPECTRA STUDIO（クリエイティブ・ディレクター：Carrie Chen、テクニカル・ディレクター：Harvey Moon、メディア・アーティスト：Mark Hashimoto、プロデューサー：China Smith）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://spectra.studio/posts/photon",
+    "sourceSite": "SPECTRA STUDIO（作家サイト）／Mark Hashimoto（ポートフォリオ）",
+    "summary": "ロサンゼルスの SPECTRA STUDIO が自社開発したキネティック・ライティング・インスタレーション。トラスや支柱の先端に取り付けた自作ロボットが、放射状に伸びる複数のLED光棒を回転・傾斜させ、多数のユニットが一斉に同期して動くことで「光そのものを身体を持つパフォーマー」として振り付ける。動きは音楽スコアに合わせたダンスのように構成されるほか、来場者のインタラクションによってゆるやかに変化させることもでき、構成や空間・雰囲気に合わせて組み替えられる柔軟なシステムとして設計されている。TouchDesigner による制御システム、Unreal Engine によるプリビジュアライゼーション、DMX・OSC・Python・GLSL を組み合わせて開発され、2026年にロサンゼルスの Flux Digital Arts Festival で発表された。素材・技術：カスタム・ロボティクス、LED光棒、DMX、TouchDesigner、Unreal Engine、ジェネラティブ制御ソフトウェア。（展示：Flux Digital Arts Festival, ロサンゼルス（2026））",
+    "tags": [
+      "ロボティクス",
+      "LED",
+      "DMX",
+      "TouchDesigner",
+      "Unreal Engine",
+      "ジェネラティブ",
+      "ライティング",
+      "キネティック",
+      "アメリカ"
+    ],
+    "thumbnail": "media/photon-spectra-studio.jpg",
+    "addedDate": "2026-12-10",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/01.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/DSC00062-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/02.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/IMG_0096-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/03.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/IMG_0115-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/04.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/PXL_20260425_031933346.MP_.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/05.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/PXL_20260426_023506107.RAW-01-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/06.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/Photon_Web_2.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/07.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/Photon_Web_3.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/photon-spectra-studio/08.jpg",
+        "origin": "https://markhashimoto.org/wp-content/uploads/2026/06/PHOTON_PrototypeDocumentation.png"
+      }
+    ]
+  },
+  {
+    "id": "mechanical-oracle-graham-plumb",
+    "title": "The Mechanical Oracle（メカニカル・オラクル／機械仕掛けの神託）",
+    "artist": "Graham Plumb（グラハム・プラム）／ソフトウェア：Stephen Braitsch",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.grahamplumb.uk/projects/mechanical-oracle",
+    "sourceSite": "Graham Plumb（作家サイト）",
+    "summary": "サンフランシスコで多数のミュージアム展示を手がけてきたインタラクション・デザイナー／アーティスト Graham Plumb による「演じる機械」。幅約3mのテーブル状の構造物に黒い磁性流体（フェロフルイド）のプールを張り、その下に並んだ11台のユニット（計約180個の希土類磁石）をモーターで一つずつ上下させることで、油の表面に7セグメント風の文字を棘状に盛り上がらせて「書く」。頭上に吊った背面投影スクリーンの映像が鏡のような油面に映り込み、浮かび上がる言葉や顔と、立ち上がっては崩れる液体の文字が重なり合う。詩やエッセイ、気候報告書などを題材にした20以上の振付シーケンスを、音楽・朗読・映像・俳優やアクロバットの出演と組み合わせ、約90分・二幕の上演として構成。占い師が反射面を覗き込む「スクライング」を現代の機械で演じ直す。Stephen Braitsch と共作した『Magnetic Letterpress』（2016）の機構を発展させたもので、フレームはサンフランシスコのエクスプロラトリアムの工房で溶接された。素材・技術：フェロフルイド、希土類磁石、モーター、自作モータードライバ基板、水切りアルミフレーム、3Dプリント部品、背面投影、openFrameworks 製タイムライン制御ソフト。（展示：サンフランシスコ（制作：Exploratorium 工房ほか））",
+    "tags": [
+      "磁性流体",
+      "フェロフルイド",
+      "モーター",
+      "磁石",
+      "自作基板",
+      "プロジェクション",
+      "openFrameworks",
+      "パフォーマンス",
+      "アメリカ"
+    ],
+    "thumbnail": "media/mechanical-oracle-graham-plumb.jpg",
+    "addedDate": "2026-12-10",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/mechanical-oracle-graham-plumb/01.jpg",
+        "origin": "https://cdn.prod.website-files.com/610824d024db85d940050992/6a7a3f93295f90eb53e14fd7_Jose%20and%20Table_02%20smaller.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechanical-oracle-graham-plumb/02.jpg",
+        "origin": "https://cdn.prod.website-files.com/610824d024db850ae205095d/6a7a4273c91fc559dd7e29c4_Oil%20Detail%20smaller%20for%20web.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechanical-oracle-graham-plumb/03.jpg",
+        "origin": "https://cdn.prod.website-files.com/610824d024db850ae205095d/6a7a4fe6ff245d435bf16d9f_DSC00052%20letter%20%27i%27%20TIDIED%20UP%20colorful%20FOR%20WEB.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mechanical-oracle-graham-plumb/04.jpg",
+        "origin": "https://cdn.prod.website-files.com/610824d024db850ae205095d/610824d024db85040d050cea_magnetic-letterpress-hero.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "waves-daniel-palacios",
+    "title": "Waves（ウェーブズ）",
+    "artist": "Daniel Palacios（ダニエル・パラシオス）",
+    "year": 2007,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://cultivamoscultura.com/waves/",
+    "sourceSite": "Cultivamos Cultura／Daniel Palacios Studio",
+    "summary": "スペインのアーティスト Daniel Palacios による、一本の長いロープが空中に三次元の波を描くインタラクティブ・キネティック・インスタレーションの代表作（試作2006年、本制作2007年）。音叉のような構造に支えられた両端の2基のモーター（タービン）がロープを高速回転させ、残像によって正弦波の「定常波」が浮かび上がる。同時に、空気を切るロープ自体が風切り音を発し、形と音がひとつの要素として生まれる。センサーが周囲の人数と動きを検知して回転を変化させるため、誰もいないときは無音の一本の直線だが、鑑賞者が動くほど調和した正弦波と倍音の段階を経て、不規則な音を伴う混沌とした形へと移り変わる。LABoral（ヒホン）の展覧会『Visualizing Sound』（2012）など世界各地で展示され、Vimeo の映像は20万回以上再生された。素材・技術：ロープ、モーター、モーション検知センサー、電子回路、残像（パーシステンス・オブ・ビジョン）、サウンド。映像：https://vimeo.com/12075151（展示：LABoral Centro de Arte, ヒホン『Visualizing Sound』（2012）ほか各地）",
+    "tags": [
+      "モーター",
+      "ロープ",
+      "定常波",
+      "残像",
+      "センサー",
+      "サウンド",
+      "インタラクティブ",
+      "キネティック",
+      "スペイン"
+    ],
+    "thumbnail": "media/waves-daniel-palacios.jpg",
+    "addedDate": "2026-12-10",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/01.jpg",
+        "origin": "https://todayinart.com/wp-content/uploads/2012/05/DanielPalacios_Waves_MONTAJE_observatori14.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/02.jpg",
+        "origin": "https://todayinart.com/wp-content/uploads/2012/05/DanielPalacios_Waves_MONTAJE_namoc02.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/03.jpg",
+        "origin": "https://todayinart.com/wp-content/uploads/2012/05/DanielPalacios_Waves_MONTAJE_detalle_instalacion04.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/04.jpg",
+        "origin": "https://www.arch2o.com/wp-content/uploads/2012/04/Arch2O-waves-daniel-palacios-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/05.jpg",
+        "origin": "https://www.arch2o.com/wp-content/uploads/2012/04/Arch2O-waves-daniel-palacios-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/06.jpg",
+        "origin": "https://www.arch2o.com/wp-content/uploads/2012/04/Arch2O-waves-daniel-palacios-3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/07.jpg",
+        "origin": "https://www.arch2o.com/wp-content/uploads/2012/04/Arch2O-waves-daniel-palacios-4.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/waves-daniel-palacios/08.jpg",
+        "origin": "https://www.arch2o.com/wp-content/uploads/2012/04/Arch2O-waves-daniel-palacios-5.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://player.vimeo.com/video/12075151",
+        "poster": "media/candidates/waves-daniel-palacios/01.jpg"
+      }
+    ]
+  },
+  {
+    "id": "exploded-views-jim-campbell",
+    "title": "Exploded Views（エクスプローデッド・ビューズ）",
+    "artist": "Jim Campbell（ジム・キャンベル）",
+    "year": 2011,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.sfmoma.org/exhibition/jim-campbell",
+    "sourceSite": "SFMOMA（サンフランシスコ近代美術館）／Jim Campbell（作家サイト）",
+    "summary": "低解像度LEDによる映像表現の先駆者として知られるサンフランシスコのメディア・アーティスト Jim Campbell が、SFMOMA のハース・アトリウムのために制作した大規模な光の彫刻。2,880個のコンピューター制御のLED球を天井から吊り下げてシャンデリアのような立体グリッドを構成し、映像を三次元に「分解」する。近くで見ると無数の光点のちらつきにしか見えないが、離れたり周囲を歩いたりすると、影のような人影や鳥の群れが現れては消える。上映された4本の映像は約2か月ごとに入れ替わり、Alonzo King LINES Ballet とのダンス、鳥の群れ、サンフランシスコの歩行者、ボクシングの試合をとらえたもので、人間が限られた視覚情報からどのように像を読み取るのか、認識の境界を探る。同コンセプトの『Exploded View』シリーズは各地で展示されている。素材：LED 2,880個、カスタム電子回路。（展示：SFMOMA ハース・アトリウム, サンフランシスコ（2011/11/5〜2012/10/23））",
+    "tags": [
+      "LED",
+      "低解像度ディスプレイ",
+      "カスタム電子回路",
+      "光の彫刻",
+      "映像",
+      "知覚",
+      "美術館",
+      "アメリカ"
+    ],
+    "thumbnail": "media/exploded-views-jim-campbell.jpg",
+    "addedDate": "2026-12-10",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/exploded-views-jim-campbell/01.jpg",
+        "origin": "https://cdn.prod.website-files.com/63495c99667b34725c45e93f/655d2543b5b1ec6ac6955e07_Campbell-ExplodedViews_04-sm.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/exploded-views-jim-campbell/02.jpg",
+        "origin": "https://i.pinimg.com/736x/8f/de/a1/8fdea1abd2f32868b7216fb81f06799d.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/exploded-views-jim-campbell/03.jpg",
+        "origin": "https://i.pinimg.com/736x/1b/fb/40/1bfb404e529abc5b0b277ad3ce5295ad.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/exploded-views-jim-campbell/04.jpg",
+        "origin": "https://www.theyellowsparrow.com/wp-content/uploads/2015/11/Jim-Campbell-Exploded-Views.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/exploded-views-jim-campbell/05.jpg",
+        "origin": "https://i.pinimg.com/736x/44/13/9c/44139c8a18d8b12ec509ed5fae9f1fa7.jpg"
+      }
+    ]
   }
 ]
