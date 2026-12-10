@@ -13413,5 +13413,297 @@
         "origin": "https://i.pinimg.com/736x/44/13/9c/44139c8a18d8b12ec509ed5fae9f1fa7.jpg"
       }
     ]
+  },
+  {
+    "id": "breaking-the-surface-staal",
+    "title": "Breaking the Surface（ブレイキング・ザ・サーフェス）",
+    "artist": "Bjørn Staal（ビョルン・スタール）／Scandinavian Design Group、Abida、Intek、Ctrl+N",
+    "year": 2014,
+    "category": "installation",
+    "source": "x",
+    "sourceUrl": "https://x.com/_nonfigurativ_/status/2130944390524748173",
+    "sourceSite": "X（@_nonfigurativ_）／void（https://void.as/project/breaking-the-surface）／designboom",
+    "summary": "ノルウェーの石油会社 Lundin Norway の創立10周年のために制作された大規模なインタラクティブ・キネティック・インスタレーション。地質学者が地震探査データから再構成する「海底下の地形」を抽象化し、1階と2階の床スラブを貫く529本のアクリル管のマトリクスで表現した。管はそれぞれ専用のサーボモーター（Beckhoff AM8121）で個別に上下し、EtherCAT で1ms周期に同期制御されることで、1階では岩のような有機的な起伏、2階では波打つ海面として現れる。床下のセンサーと4台の深度カメラが来場者を検知すると、真下にいる人の周りだけ管が持ち上がって“保護ドーム”を形成し、その逆の動きが上階の海面に波紋のように伝わる。制御アプリは openFrameworks で開発。内部には原油サンプルを封じた結晶が吊られ、歩き回ることで姿を現す。2014年にスタヴァンゲルのエネルギー見本市 ONS で初公開され、その後オスロ近郊リサカーの本社に常設された。作者本人が2026年12月にXで記録映像を公開。素材：アクリル管529本、サーボモーター529基、EtherCAT、センサーフロア、深度カメラ。（展示：ONS 2014, スタヴァンゲル／Lundin Norway 本社, リサカー（常設））",
+    "tags": [
+      "サーボモーター",
+      "EtherCAT",
+      "キネティック",
+      "アクリル管",
+      "深度カメラ",
+      "センサーフロア",
+      "openFrameworks",
+      "インタラクティブ",
+      "ノルウェー"
+    ],
+    "thumbnail": "media/breaking-the-surface-staal.jpg",
+    "addedDate": "2026-12-11",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/01.jpg",
+        "origin": "https://void.as/uploads/images/Breaking-the-Surface/Breaking_the_Surface_Lundin_2015_002.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/02.jpg",
+        "origin": "https://void.as/uploads/images/Breaking-the-Surface/Breaking_the_Surface_Lundin_2015_001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/03.jpg",
+        "origin": "https://pbs.twimg.com/ext_tw_video_thumb/2130944367690915840/pu/img/3tahvEjcH3g-ShdM.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/04.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2014/10/ctrl-n-scandinavian-design-group-abida-intek-breaking-the-surface-lundin-interactive-installation-designboom-01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/05.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2014/10/ctrl-n-scandinavian-design-group-abida-intek-breaking-the-surface-lundin-interactive-installation-designboom-04.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/06.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2014/10/ctrl-n-scandinavian-design-group-abida-intek-breaking-the-surface-lundin-interactive-installation-designboom-06.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/07.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2014/10/ctrl-n-scandinavian-design-group-abida-intek-breaking-the-surface-lundin-interactive-installation-designboom-07.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/breaking-the-surface-staal/08.jpg",
+        "origin": "https://www.designboom.com/wp-content/uploads/2014/10/ctrl-n-scandinavian-design-group-abida-intek-breaking-the-surface-lundin-interactive-installation-designboom-09.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kuka-twinbots-elastique",
+    "title": "KUKA Twinbots（クーカ・ツインボッツ）",
+    "artist": "Elastique.（エラスティーク／Andreas Schimmelpfennig、Christoph Grosse Hovest ほか）／ダンサー：Kevin Le、David Le",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.elastique.de/kuka-twinbots",
+    "sourceSite": "Elastique.（制作者サイト）／Red Dot（Grand Prix 2026）",
+    "summary": "ドイツ・アウクスブルクにある産業用ロボットメーカー KUKA のカスタマー・エクスペリエンス・センターのために、ケルンのクリエイティブ・エージェンシー Elastique. が制作した空間ロボティック・インスタレーション。一卵性双生児のストリートダンサー Kevin と David Le の動きをモーションキャプチャで取り込み、2台の大型産業用ロボットアームの振付に変換した。各アームは縦長のディスプレイを掲げ、背後の大型LEDウォールの映像・サウンドと完全に同期して動く。物語は厳密なシンクロから次第に個性が分かれていく展開で、プログラムされた動きと人間の表現の境界をぼかしていく。C4Dアニメーション、モーションキャプチャ・データ、KUKA の制御系をつなぐ独自コードはすべて社内開発で、制作チーム自らモックアップで“ロボットになって”踊りながら動きを詰めたという。Red Dot Award: Brands & Communication Design 2026 で Grand Prix を受賞。素材：KUKA 産業用ロボットアーム×2、ディスプレイ、LEDウォール、モーションキャプチャ、サウンド。（展示：KUKA Customer Experience Center, アウクスブルク（ドイツ））",
+    "tags": [
+      "産業用ロボットアーム",
+      "KUKA",
+      "モーションキャプチャ",
+      "LEDウォール",
+      "ディスプレイ",
+      "ダンス",
+      "振付",
+      "ドイツ"
+    ],
+    "thumbnail": "media/kuka-twinbots-elastique.jpg",
+    "addedDate": "2026-12-11",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/01.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/01-Elastique-KUKA-TWINBOTS-2025-Full-Bleed-Image-1920x1080.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/02.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/03-Elastique-KUKA-TWINBOTS-2025-Full-Bleed-Image-1920x1080.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/03.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/05-Elastique-KUKA-TWINBOTS-2025-One-Image-1920x1080.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/04.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/06-Elastique-KUKA-TWINBOTS-2025-Carousel-Cut-01-1920x1080.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/05.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/06-Elastique-KUKA-TWINBOTS-2025-Carousel-Cut-02-1920x1080.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/06.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/06-Elastique-KUKA-TWINBOTS-2025-Carousel-Cut-03-1920x1080.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/07.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/06-Elastique-KUKA-TWINBOTS-2025-Carousel-Cut-04-1920x1080.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/kuka-twinbots-elastique/08.jpg",
+        "origin": "https://www.elastique.de/wp-content/uploads/2026/04/02-Elastique-KUKA-TWINBOTS-2025-Three-Images-02-1280x1707.jpg"
+      }
+    ]
+  },
+  {
+    "id": "bone-voyage-sano-haruhana",
+    "title": "BONE VOYAGE（ボーン・ボヤージュ）",
+    "artist": "Fushi Sano + Mio Haruhana（フシ・サノ＋ミオ・ハルハナ）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.designart.jp/designarttokyo2026/exhibitions/13818",
+    "sourceSite": "DESIGNART TOKYO 2026（公式）／designboom／GMO DESIGN AWARD 2026",
+    "summary": "「聞こえ」そのものを音響体験の構成要素として設計する Fushi Sano と、幾何学構造に振る舞いを実装する動的プロダクトを手がける Mio Haruhana のユニットによる、鑑賞者の頭部に直接「音を注入」するためのインターフェース作品。独立して駆動する3基のアーム型デバイスで構成され、駆動部の多関節スライドリンク機構は単一のモーター制御でありながら、植物のツタや人間の指を思わせる有機的で滑らかな動きを生む。各アームの先端には骨伝導スピーカーが組み込まれ、頭部に接地すると頭蓋骨そのものが振動板となり、鼓膜を介さずに都市の環境音やそれを加工したノイズが知覚される。アームが触れているあいだだけ音が鳴り、離れれば止まる――どこに、いつ、どれだけの強さで触れるかがそのまま体験の構成になっており、「見知らぬ何者かの記憶を脳内に直接注入される」かのような聴取体験をつくり出す。DESIGNART TOKYO 2026 の UNDER 30 に選出。素材：多関節スライドリンク機構、モーター、骨伝導スピーカー、制御システム。（展示：東京ミッドタウン ガレリア 2F, 東京（DESIGNART TOKYO 2026, 2026/10/16〜11/4））",
+    "tags": [
+      "ロボットアーム",
+      "リンク機構",
+      "モーター",
+      "骨伝導スピーカー",
+      "サウンドアート",
+      "インタラクティブ",
+      "DESIGNART TOKYO",
+      "日本"
+    ],
+    "thumbnail": "media/bone-voyage-sano-haruhana.jpg",
+    "addedDate": "2026-12-11",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/bone-voyage-sano-haruhana/01.jpg",
+        "origin": "https://www.designart.jp/designarttokyo2026/cms/wp-content/uploads/2026/07/main-5.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bone-voyage-sano-haruhana/02.jpg",
+        "origin": "https://gmo-design-award.com/images/works/023_01.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bone-voyage-sano-haruhana/03.jpg",
+        "origin": "https://www.tokyo-midtown.com/jp/event/designlive/resources/img/designart-tokyo/img01.webp?v=20260907"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/bone-voyage-sano-haruhana/04.jpg",
+        "origin": "https://i.ytimg.com/vi/n1upebP0GGg/maxresdefault.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/n1upebP0GGg",
+        "poster": "media/candidates/bone-voyage-sano-haruhana/04.jpg"
+      }
+    ]
+  },
+  {
+    "id": "more-more-leaky-mohri",
+    "title": "Moré Moré (Leaky)（モレモレ）",
+    "artist": "毛利悠子（Yuko Mohri）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://thebass.org/art/yuko-mohri-unviolated-imperfection/",
+    "sourceSite": "The Bass（マイアミビーチ）／Tanya Bonakdar Gallery／Sculpture Magazine",
+    "summary": "東京の地下鉄駅で駅員がバケツやビニール、ホースで即席に雨漏りに対処する光景から着想を得た、毛利悠子の代表的シリーズ。ポンプとチューブで水を循環させ、各地で集めた日用品や中古品――バケツ、ボトル、鍋、長靴、ビニール袋など――の間を水が漏れ、滴り、溜まっていく。漏水を止めるための“非効率な修理システム”そのものが、重力・時間・偶然に支配された音と動きの連鎖反応となり、空間全体を一種の自動演奏装置に変える。2024年ヴェネチア・ビエンナーレ日本館の個展「Compose」でも中心作品として展示された。2026年9月からは米国初の美術館個展『Unviolated Imperfection』（The Bass, マイアミビーチ）で、マイアミで調達したオブジェを用いた新バージョンが展示され、腐りゆく果物の水分変化を電子音と光に変える『Decomposition』、マイアミの波の記録を自動演奏ピアノが奏でる『Piano Solo』とともに紹介されている。素材：ポンプ、チューブ、水、現地で集めた日用品・中古品、電子回路。（展示：The Bass, マイアミビーチ（2026/9/17〜2027/5/30）／シリーズは2009年〜）",
+    "tags": [
+      "ポンプ",
+      "水",
+      "キネティック",
+      "ファウンド・オブジェクト",
+      "サウンド",
+      "自動演奏",
+      "美術館",
+      "日本"
+    ],
+    "thumbnail": "media/more-more-leaky-mohri.jpg",
+    "addedDate": "2026-12-11",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/more-more-leaky-mohri/01.jpg",
+        "origin": "https://static-assets.artlogic.net/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/ws-tanyabonakdargallery/usr/exhibitions/images/exhibitions/974/2026-09-17-the-bass-museum-yuko-mohri-photo-by-zaire-aranguren-018.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/more-more-leaky-mohri/02.jpg",
+        "origin": "https://static-assets.artlogic.net/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/ws-tanyabonakdargallery/usr/exhibitions/images/exhibitions/974/2026-09-17-the-bass-museum-yuko-mohri-photo-by-zaire-aranguren-023.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/more-more-leaky-mohri/03.jpg",
+        "origin": "https://static-assets.artlogic.net/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/ws-tanyabonakdargallery/usr/exhibitions/images/exhibitions/974/2026-09-17-the-bass-museum-yuko-mohri-photo-by-zaire-aranguren-034.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/more-more-leaky-mohri/04.jpg",
+        "origin": "https://i0.wp.com/sculpturemagazine.art/wp-content/uploads/2024/10/30e-YM-Compose-Venice-scaled.jpg?w=1707&ssl=1"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/more-more-leaky-mohri/05.jpg",
+        "origin": "https://cdn.prod.website-files.com/62ee0bbe0c783a903ecc0ddb/6abafde8b2652e8c8b393d9b_cut08_078.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/more-more-leaky-mohri/06.jpg",
+        "origin": "https://www.artforum.com/wp-content/uploads/2023/10/Pier_2-3_Biennale_22-Install_Document_Photography-March_22-59___.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/more-more-leaky-mohri/07.jpg",
+        "origin": "https://static-assets.artlogic.net/w_2400,h_2400,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/tanyabonakdargallery/images/view/715971b8b8878310839ab0e9e0d267c8j/tanyabonakdargallery-yuko-mohri-mohri-mor-mor-leaky-the-falling-water-given-4-5-6-2017.jpg"
+      }
+    ]
+  },
+  {
+    "id": "tele-present-wind-david-bowen",
+    "title": "tele-present wind（テレプレゼント・ウィンド）",
+    "artist": "David Bowen（デヴィッド・ボーエン）",
+    "year": 2024,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://dwbowen.com/telepresent-wind",
+    "sourceSite": "David Bowen（作家サイト）／Tallieu Art Office／PRISMA Festival",
+    "summary": "遠く離れた場所の「風」を展示室に再現する、ミネソタ大学教授でもあるアメリカのアーティスト David Bowen の代表作。ギャラリーの床に、乾燥した草の茎を取り付けたX/Y方向に傾くメカニカル・デバイスが126台並び、野原のように設置される。オリジナル版（2010年〜）では屋外に立てた1本の茎に加速度センサーを付け、風に揺れる動きをリアルタイムに送信し、展示室の茎すべてが一斉に同じ方向・強さで揺れる。2018年のビルバオ Azkuna Zentroa 展示では、ミネソタの風がスペインの展示室の草を揺らした。2024年には NASA ジェット推進研究所（JPL）との協働で、火星探査車パーサヴィアランスの風センサー（MEDA）のデータを用いた「Mars wind version」を発表し、別の惑星の風で地球上の草原を揺らす。2026年もポルトガル・アヴェイロの PRISMA Festival やフランス・ブザンソンの Festival d'Autres Formes を巡回している。素材：X/Yチルト機構126台、サーボモーター、乾燥植物、加速度センサー、火星の風データ、カスタム電子回路。（展示：Azkuna Zentroa, ビルバオ（2018）／PRISMA Festival, アヴェイロ（2026/10）ほか）",
+    "tags": [
+      "サーボモーター",
+      "メカニカル・アレイ",
+      "加速度センサー",
+      "リアルタイムデータ",
+      "NASA JPL",
+      "火星",
+      "風",
+      "テレプレゼンス",
+      "アメリカ"
+    ],
+    "thumbnail": "media/tele-present-wind-david-bowen.jpg",
+    "addedDate": "2026-12-11",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/tele-present-wind-david-bowen/01.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5509f2e8e4b042d7b1ec6ab5/6fae4eff-c512-4853-8abc-b65b12062088/tp-wind_mars%28full%29.jpg?format=1500w"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tele-present-wind-david-bowen/02.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5509f2e8e4b042d7b1ec6ab5/1528750904798-8N4OWZTV6HNVIWIX2G8F/tp_wind18%28banner%29.jpg?format=1500w"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tele-present-wind-david-bowen/03.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5509f2e8e4b042d7b1ec6ab5/1528750518905-MLP5FDR6C9BKL7LKY5WV/tp_wind18%28det%29.jpg?format=1500w"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tele-present-wind-david-bowen/04.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5509f2e8e4b042d7b1ec6ab5/1528749362550-WADSZ4VHD84C2646MHMH/sized_bowen_3.jpg?format=1500w"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/tele-present-wind-david-bowen/05.jpg",
+        "origin": "https://images.squarespace-cdn.com/content/v1/5509f2e8e4b042d7b1ec6ab5/1528838980755-63FACFP734KZXHFPDOCG/tp_wind18%28sensor%29.jpg?format=1500w"
+      }
+    ]
   }
 ]
