@@ -13705,5 +13705,272 @@
         "origin": "https://images.squarespace-cdn.com/content/v1/5509f2e8e4b042d7b1ec6ab5/1528838980755-63FACFP734KZXHFPDOCG/tp_wind18%28sensor%29.jpg?format=1500w"
       }
     ]
+  },
+  {
+    "id": "circling-floating-gyomyung-shin",
+    "title": "Circling: Floating（원형의 원: 부유／円形の円：浮遊）",
+    "artist": "Gyomyung Shin（シン・ギョミョン／신교명）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "http://unfoldx.org/en/exhibition/artists/korea-en/gyomyung-shin",
+    "sourceSite": "Unfold X 2025（ソウル文化財団）／Art Center Nabi／SeMA 難芝美術創作スタジオ",
+    "summary": "ソウル大学で機械工学の博士号を取得し、キネティック造形と工学のあいだで制作する韓国のアーティスト Gyomyung Shin（シン・ギョミョン）のキネティック・インスタレーション。作家が「슬기로운 기계종（Machina Sapiens／賢い機械種）」と名付けた、細長い円錐形の機械たちが、中心の塔のまわりを周回し、一定の規則にしたがって止まっては再び動き出す。その反復は、寺の塔のまわりを祈りながら巡る韓国の「タプトリ（塔回り）」や人類の原初的な祈願・儀礼を思わせ、鑑賞者も作品のまわりを歩くうちに、機械が自らの存在と持続を祈っているかのような“異質な同質感”を覚える。人間と機械の動きがどちらも電気信号にもとづくという共通点から、技術が人間のような主体性を獲得しうるのか、人間と機械の上下関係を問いかける。2025年に文化駅ソウル284の『Unfold X 2025』で『Circling（원형의 원）』として発表され、パフォーマーとの共演版も上演。2026年には新バージョン『Circling: Floating』がアートセンター・ナビの日中韓文化交流展『The Dance of Karma: Weaving a New We』で展示された。素材：アルミニウム、モーター、ミクストメディア（ソウル文化財団 融合芸術支援事業）。（展示：Art Center Nabi, ソウル『The Dance of Karma: Weaving a New We』（2026/11/6〜12/12）／文化駅ソウル284『Unfold X 2025』）",
+    "tags": [
+      "モーター",
+      "キネティック",
+      "機械種",
+      "儀礼",
+      "塔回り",
+      "群",
+      "アルミニウム",
+      "韓国"
+    ],
+    "thumbnail": "media/circling-floating-gyomyung-shin.jpg",
+    "addedDate": "2026-12-12",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/circling-floating-gyomyung-shin/01.jpg",
+        "origin": "https://www.nabi.or.kr/upload_file/board/editor/1795080473_CeM9Vy.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/circling-floating-gyomyung-shin/02.jpg",
+        "origin": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1002260"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/circling-floating-gyomyung-shin/03.jpg",
+        "origin": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1002267"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/circling-floating-gyomyung-shin/04.jpg",
+        "origin": "https://ggc.ggcf.kr/uploadimg/2023/resize/635a5f761775023566842.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/circling-floating-gyomyung-shin/05.jpg",
+        "origin": "https://ggc.ggcf.kr/uploadimg/2023/resize/f474913b1775023483912.png"
+      }
+    ]
+  },
+  {
+    "id": "callback-exonemo",
+    "title": "Callback（回想回路／콜백）",
+    "artist": "exonemo（エキソニモ／千房けん輔＋赤岩やえ）",
+    "year": 2022,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.nabi.or.kr/page/board_view.php?brd_id=project&brd_idx=1454",
+    "sourceSite": "Art Center Nabi（The Dance of Karma）／Tokyo Art Beat／ROPPONGI MIRAI KAIGI",
+    "summary": "日本のアーティスト・ユニット exonemo（エキソニモ）が、楳図かずおの漫画『わたしは真悟』を題材に制作したインスタレーション。インターネットもAIも普及していなかった1980年代に描かれた、産業用ロボットが少年少女の想いを受けて意識を獲得していく予言的な物語から約40年。「もし真悟の思念がいまもネットワークの中に息づいていたら」という想像から生まれた。廃棄されたケーブルが山のように積み上がった上に、金属フレームに組まれた15台のブラウン管（CRT）モニターが壁のように立ち、Raspberry Pi と Mac mini で制御されたカスタム・ソフトウェアが原作の場面をランダムに呼び出しては映し出す。ランドセルやスピーカーも組み込まれ、機械の記憶と意識とは何かを問う。2022年に六本木ヒルズ・東京シティビューの『楳図かずお大美術展』でリモート設置により初公開され、2026年にはソウルのアートセンター・ナビ『The Dance of Karma: Weaving a New We』のために再制作された。素材：CRTモニター、金属構造、Raspberry Pi、Mac mini、カスタム・ソフトウェア、廃ケーブル、ランドセル、スピーカー（協力：KAZUO UMEZZ FOUNDATION、NOWHERE）。（展示：Art Center Nabi, ソウル（2026/11/6〜12/12、再制作）／東京シティビュー『楳図かずお大美術展』（2022））",
+    "tags": [
+      "CRTモニター",
+      "Raspberry Pi",
+      "カスタム・ソフトウェア",
+      "廃ケーブル",
+      "マンガ",
+      "楳図かずお",
+      "ネットワーク",
+      "日本"
+    ],
+    "thumbnail": "media/callback-exonemo.jpg",
+    "addedDate": "2026-12-12",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/callback-exonemo/01.jpg",
+        "origin": "https://www.nabi.or.kr/upload_file/board/editor/1795079883_G1pwoS.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/callback-exonemo/02.jpg",
+        "origin": "https://www.nabi.or.kr/upload_file/board/editor/1795079935_WifIvS.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/callback-exonemo/03.jpg",
+        "origin": "https://6mirai.tokyo-midtown.com/interview/images/int135_sub_04b.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/callback-exonemo/04.jpg",
+        "origin": "https://cdn.prod.tabdev.net/asset_files/transferred/images.ctfassets.net/j05yk38inose/7BTCfRgu7oUM27IbQvgNXb/0746f31845148bef474ee7479e5949ba/IMG_6167.jpg"
+      }
+    ]
+  },
+  {
+    "id": "les-siffleuses-elie-bolard",
+    "title": "Les Siffleuses（レ・シフルーズ／口笛を吹く女たち）",
+    "artist": "Élie Bolard（エリ・ボラール）",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://eliebolard.net/Siffleuses-en/",
+    "sourceSite": "Élie Bolard（作家サイト／ポートフォリオ）",
+    "summary": "ブリュッセルを拠点に、廃品や工業部品をロボット化して不条理な身ぶりと音を与えるフランス出身の若手アーティスト Élie Bolard のサウンド・インスタレーション。金属のスタンドに吊るされた空のビール瓶が展示室の床に林立し、瓶の口を吹いたときのあの「ボーッ」という音を、機械が人工的・儀式的に再現する。各瓶の首にはパイプが取り付けられ、開閉によって音を鳴らす一方、床に並んだ自動シリンジ（注射器）が下から液体を出し入れして水位を変え、満ちれば高く、空になれば低く音程が変わる。瓶たちは鳥のさえずりのように呼びかけ、応え、同意し、反論する――返事がなければ最初の瓶がもう一度呼びかける。仕事帰りや宴のあとの何気ない音が、複雑で動的なやりとりの網となり、鑑賞者は耳を澄ませて意味の断片を拾うことになる。個展『Weltschmerz』（Galerie KBK, ベルギー）で、カーウォッシュのブラシを動かす『Void Loop()』などとともに展示された。素材：ビール瓶、オイル・シリンジ、空圧・油圧系、電子制御、3Dプリント、金属、再利用モーター。映像：https://youtu.be/5OG10C1D8fU（展示：Galerie KBK（ベルギー）個展『Weltschmerz』（2025））",
+    "tags": [
+      "モーター",
+      "シリンジ",
+      "空圧・油圧",
+      "電子制御",
+      "サウンド",
+      "ファウンド・オブジェクト",
+      "3Dプリント",
+      "ベルギー",
+      "フランス"
+    ],
+    "thumbnail": "media/les-siffleuses-elie-bolard.jpg",
+    "addedDate": "2026-12-12",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/les-siffleuses-elie-bolard/01.jpg",
+        "origin": "https://eliebolard.net/assets/img/Weltschmerz30.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/les-siffleuses-elie-bolard/02.jpg",
+        "origin": "https://eliebolard.net/assets/img/_DSC5396e2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/les-siffleuses-elie-bolard/03.jpg",
+        "origin": "https://eliebolard.net/assets/img/_DSC5413e2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/les-siffleuses-elie-bolard/04.jpg",
+        "origin": "https://eliebolard.net/assets/img/_DSC5414e22.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/5OG10C1D8fU",
+        "poster": "media/candidates/les-siffleuses-elie-bolard/04.jpg"
+      }
+    ]
+  },
+  {
+    "id": "cacophilharmonie-solmaz-gerber",
+    "title": "Cacophilharmonie AM-1 in Spring Steel Dorian DS 1095（カコフィルハーモニー）",
+    "artist": "Dolunay Solmaz & Mirko Gerber（ドルナイ・ソルマズ＆ミルコ・ゲルバー）",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://dolunay-solmaz.carbonmade.com/cacophilharmonie",
+    "sourceSite": "Dolunay Solmaz（作家サイト）／Harvestworks",
+    "summary": "サウンド・アーティストの Dolunay Solmaz（ハードウェア・ソフトウェア・音響）と Mirko Gerber（素材・構造）による、モーターで金属板を鳴らすインタラクティブな音響彫刻。工業的な印象のステンレスやスチールの薄板が展示室のあちこちに立てられ、それぞれが楽器のパートを担う。厚さ2mmのステンレス板はプーリー機構を介したDCモーターで指数関数的な速度カーブを描いて上下し、深い基音を響かせる。ベースパートの鋼板はリニアモーターが震えるような断続音で場をかき乱し、リズムパートでは曲げた薄板に取り付けた振動モーターがユークリッド・リズムのアルゴリズムで打たれる。鑑賞者が「楽譜」を表す金属の本に触れると1分間の演奏が始まり、音は譜面ではなく素材のふるまいと制御システムの設計から生まれる。2025年8月、ニューヨーク・ガバナーズ島の Harvestworks の展覧会『From Nature』で発表。ソースコードは GitHub で公開されている。素材：ステンレス・スチール板、Arduino Uno、ステッピングモーター、DCモーター、振動モーター、リニアモーター、ピエゾセンサー、MOSFETモータードライバー。映像：https://youtube.com/watch?v=EZPsZ9q6gK4（展示：Harvestworks『From Nature』, ガバナーズ島・ニューヨーク（2025/8/16〜31））",
+    "tags": [
+      "Arduino",
+      "ステッピングモーター",
+      "DCモーター",
+      "振動モーター",
+      "リニアモーター",
+      "ピエゾセンサー",
+      "サウンド",
+      "アルゴリズム",
+      "アメリカ"
+    ],
+    "thumbnail": "media/cacophilharmonie-solmaz-gerber.jpg",
+    "addedDate": "2026-12-12",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/cacophilharmonie-solmaz-gerber/01.jpg",
+        "origin": "https://carbon-media.accelerator.net/0000000mPjS/7JqIoEo5FOIdVPnb8Lv0Hj;1920x1080.jpeg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cacophilharmonie-solmaz-gerber/02.jpg",
+        "origin": "https://carbon-media.accelerator.net/0000000mPjS/fS2Eqy1gxVGg8XDGMZHZod;1484x1526.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cacophilharmonie-solmaz-gerber/03.jpg",
+        "origin": "https://carbon-media.accelerator.net/0000000mPjS/gAhPliescPTbDiDIBVpVtM;1140x1520.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cacophilharmonie-solmaz-gerber/04.jpg",
+        "origin": "https://carbon-media.accelerator.net/0000000mPjS/4exrAFQieNsd6KBsIPICxr;1100x820.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/cacophilharmonie-solmaz-gerber/05.jpg",
+        "origin": "https://carbon-media.accelerator.net/0000000mPjS/8IdCNT52cLmeklHFOwcDeT;494x970.png"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/EZPsZ9q6gK4",
+        "poster": "media/candidates/cacophilharmonie-solmaz-gerber/01.jpg"
+      }
+    ]
+  },
+  {
+    "id": "embryonic-shifts-chowdhury-hoque",
+    "title": "Embryonic Shifts（Rupantor／エンブリオニック・シフツ）",
+    "artist": "Saiqa Shabnam Chowdhury & Samiul Hoque（サイカ・シャブナム・チョウドリー＆サミウル・ホク）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://samiulmakes.com/projects/embryonic-shifts/",
+    "sourceSite": "Samiul Hoque（作家サイト）／Ghorar Dim Studios",
+    "summary": "バングラデシュ・ダッカで発表された、生物学とアイデンティティをテーマにした大型の機械式ゾートロープ（回転のぞき絵）インスタレーション。彫刻家 Saiqa Shabnam Chowdhury が造形した72体のオブジェ――下段の蓮の花、中段の踊る人のかたち、上段の雲――が三層に重ねられ、アクリルのヴィトリーヌの中でブラシレスDCモーターにより回転する。エンジニアの Samiul Hoque が設計した ESP32 ファームウェアは、ホールセンサーで1回転ごとの角度を検出し、毎周まったく同じ角度でストロボを発光させるよう割り込みタイミングを制御するため、回転するオブジェたちが残像によって止まって見え、蓮の花や人のかたち、雲が動き出すアニメーションとして立ち現れる。照明を落とし回転が止まると、三層はただの三本の帯に戻る。電源ボタンと非常停止ボタン以外の機構はすべて台座に収められ、ファームウェアや図面は GitHub で公開されている。Ghorar Dim Studios 制作、ブリティッシュ・カウンシル WOW（Women of the World）Bangladesh 2026 の支援を受けた。素材・技術：ブラシレスDCモーター、ESP32、ホールセンサー、ストロボLED、3Dプリントの彫刻、アクリル。映像：https://www.youtube.com/watch?v=-HJ2QK6rPj0（展示：SHALA Neighbourhood Art Space, ダッカ（2026/8/22〜29））",
+    "tags": [
+      "ESP32",
+      "ブラシレスモーター",
+      "ホールセンサー",
+      "ストロボ",
+      "ゾートロープ",
+      "残像",
+      "3Dプリント",
+      "バングラデシュ"
+    ],
+    "thumbnail": "media/embryonic-shifts-chowdhury-hoque.jpg",
+    "addedDate": "2026-12-12",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/embryonic-shifts-chowdhury-hoque/01.jpg",
+        "origin": "https://samiulmakes.com/images/embryonic-shifts/hero.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/embryonic-shifts-chowdhury-hoque/02.jpg",
+        "origin": "https://samiulmakes.com/images/embryonic-shifts/assembled-in-room.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/embryonic-shifts-chowdhury-hoque/03.jpg",
+        "origin": "https://samiulmakes.com/images/embryonic-shifts/layers-detail.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/embryonic-shifts-chowdhury-hoque/04.jpg",
+        "origin": "https://samiulmakes.com/images/embryonic-shifts/flower-layer-from-above.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/embryonic-shifts-chowdhury-hoque/05.jpg",
+        "origin": "https://samiulmakes.com/images/embryonic-shifts/lights-off-preinstall.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/embryonic-shifts-chowdhury-hoque/06.jpg",
+        "origin": "https://samiulmakes.com/images/embryonic-shifts/tower-rings-unmounted.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/embryonic-shifts-chowdhury-hoque/07.jpg",
+        "origin": "https://samiulmakes.com/images/embryonic-shifts/box-top-wiring-install.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/-HJ2QK6rPj0",
+        "poster": "media/candidates/embryonic-shifts-chowdhury-hoque/01.jpg"
+      }
+    ]
   }
 ]
