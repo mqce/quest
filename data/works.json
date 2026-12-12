@@ -13972,5 +13972,272 @@
         "poster": "media/candidates/embryonic-shifts-chowdhury-hoque/01.jpg"
       }
     ]
+  },
+  {
+    "id": "ecriture-frying-robot-cha-minyoung",
+    "title": "튀김기 묘법 Écriture of the Frying Robot（揚げ物ロボットの描法）",
+    "artist": "Cha Minyoung（차민영／チャ・ミニョン）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://youngeunmuseum.org/sub_exhibition/current.php?mode=view&number=2257&b_name=exhibition",
+    "sourceSite": "영은미술관（Youngeun Museum of Contemporary Art）／アジア経済（asiae）／ソウル新聞",
+    "summary": "工場や厨房で揚げ物を繰り返す実際の調理用協働ロボットアーム（Dobot製）を展示室に持ち込み、絵筆として使わせるインスタレーション。円形テーブルの上には、作家がジェルストーンや紙やすり、レジンで手作業でつくった「地形」が広がり、リアルタイムの手書き数字認識（MNIST）モデルとつながったロボットアームが、揚げかごの動きのままに水性顔料を浸し、はね、しみを重ねていく。正確に動くはずの機械は作業の途中でわずかに軌道を外れたり、画像を読み違えたりし、その小さなずれが予定にない線や痕跡として画面に積み重なる。展覧会名の「描法（묘법）」は、反復する行為で画面をつくってきた韓国現代絵画（単色画）の言葉を機械労働に重ねたもの。マシンビジョンで機械が捉えた周囲の様子を人に見せる映像も併置される。同展では、曲面LEDパネルの前で産業用ロボットアームと消防用酸素マスクを組み合わせた《消火の信号（Signal of Extinction）》、アンティークのスーツケースとリアルタイム映像による《雪泥鴻爪》も発表。ロボットが人の代わりになれるかではなく、人と機械が一緒に動くときに何が生まれるかを問う。韓国のメディアアーティスト（1977年生まれ）の個展で、AIインフラ企業の정원엔시스が後援。素材・技術：協働ロボットアーム（Dobot）、MNIST画像認識、マシンビジョン、水性顔料、ジェルストーン、レジン、LEDパネル、産業用ロボットアーム。（展示：영은미술관 第2展示室, 京畿道広州市（2026/11/28〜12/27））",
+    "tags": [
+      "ロボットアーム",
+      "協働ロボット",
+      "Dobot",
+      "マシンビジョン",
+      "MNIST",
+      "LEDパネル",
+      "ドローイングロボット",
+      "韓国"
+    ],
+    "thumbnail": "media/ecriture-frying-robot-cha-minyoung.jpg",
+    "addedDate": "2026-12-13",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/ecriture-frying-robot-cha-minyoung/01.jpg",
+        "origin": "https://cphoto.asiae.co.kr/listimglink/1/2026120902090239122_1796749742.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ecriture-frying-robot-cha-minyoung/02.jpg",
+        "origin": "https://cphoto.asiae.co.kr/listimglink/1/2026120902092439123_1796749764.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ecriture-frying-robot-cha-minyoung/03.jpg",
+        "origin": "https://img.seoul.co.kr//img/upload/2026/12/02/SSC_20261202095252_O2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ecriture-frying-robot-cha-minyoung/04.jpg",
+        "origin": "https://postfiles.pstatic.net/MjAyNjEyMDNfMzYg/MDAxNzk2MjU4OTY1NDY5.z77rwCDesZJqS4SjdxNFmTJzmKHs3RXRixLyw4A0opEg.ppIrSH9Rn9gvCcO5f5uOvGMGzhx_GjaSNaFytMizNUog.JPEG/%E2%98%8501_%EB%A1%9C%EB%B4%87%ED%8C%94%ED%8A%80%EA%B9%80%EA%B8%B0_A05.jpg?type=w966"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ecriture-frying-robot-cha-minyoung/05.jpg",
+        "origin": "https://postfiles.pstatic.net/MjAyNjEyMDNfMTM1/MDAxNzk2MjU4OTkxOTk2.H_9i7EcdCKuaQbn5VK85nK_2-CYDmnTUSUwdnwfJoksg.WyL-Oxxu8-KMfJRzPaAuoSwq6DNXfgzxWC7pUU3VM74g.JPEG/%E2%98%8504_LED%EB%A1%9C%EB%B4%87%EC%98%81%EC%83%81_A08.jpg?type=w966"
+      }
+    ]
+  },
+  {
+    "id": "mecanica-del-tacto-sofia-bernasconi",
+    "title": "Mecánica del Tacto（Mechanics of Touch／触れることの機構）",
+    "artist": "Sofía Bernasconi（ソフィア・ベルナスコーニ）／技術開発：Mano Armada",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://sofiabernasconi.com/en-obra-mecanica",
+    "sourceSite": "Sofía Bernasconi（作家サイト）",
+    "summary": "暗い展示室の床と壁に固定された3本の多関節メカニカルアームが自律的な振付で動き続け、先端に取り付けた小型プロジェクターで映像を投げかけるキネティック・ビデオインスタレーション。映し出されるのは、作家がビオビオ川やバスコ・ダ・ガマ湿地などで行ったパフォーマンスの断片で、プラスチックフィルムに包まれた皮膚が触れ、こすれる様子のクローズアップ。アームが向きを変えるたびに映像は壁や床、来場者の体の上で切れ切れになり、組み替わり、反復されるうちに、そこにいない身体の名残のような身ぶりとして漂う。精密な組み立てと不安定なずれのあいだを行き来する機械の動きが、人の身ぶりを分解し、引き延ばし、その記憶を運ぶ「ハイブリッドな延長」となる。チリ・コンセプシオンを拠点とするアーティストのリサーチ・プロジェクト「HÍBRIDA：イコサヘドロンのなかの身体とテクノロジー」の一部で、Balmaceda Arte Joven Biobío（2025年）で展示。FONDART 2023（チリ文化・芸術・遺産省）の助成を受けた。素材・技術：多関節メカニカルアーム（サーボモーター）×3、小型プロジェクター、Arduino、パフォーマンス映像。各装置 20×20×70cm。",
+    "tags": [
+      "ロボットアーム",
+      "サーボモーター",
+      "Arduino",
+      "プロジェクター",
+      "パフォーマンス",
+      "チリ"
+    ],
+    "thumbnail": "media/mecanica-del-tacto-sofia-bernasconi.jpg",
+    "addedDate": "2026-12-13",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/mecanica-del-tacto-sofia-bernasconi/01.jpg",
+        "origin": "https://sofiabernasconi.com/assets/sofia-bernasconi-mecanica-del-tacto-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mecanica-del-tacto-sofia-bernasconi/02.jpg",
+        "origin": "https://sofiabernasconi.com/assets/sofia-bernasconi-mecanica-del-tacto-2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mecanica-del-tacto-sofia-bernasconi/03.jpg",
+        "origin": "https://sofiabernasconi.com/assets/sofia-bernasconi-mecanica-del-tacto-3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mecanica-del-tacto-sofia-bernasconi/04.jpg",
+        "origin": "https://sofiabernasconi.com/assets/sofia-bernasconi-mecanica-del-tacto-4.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/mecanica-del-tacto-sofia-bernasconi/05.jpg",
+        "origin": "https://sofiabernasconi.com/assets/sofia-bernasconi-mecanica-del-tacto-5.jpg"
+      }
+    ]
+  },
+  {
+    "id": "heart-rate-snack-device-ujoo-limheeyoung",
+    "title": "Device for Opening a Snack Package Using Heart Rate Signals（心拍信号でお菓子の袋を開ける装置）",
+    "artist": "UJOO+LIMHEEYOUNG（ウジュ＋イム・ヒヨン／우주+림희영）",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://u-joolimheeyoung.blogspot.com/2026/10/blog-post.html",
+    "sourceSite": "UJOO+LIMHEEYOUNG（作家サイト）／ソウル市立西ソウル美術館",
+    "summary": "4人の参加者がそれぞれ心拍センサーを着け、4人の心拍がぴったり揃った瞬間にだけ機械が動いてスナック菓子の袋を開ける、参加型のキネティック・インスタレーション。円形の黒いラグの上に置かれたアルミフレームの装置には、袋をつかむ赤いパーツとステッピングモーター駆動の開封機構、各参加者に対応する赤いランプとスピーカーが並ぶ。参加者は異なる間隔で点滅する光と音を共有しながら、深呼吸や瞑想、その場足踏みなどで自分の心拍を調整し、互いの身体のリズムを合わせていく。生体情報と技術を組み合わせた複雑なシステムを、袋を開けるというごく些細な目的のために使うことで、技術が高度になるほど「本当に必要か」より「何ができるか」に目を奪われてしまう私たちに、その技術は本当に必要なのかと問いかける。『No Bird』などで現実の不条理を描いてきた韓国の夫婦デュオの新作で、ソウル市立西ソウル美術館（2026年）で展示。素材・技術：ステッピングモーター、マイコン、Bluetooth、心拍センサー×4、LED、スピーカー、アルミニウム、ステンレス、アルミフレーム、スナック菓子。サイズ 131×85×126cm。",
+    "tags": [
+      "ステッピングモーター",
+      "マイコン",
+      "Bluetooth",
+      "心拍センサー",
+      "LED",
+      "参加型",
+      "韓国"
+    ],
+    "thumbnail": "media/heart-rate-snack-device-ujoo-limheeyoung.jpg",
+    "addedDate": "2026-12-13",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/heart-rate-snack-device-ujoo-limheeyoung/01.jpg",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0wrUnciHUP2fyIGtavj-10yrszS9VwV-Xjmr6SwmdWJVublmJMfmrwpEX-08NdOy3nyxMpdQJjMbFeyChRESA4rASflhlyHevGNfOYRH7yOxJE2WbPp-HvaHBHoBEPaKS0xuaIpED6bEPwt3bkRi_Ep_5i_7NTpqBujpKMLAYXe3mp2hgy7fOFN-ScctW/s2048/CF046422.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/heart-rate-snack-device-ujoo-limheeyoung/02.jpg",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2PS5a0GSairGfgIfQgFlSazJnusR8z22LtH1l_XANifzzzVxBAm8rPm-Ca7MgnJSTBtdx3fG6UtHNF7z8P1FyjMUH1B5D-k-j3XI0BLZQX86oyfmv_WbEqkozaVzk0Pndfhi-CWV-_tAQB5bUzfSthuBFxX2Rx9Rhf5ckp42CojKhiqAmN7r-cByNs3Ra/s2048/HS_02396.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/heart-rate-snack-device-ujoo-limheeyoung/03.jpg",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoH8QU1SLe86CKKwh9o3ma0MKdq0jKIb6bWkgEFlwVnzG9AEtoP9JZCUPCUDIZ_uI0rNzxmd5A7I4QVtcD-agv9Yc5a8W_nxVlHbiqfT8jba0vkJGwwsK6l4lRD3PGFEjNZTkGrsc2mHtmLzcZiwg37oj3ouNYNpHMTabluA163iaePrwBYiFqs22N53q4/s1920/S2480008.MP4_000066599.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/heart-rate-snack-device-ujoo-limheeyoung/04.jpg",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzLkMSiAKj59guvAij5X6jzo5-LvRGrk-W31pGQVQ0yPiRitqb3-JierjLnrzQ3q44ro-RdrpAow_J16pYm1Xeorwc2vuYdFfrd_qU5ozUyn9PeAk4bDAQxt-sldramHPyROyhuxBV2WlB3717j5zEAS11K61i0B5i4u8h3zvfqfXuhzfQMZiQeymAlf3N/s1920/S2480007.MP4_000048581.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/heart-rate-snack-device-ujoo-limheeyoung/05.jpg",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvimvViRfpxuDYVZjKyiz23IusNlKEk0059NL-kkZ6PAFKogxeKcuhK_52fHrFFdrqDcv4jQoYCnj6DMXAwmu1b_qwTqD16yF_L5jEpX8HB-w8bt48SNX7exgJ4Bbp3GSQolRfvavsrxlpyhhrpxKeoWKSw5iwuvjhVbouui6BWhcj1dcAG7w8MDTovx2F/s4288/DSC_0424.JPG"
+      }
+    ]
+  },
+  {
+    "id": "robotic-church-chico-macmurtrie",
+    "title": "The Robotic Church（ロボティック・チャーチ）",
+    "artist": "Chico MacMurtrie / Amorphic Robot Works（チコ・マクマートリー／アモルフィック・ロボット・ワークス）",
+    "year": 2013,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "http://www.amorphicrobotworks.org/the-robotic-church",
+    "sourceSite": "Amorphic Robot Works（作家サイト）／Atlas Obscura／Untapped New York",
+    "summary": "ニューヨーク・ブルックリンのレッドフックにある旧ノルウェー船員教会を丸ごと舞台にした、コンピュータ制御の空気圧ロボット彫刻約50体によるサイトスペシフィックなインスタレーション兼パフォーマンス。「ロボットの聖人たち」と呼ばれる機械は、3層吹き抜けの空間の床・壁・バルコニーのあらゆる場所に棲みつき、太鼓を叩き、弦をかき鳴らし、震え、回転し、自分の体そのものを楽器として鳴らしながら、ソロから大合奏まで呼びかけと応答を繰り返す。タブラ奏者、エレクトロドラマー、大型木琴「House Player」、12の楽器を組み込んだ「String Body」、「Chime Body」などが音のテクスチャーを編み、ロープをよじ登る「Climber」が天井から逆さに吊られた巨大な銀色の「Floating Tree」へと観客の視線を導く。機械はコンピュータからの電気パルスでバルブを開閉する空気圧で動き、プログラムされたシーケンスとライブ操作の両方に反応する。1987〜2006年に制作された初期ロボット彫刻群（『Tumbling Man』『Drumming and Drawing Subhuman』『Urge to Stand』など、旧称「Ancestral Path」）を修復して集めたもので、2013年9月に一般公開され、その後も不定期に公演が続く。45分の公演では高さ30cmから4.5mまでの35体が登場。素材・技術：空気圧アクチュエーター、電磁弁、モーター、コンピュータ制御、鉄・アルミの溶接彫刻、照明。映像：https://vimeo.com/114296519",
+    "tags": [
+      "空気圧",
+      "アクチュエーター",
+      "モーター",
+      "コンピュータ制御",
+      "ロボット楽器",
+      "サウンド",
+      "名作",
+      "アメリカ"
+    ],
+    "thumbnail": "media/robotic-church-chico-macmurtrie.jpg",
+    "addedDate": "2026-12-13",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/robotic-church-chico-macmurtrie/01.jpg",
+        "origin": "https://img.atlasobscura.com/3OuOXxyQk0n-0RLll3zNhiztOiD78_P1Q12dojv3eGc/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS8y/MDE1LzA1LzExLzEz/LzQ3LzA5LzQ2OC81/NDcwYmIwY2ZkZDVi/YjQ2NTNfSU1HXzc4/OThfMjBwaG90b18y/MEV2ZV8yMFN1c3Nt/YW5fMjBjb2xfMjBj/b3IyX3NtYWxsLmpw/ZWc.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/robotic-church-chico-macmurtrie/02.jpg",
+        "origin": "https://storage.ghost.io/c/3e/3b/3e3b259f-e5a2-4287-97e8-4888d22daaef/content/images/wp-content/uploads/2017/07/robotic-church-red-hook-brooklyn-chico-macmurtie-amorphic-robot-works-seamans-church-nyc-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/robotic-church-chico-macmurtrie/03.jpg",
+        "origin": "https://img.atlasobscura.com/SOLvYipanRJkqpQFrKY9gzc1d-z5nJ4g-j7R3tFT7QM/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS8y/MDE1LzA1LzA4LzE4/LzA3LzQ4LzU5Mi81/NDcwYmIwY2ZkZDVi/YjQ2NTNfRG9nTW9u/a2V5c18yMHBob3Rv/c18yME1hdGhld18y/MEdhbGluZG9fY2Mu/anBlZw.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/robotic-church-chico-macmurtrie/04.jpg",
+        "origin": "https://storage.ghost.io/c/3e/3b/3e3b259f-e5a2-4287-97e8-4888d22daaef/content/images/wp-content/uploads/2017/08/robotic-church-amorphic-robot-works-chico-macmurtie-norwegian-seaman-church-red-hook-brooklyn-secret-nyc_10.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/robotic-church-chico-macmurtrie/05.jpg",
+        "origin": "https://storage.ghost.io/c/3e/3b/3e3b259f-e5a2-4287-97e8-4888d22daaef/content/images/wp-content/uploads/2017/08/robotic-church-amorphic-robot-works-chico-macmurtie-norwegian-seaman-church-red-hook-brooklyn-secret-nyc_6.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/robotic-church-chico-macmurtrie/06.jpg",
+        "origin": "https://storage.ghost.io/c/3e/3b/3e3b259f-e5a2-4287-97e8-4888d22daaef/content/images/wp-content/uploads/2017/08/robotic-church-amorphic-robot-works-chico-macmurtie-norwegian-seaman-church-red-hook-brooklyn-secret-nyc_9.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/robotic-church-chico-macmurtrie/07.jpg",
+        "origin": "https://i.vimeocdn.com/video/501577457-b160b1f7e56fcb1d04a7f211aa1fe16cf8ccfa733e2c6ec98bd9092cf53504fe-d_1280"
+      },
+      {
+        "type": "video",
+        "src": "https://player.vimeo.com/video/114296519",
+        "poster": "media/candidates/robotic-church-chico-macmurtrie/07.jpg"
+      }
+    ]
+  },
+  {
+    "id": "the-blind-robot-louis-philippe-demers",
+    "title": "The Blind Robot（ブラインド・ロボット）",
+    "artist": "Louis-Philippe Demers（ルイ＝フィリップ・ドゥメール）",
+    "year": 2012,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://ars.electronica.art/aeblog/en/2013/10/28/the-blind-robot-bei-the-lab/",
+    "sourceSite": "Ars Electronica Blog／文化庁メディア芸術祭／DEAF",
+    "summary": "来場者が椅子に座ると、目の前の2本のロボットアームが関節のある機械の手を伸ばし、目の見えない人が相手の顔を確かめるように、指先でそっと顔や肩をなぞっていくインタラクティブ・インスタレーション。本来は冷たく高精度な道具である産業用ロボットアームを、壊れやすく不正確で、官能的で感情を帯びた存在へと変える。「これは目の見えないロボットだ」と告げられるだけで、人は機械が自分の顔という親密な場所に触れることを受け入れてしまう――その心理を手がかりに、社会的ロボットが人に触れるとき生まれる知的・感情的・身体的な関わりの度合いを探る。近くのスクリーンには、ロボットの指先が「見た」ものを視覚化した像が映し出される。肩の高さでいったん止まってから顔へ向かう動きに最初は身構えるが、多くの人は最後には人でも棒でもない新しい触覚体験として受け止めるという。カナダ出身で225体以上の機械を手がけてきたロボット・アーティストが、シンガポールの南洋理工大学（NTU）との共同制作で発表。プリ・アルスエレクトロニカ2013ハイブリッド・アート部門栄誉賞、第18回文化庁メディア芸術祭アート部門審査委員会推薦作品に選ばれ、DEAF 2014（ロッテルダム）などで展示された。素材・技術：ロボットアーム×2、多関節ロボットハンド、触覚センシング、映像出力。サイズ約100×80×40cm。",
+    "tags": [
+      "ロボットアーム",
+      "ロボットハンド",
+      "触覚",
+      "ソーシャルロボット",
+      "インタラクティブ",
+      "Prix Ars Electronica",
+      "名作",
+      "カナダ"
+    ],
+    "thumbnail": "media/the-blind-robot-louis-philippe-demers.jpg",
+    "addedDate": "2026-12-13",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/the-blind-robot-louis-philippe-demers/01.jpg",
+        "origin": "https://ars.electronica.art/aeblog/files/2013/10/blindrobot_02.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-blind-robot-louis-philippe-demers/02.jpg",
+        "origin": "https://ars.electronica.art/aeblog/files/2013/10/blindrobot_01.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-blind-robot-louis-philippe-demers/03.jpg",
+        "origin": "https://ars.electronica.art/aeblog/files/2013/10/blindrobot_03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-blind-robot-louis-philippe-demers/04.jpg",
+        "origin": "https://cdn.fact.co.uk/uploads/images/_mediumNoCrop/the-blind-robot.jpeg?v=1721744767"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-blind-robot-louis-philippe-demers/05.jpg",
+        "origin": "https://live.staticflickr.com/5335/9679812782_f9930e2869_b.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-blind-robot-louis-philippe-demers/06.jpg",
+        "origin": "https://d7hftxdivxxvm.cloudfront.net/?height=450&quality=85&resize_to=fit&src=https%3A%2F%2Fd32dm0rphc51dk.cloudfront.net%2FXo_AwFP9b3-VDYH77BF7JQ%2Fnormalized.jpg&width=800"
+      }
+    ]
   }
 ]
