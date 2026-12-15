@@ -14881,5 +14881,288 @@
       }
     ],
     "addedDate": "2026-12-15"
+  },
+  {
+    "id": "the-gateway-ok-design",
+    "title": "The Gateway（ザ・ゲートウェイ）",
+    "artist": "OK Design（Ben Mathia & Andrew Kotite／ベン・マシア＆アンドリュー・コタイト）",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.exploratorium.edu/exhibits/gateway",
+    "sourceSite": "Exploratorium／OK Design（作家公式・YouTube）／Reddit（作家による制作解説）",
+    "summary": "六角形の「インフィニティ・ミラー」91枚をハニカム状に並べた壁面型のキネティック・ライト彫刻。ひとつひとつの六角形はハーフミラーと鏡の間にLEDを仕込んだ合わせ鏡で、のぞき込むと光のトンネルが奥へ奥へと続いて見える。各ミラーは2個ずつ、計182個のモーターでX・Y方向に傾きを変えられ、トンネルの向きを1枚ずつ振ることで、平らな壁の向こうに渦や波、球体のような「動く奥行き」が立ち上がる。約11,000個のRGB LEDの色と、ミラーの首振りの振付けを同期させ、物理的な枠を超えて空間が広がる錯覚をつくり出す。サンフランシスコの2人組スタジオOK Designが、構造・メカ・電子回路からベアメタルのファームウェア、制御ソフトまで全てをゼロから自作した。サンフランシスコのエクスプロラトリアムで展示（冬の光の展覧会「Glow」2026–27にも出品）。技術：モーター182個、RGB LED約11,000個、インフィニティ・ミラー91枚、自作基板・ファームウェア。",
+    "tags": [
+      "モーター",
+      "RGB LED",
+      "インフィニティ・ミラー",
+      "自作ファームウェア",
+      "光",
+      "錯視",
+      "アメリカ"
+    ],
+    "thumbnail": "media/the-gateway-ok-design.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/the-gateway-ok-design/01.jpg",
+        "origin": "https://www.exploratorium.edu/sites/default/files/styles/schema_1920_wide/public/2026-09/Gateway-Timeline-1_01_00_35_17_Feature.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-gateway-ok-design/02.jpg",
+        "origin": "https://www.youtube.com/watch?v=ir3rq9g2L5k&t=40s"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-gateway-ok-design/03.jpg",
+        "origin": "https://www.youtube.com/watch?v=ir3rq9g2L5k&t=6s"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-gateway-ok-design/04.jpg",
+        "origin": "https://www.youtube.com/watch?v=ir3rq9g2L5k&t=54s"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-gateway-ok-design/05.jpg",
+        "origin": "https://www.youtube.com/watch?v=ir3rq9g2L5k&t=61s"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-gateway-ok-design/06.jpg",
+        "origin": "https://www.youtube.com/watch?v=ir3rq9g2L5k&t=81s"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/the-gateway-ok-design/07.jpg",
+        "origin": "https://www.youtube.com/watch?v=ir3rq9g2L5k&t=27s"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/ir3rq9g2L5k",
+        "poster": "media/candidates/the-gateway-ok-design/02.jpg",
+        "origin": "https://www.youtube.com/watch?v=ir3rq9g2L5k"
+      }
+    ],
+    "addedDate": "2026-12-16"
+  },
+  {
+    "id": "ora-joris-strijbos",
+    "title": "Óra（オーラ）",
+    "artist": "Joris Strijbos（ヨリス・ストレイボス）",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://jorisstrijbos.nl/work/ora",
+    "sourceSite": "Joris Strijbos（作家公式）／Schemerlicht Festival／KIKK Festival",
+    "summary": "屋外の芝生に三脚のように立つ複数の同型ユニットが、圧縮空気で風車（タービン）を回し、その発電で羽根を囲む円形のライトを光らせるキネティック・サウンド＆ライト・インスタレーション。テーマは「溜め込まれた時間（loaded time）」。間欠泉が地下で圧力を溜め、限界で一気に噴き上がるように、各ユニットはまずコンプレッサーで静かに空気を蓄え、小さな表示灯で充填の進み具合を示す。「満タン」になったユニットは音に敏感になり、隣のタービンが回る風切り音を聞きつけると、自らも蓄えたエネルギーを解放して回り出す。この連鎖反応で光と音の波が群れ全体に広がり、全ユニットが放電し終えるとシステムはリセットされ、溜めては放つ瞑想的なサイクルが繰り返される。ニューラルネットワークやオートポイエーシス（自己生成）といったシステム理論に着想を得た、機械による「生き物」のような生態系。オランダ・ナイメーヘンのSchemerlicht FestivalとベルギーのKIKK Festival（ナミュール）の共同委嘱、制作協力Spectro Productions。技術：コンプレッサー、圧縮空気、風力タービン（発電）、LEDリング、音響センシング。",
+    "tags": [
+      "圧縮空気",
+      "タービン",
+      "LED",
+      "音響センサー",
+      "群・連鎖反応",
+      "サウンドアート",
+      "屋外",
+      "オランダ"
+    ],
+    "thumbnail": "media/ora-joris-strijbos.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/ora-joris-strijbos/01.jpg",
+        "origin": "https://jorisstrijbos.nl/content/1-work/1-ora/ora-wb-1-rolf-hensel.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ora-joris-strijbos/02.jpg",
+        "origin": "https://jorisstrijbos.nl/content/1-work/1-ora/ora-wb-2-rolf-hensel.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ora-joris-strijbos/03.jpg",
+        "origin": "https://jorisstrijbos.nl/content/1-work/1-ora/ora-wb-5.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ora-joris-strijbos/04.jpg",
+        "origin": "https://jorisstrijbos.nl/content/1-work/1-ora/ora-wb-6-rolf-van-hensel.png"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ora-joris-strijbos/05.jpg",
+        "origin": "https://jorisstrijbos.nl/content/1-work/1-ora/ora-wb-7-js.png"
+      }
+    ],
+    "addedDate": "2026-12-16"
+  },
+  {
+    "id": "satellites-nonotak",
+    "title": "SATELLITES V.1（サテライツ）",
+    "artist": "NONOTAK Studio（Noemi Schipfer & Takami Nakamoto／ノエミ・シプフェール＆中本崇美）",
+    "year": 2023,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://nonotak.com/_SATELLITES-V-1",
+    "sourceSite": "NONOTAK Studio（作家公式）／Fremantle Biennale",
+    "summary": "暗闇と霧に満たされた空間で、回転する光の線が無限の円を描くキネティック・ライト＆サウンド・インスタレーション。空間内に7組散らばった装置はそれぞれ、先端に光源ユニットを備えた2本のアームで構成され、モーター制御で回転するアームから伸びる鋭い光の筋が、サウンドスケープと同期して「戦い」のようなリズムで交差し、追いかけ合う。7組の光が重なり合うことで、霧の中に三次元の幾何学的なパターンや波がうねり、観客はその中を歩きながら光と音の瞑想に没入する。対立する力が調和して共存する「二元性」がテーマで、複雑な振付けからシンプルな本質を感じさせることを狙っている。光と音による没入型インスタレーションで知られるパリ拠点のNONOTAK（イラストレーターのノエミ・シプフェールと建築家・音楽家の中本崇美）による作品で、オーストラリアのFremantle Biennale 2023の委嘱。ハードウェア設計・製作：Vincent de Belleval。技術：モーター駆動の回転アーム、LED光源ユニット、ヘイズ、同期制御されたサウンド。",
+    "tags": [
+      "モーター",
+      "回転アーム",
+      "LED",
+      "ヘイズ",
+      "光と音",
+      "没入型",
+      "フランス",
+      "オーストラリア"
+    ],
+    "thumbnail": "media/satellites-nonotak.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/01.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-03w_1600_c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/02.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-101w_1600_c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/03.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-105w_1600_c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/04.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-113w_67_1600_c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/05.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-122w_1600_c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/06.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-129w_1600_c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/07.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-135w_1600_c.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/satellites-nonotak/08.jpg",
+        "origin": "https://payload.cargocollective.com/1/5/186208/14499174/SATELLITES-137w_1600_c.jpg"
+      }
+    ],
+    "addedDate": "2026-12-16"
+  },
+  {
+    "id": "ball-chain-mirror-rozin",
+    "title": "Ball Chain Mirror（ボール・チェーン・ミラー）",
+    "artist": "Daniel Rozin（ダニエル・ローゼン）",
+    "year": 2025,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://bitforms.art/artwork/ball-chain-mirror",
+    "sourceSite": "bitforms gallery／The Museum of Art + Light（展覧会「Interference」）",
+    "summary": "長さ約46cm（18インチ）のスチール製ボールチェーン400本を縦に吊るし、それぞれを1台ずつ、計400個のモーターで動かす「機械仕掛けの鏡」。前に立つ人の姿をカメラが捉えると、カスタムソフトウェアが映像を400の画素に分解し、各チェーンの位置や状態を変えることで、金属の粒が光を受けてきらめく濃淡となって鑑賞者のシルエットが浮かび上がる。動くたびにチェーン同士が揺れて触れ合い、シャラシャラという金属音が像の生成に伴う。木材、ペグ、ゴミ、ポンポンなどの素材で「鏡」を作り続けてきたメカニカル・ミラーの第一人者ローゼンの新作で、高さ約2.1m（54×84×30インチ）、エディション5。2025年にニューヨークのbitformsがスタジオで公開し、2026年には米カンザス州のThe Museum of Art + Lightの個展「Interference: The Interactive Art of Daniel Rozin」で展示された。技術：モーター400個、スチールボールチェーン、カメラ、制御電子回路、コンピュータ、カスタムソフトウェア。",
+    "tags": [
+      "モーター",
+      "カメラ",
+      "画像処理",
+      "メカニカル・ミラー",
+      "インタラクティブ",
+      "アメリカ"
+    ],
+    "thumbnail": "media/ball-chain-mirror-rozin.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/ball-chain-mirror-rozin/01.jpg",
+        "origin": "https://www.bitforms.art/wp-content/uploads/2025/05/dr_ball_chain_mirror_1-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ball-chain-mirror-rozin/02.jpg",
+        "origin": "https://www.bitforms.art/wp-content/uploads/2025/05/dr_ball_chain_mirror_2-1024x767.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/ball-chain-mirror-rozin/03.jpg",
+        "origin": "https://www.bitforms.art/wp-content/uploads/2025/05/dr_ball_chain_mirror_3-1024x765.jpg"
+      }
+    ],
+    "addedDate": "2026-12-16"
+  },
+  {
+    "id": "moving-objects-1703-1750-pe-lang",
+    "title": "moving objects | nº 1703 - 1750（ムービング・オブジェクツ）",
+    "artist": "Pe Lang（ペ・ラン）",
+    "year": 2015,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://pelang.ch/works/moving-objects-1703-1750/index.html",
+    "sourceSite": "Pe Lang（作家公式）／Museum Haus Konstruktiv（展覧会「Quantum of Disorder」）",
+    "summary": "幅10m×高さ4mの宙に浮かぶ白い壁が、まるで呼吸するようにゆっくりと膨らみ、しぼむキネティック・インスタレーション。壁の正体は、水平に張られたワイヤーに無数に通された、くしゃくしゃの白い紙。左右のフレームに並んだアクチュエーターがワイヤーを引いたり緩めたりすることで、紙の帯が伸び縮みし、折り畳まれては広がって、表面に絶えず変化する陰影と襞を生み出す。紙が折れ、ほどける微かなざわめきが展示室を満たし、視覚と聴覚の両方で「秩序と無秩序のあいだ」の揺らぎを体験させる。磁石、鋼球、モーターなど、ありふれた部品を精密に組み合わせて物体の振る舞いを見せるスイスのキネティック・アーティスト、ペ・ランの代表的な大型作品で、チューリッヒのMuseum Haus Konstruktivの企画展「Quantum of Disorder」（2015、artists-in-labs program ICS/ZHdKとの協働）のために制作された。技術：アクチュエーター、ワイヤー（コード）、紙、自作電子回路、機械部品。",
+    "tags": [
+      "アクチュエーター",
+      "ワイヤー",
+      "紙",
+      "メカニカル",
+      "サウンド",
+      "ミニマル",
+      "スイス"
+    ],
+    "thumbnail": "media/moving-objects-1703-1750-pe-lang.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/moving-objects-1703-1750-pe-lang/01.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/01_moving_objects_n_1703_1750_1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/moving-objects-1703-1750-pe-lang/02.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/02_moving_objects_n_1703_1750_2.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/moving-objects-1703-1750-pe-lang/03.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/03_moving_objects_n_1703_1750_3.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/moving-objects-1703-1750-pe-lang/04.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/04_moving_objects_n_1703_1750_4.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/moving-objects-1703-1750-pe-lang/05.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/00_video.mp4"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/moving-objects-1703-1750-pe-lang/06.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/00_video.mp4"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/moving-objects-1703-1750-pe-lang/07.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/00_video.mp4"
+      },
+      {
+        "type": "video",
+        "src": "https://pelang.ch/works/moving-objects-1703-1750/00_video.mp4",
+        "poster": "media/candidates/moving-objects-1703-1750-pe-lang/05.jpg",
+        "origin": "https://pelang.ch/works/moving-objects-1703-1750/index.html"
+      }
+    ],
+    "addedDate": "2026-12-16"
   }
 ]
