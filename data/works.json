@@ -15164,5 +15164,309 @@
       }
     ],
     "addedDate": "2026-12-16"
+  },
+  {
+    "id": "extended-anatomy-giusy-amoroso",
+    "title": "Human, Otherwise: Extended Anatomy（ヒューマン、アザーワイズ：拡張された解剖学）",
+    "artist": "Giusy Amoroso（ジュージー・アモローゾ）／ロボットエンジニア：Andrew Muth",
+    "year": 2026,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.giusyamoroso.com/portfolio/human-otherwise-extended-anatomy-2026-commissioned-by-dubai-future-foundation",
+    "sourceSite": "Giusy Amoroso（作家サイト）／Emirates News Agency（WAM）",
+    "summary": "ガラスのヴィトリンに収められた金属フレームから、淡い色の人工の背骨が吊り下げられ、関節ごとにゆっくりと屈曲し、ねじれるロボティック・キネティック彫刻。椎骨状のパーツには細いピンクのチューブが絡みつき、医療器具や義肢、生命維持装置を思わせる。ロボットや人工装具が生物の機能をどのように補い、支え、拡張しうるのかを、生物の解剖構造と設計された機構の関係として問いかける作品で、隣には微小な合成物質と身体の関係を描いたデジタル彫刻・アニメーション『Under My Skin』（2025）が並ぶ。ロボットエンジニアのAndrew Muthと協働し、ドバイ未来財団（Dubai Future Foundation）の委嘱により、Dubai Future Week 2026の一環として開かれた初の「STARS」展「The Human Within」（2026年11月18〜21日、Emirates Towers／Museum of the Future）で発表。長期リサーチ・プロジェクト「Forme Evolutae phase III: Post-human」の一部。技術：ロボット機構（関節駆動）、チューブ、金属フレーム、ガラスヴィトリン。",
+    "tags": [
+      "ロボティクス",
+      "キネティック彫刻",
+      "アクチュエーター",
+      "ポストヒューマン",
+      "身体",
+      "UAE",
+      "イタリア"
+    ],
+    "thumbnail": "media/extended-anatomy-giusy-amoroso.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/extended-anatomy-giusy-amoroso/01.jpg",
+        "origin": "https://www.giusyamoroso.com/cdn-cgi/image/width=1600,quality=85,format=jpeg/https://cdn.giusyamoroso.com/L1000922_4a59ffee52.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/extended-anatomy-giusy-amoroso/02.jpg",
+        "origin": "https://www.giusyamoroso.com/cdn-cgi/image/width=1600,quality=85,format=jpeg/https://cdn.giusyamoroso.com/L1010154_7555b6f2c0.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/extended-anatomy-giusy-amoroso/03.jpg",
+        "origin": "https://www.giusyamoroso.com/cdn-cgi/image/width=1600,quality=85,format=jpeg/https://cdn.giusyamoroso.com/L1000875_e07823bb22.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/extended-anatomy-giusy-amoroso/04.jpg",
+        "origin": "https://www.giusyamoroso.com/cdn-cgi/image/width=1600,quality=85,format=jpeg/https://cdn.giusyamoroso.com/L1010117_9d10d92677.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/extended-anatomy-giusy-amoroso/05.jpg",
+        "origin": "https://www.giusyamoroso.com/cdn-cgi/image/width=1600,quality=85,format=jpeg/https://cdn.giusyamoroso.com/L1000918_3_ef95a40c37.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/extended-anatomy-giusy-amoroso/06.jpg",
+        "origin": "https://www.giusyamoroso.com/cdn-cgi/image/width=1600,quality=85,format=jpeg/https://cdn.giusyamoroso.com/L1000914_3281f6bfac.webp"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/extended-anatomy-giusy-amoroso/07.jpg",
+        "origin": "https://www.giusyamoroso.com/cdn-cgi/image/width=1600,quality=85,format=jpeg/https://cdn.giusyamoroso.com/IMG_6596_e7e1f79ef2.webp"
+      }
+    ],
+    "addedDate": "2026-12-17"
+  },
+  {
+    "id": "fluidum-petr-vacek",
+    "title": "Fluidum（フルイダム）",
+    "artist": "Petr Vacek（ペトル・ヴァツェク）／制作：PrusaLab（Prusa Research）",
+    "year": 2021,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://petrvacek.com/portfolio/fluidum",
+    "sourceSite": "Petr Vacek（作家サイト）／PrusaLab",
+    "summary": "85枚の六角形の鏡が壁面に並び、一枚一枚がロボット制御で傾き、前後にせり出して、水面のように波打つキネティック・ミラー彫刻。来場者が近づくと鏡面にさざ波が走り、映り込んだ自分の姿は数十の断片に砕けては組み直され、鏡とも水たまりともつかない揺らぐ像になる。各モジュールは3Dプリントのシャーシに、レーザーカットのアルミ製モーター駆動アーム3本で鏡を支える改良型スチュワート・プラットフォームを組み込んだもので、左右・前後の傾きと手前への伸び出しの3自由度を持ち、自作の電子回路で制御される。1モジュールあたり60点以上の部品を85台分組み上げた。人が初めて水面に自分を映した瞬間に思いを馳せ、スクリーンと通知に満ちた現在に「自分は何者か」という静かな問いを投げかける。プラハの建築家・デザイナーが、Adam Ciglerと制作した平面の鏡の壁『Reflexe』（2019年、Signal Festival）を発展させ、3DプリンターメーカーPrusa Research／PrusaLabと協働して、ドバイ万博（Expo 2020 Dubai）チェコ館のために制作。会期中1日12時間稼働した。",
+    "tags": [
+      "モーター",
+      "スチュワート・プラットフォーム",
+      "鏡",
+      "3Dプリント",
+      "インタラクティブ",
+      "チェコ"
+    ],
+    "thumbnail": "media/fluidum-petr-vacek.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/01.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum02-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/02.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum06-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/03.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum10.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/04.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum04-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/05.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum11.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/06.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum05-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/07.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum08-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/fluidum-petr-vacek/08.jpg",
+        "origin": "https://petrvacek.com/wp-content/uploads/2023/09/Fluidum07-scaled.jpg"
+      }
+    ],
+    "addedDate": "2026-12-17"
+  },
+  {
+    "id": "pendulum-casav-joachim-sauter",
+    "title": "Pendulum_CasaV（ペンデュラム・カサV）",
+    "artist": "Joachim Sauter（ヨアヒム・ザウター）／ART+COM Studios",
+    "year": 2016,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "http://www.joachimsauter.com/en/work/casav.html",
+    "sourceSite": "Joachim Sauter（作家サイト）／designwanted",
+    "summary": "メキシコシティの美術コレクター邸の吹き抜けに吊られた、銅メッキの円形ミラー20枚によるキネティック彫刻。各ディスクは2本のワイヤーで吊る二本吊り（バイファイラー）方式で、それぞれ2台のモーターがワイヤーを独立に巻き上げることで、水平・垂直の両方向に動く。コンピュテーショナル・デザインで作られた5種類の振付と6つの静止構成を持ち、ディスク同士が寄り集まって密な形を作ったかと思えば、空間いっぱいに散らばり、互いを追いかけたり自律的に漂ったりと、静かで調和的な動きから速く混沌とした動きまで表情を変える。銅色の鏡面は見る位置ごとに建築や室内の美術作品を映し込み、夜には指向性の照明が反射と影の戯れを加える。20世紀前衛のキネティック・アートに着想しつつ、21世紀の計算的デザインの言語で語る作品。ベルリンのART+COM Studios創設者で、『Kinetic Rain』でも知られるメディアアーティスト、ヨアヒム・ザウター（1959–2021）が2016年に制作。",
+    "tags": [
+      "モーター",
+      "ワイヤー",
+      "鏡",
+      "振付",
+      "コンピュテーショナルデザイン",
+      "ドイツ",
+      "メキシコ"
+    ],
+    "thumbnail": "media/pendulum-casav-joachim-sauter.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/pendulum-casav-joachim-sauter/01.jpg",
+        "origin": "https://designwanted.com/wp-content/uploads/2022/02/ARTCOM-Pendulum_CasaV-1-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/pendulum-casav-joachim-sauter/02.jpg",
+        "origin": "https://web.archive.org/web/2022id_/http://www.joachimsauter.com/img/big1038.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/pendulum-casav-joachim-sauter/03.jpg",
+        "origin": "https://designwanted.com/wp-content/uploads/2022/02/ARTCOM-Pendulum_CasaV-3-scaled-1-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/pendulum-casav-joachim-sauter/04.jpg",
+        "origin": "https://web.archive.org/web/2022id_/http://www.joachimsauter.com/img/big1039.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/pendulum-casav-joachim-sauter/05.jpg",
+        "origin": "https://web.archive.org/web/2022id_/http://www.joachimsauter.com/img/big1040.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/pendulum-casav-joachim-sauter/06.jpg",
+        "origin": "https://web.archive.org/web/2022id_/http://www.joachimsauter.com/img/big1041.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/pendulum-casav-joachim-sauter/07.jpg",
+        "origin": "https://web.archive.org/web/2022id_/http://www.joachimsauter.com/img/big1037.jpg"
+      },
+      {
+        "type": "video",
+        "src": "http://joachimsauter.com/img/big1034.mp4",
+        "poster": "media/candidates/pendulum-casav-joachim-sauter/03.jpg",
+        "origin": "http://www.joachimsauter.com/en/work/casav.html"
+      }
+    ],
+    "addedDate": "2026-12-17"
+  },
+  {
+    "id": "crown-shyness-edson-pavoni",
+    "title": "Crown Shyness（クラウン・シャイネス）",
+    "artist": "Edson Pavoni（エドソン・パヴォーニ）／ソフトウェア・モーション：Dimitre Lima",
+    "year": 2022,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://edsonpavoni.art/en/crown-shyness",
+    "sourceSite": "Edson Pavoni（作家サイト）",
+    "summary": "ブラジル南部の保護林に吹く風を衛星データからリアルタイムで取得し、長さ10mのパネルに並んだ約160個の紙の彫刻の動きへと翻訳するキネティック・インスタレーション。クラフト紙を折って作られた幾何学的なユニットが、遠く離れた森の梢の揺れに合わせてそよぎ、ざわめき、テクノロジーを介して「遠い森とつながる」感覚を生む。タイトルは、隣り合う樹木の樹冠が互いに触れないよう隙間を空けて育つ現象「樹冠の遠慮（クラウン・シャイネス）」に由来。紙の彫刻は、サンパウロ・ビエンナーレ館で開かれたイベント「INOVA Klabin」で500人以上の参加者が3人1組になって1日で組み上げた。ブラジル最大の製紙会社Klabinの委嘱作品で、同社のクラフト紙と金属、自作の計測・制御機器を組み合わせ、ソフトウェアと動きはDimitre Lima、電子回路はRodrigo Echerが担当。サンパウロを拠点に、テクノロジーで未来のポジティブなイメージを描くアーティストの作品。",
+    "tags": [
+      "モーター",
+      "リアルタイムデータ",
+      "風",
+      "紙",
+      "参加型",
+      "ブラジル"
+    ],
+    "thumbnail": "media/crown-shyness-edson-pavoni.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/crown-shyness-edson-pavoni/01.jpg",
+        "origin": "https://edsonpavoni.art/assets/pages/crown-shyness/07.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/crown-shyness-edson-pavoni/02.jpg",
+        "origin": "https://edsonpavoni.art/assets/pages/crown-shyness/06.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/crown-shyness-edson-pavoni/03.jpg",
+        "origin": "https://edsonpavoni.art/assets/pages/crown-shyness/09.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/crown-shyness-edson-pavoni/04.jpg",
+        "origin": "https://edsonpavoni.art/assets/pages/crown-shyness/08.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/crown-shyness-edson-pavoni/05.jpg",
+        "origin": "https://edsonpavoni.art/assets/pages/crown-shyness/03.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/crown-shyness-edson-pavoni/06.jpg",
+        "origin": "https://edsonpavoni.art/assets/pages/crown-shyness/04.jpg"
+      },
+      {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/oQosF_UP0u8",
+        "poster": "media/candidates/crown-shyness-edson-pavoni/01.jpg",
+        "origin": "https://edsonpavoni.art/en/crown-shyness"
+      }
+    ],
+    "addedDate": "2026-12-17"
+  },
+  {
+    "id": "perplex-jiri-suchanek",
+    "title": "Perplex（パープレックス）",
+    "artist": "Jiří Suchánek（イジー・スハーネク）",
+    "year": 2018,
+    "category": "installation",
+    "source": "web",
+    "sourceUrl": "https://www.jiri-suchanek.net/en/project/perplex/",
+    "sourceSite": "Jiří Suchánek（作家サイト）",
+    "summary": "三脚に載った3基の真鍮製パラボラ（放物面鏡）がステッピングモーターでゆっくり回転し、内蔵スピーカーの音とLED・レーザーの光を反射して、展示室の中を音と光の帯が巡っていくロボティック・サウンド／ライト・インスタレーション。各オブジェクトは本体内のARMマイコンで独立に制御され、オン／オフのタイミングや回転速度は「ランダム」に生成されるため、3体の（不）調和は時間とともに予測しきれないアルゴリズム的な変化を見せる。ステッピングモーターの機械音に、サイン波・ノコギリ波・ホワイトノイズなどの合成音が重なり、回転するパラボラによって空間に散らばる。形は、第二次大戦前に英国南岸に建設され、レーダーの発明で廃れた「音響ミラー（敵機の接近を音で探知する装置）」を参照しており、軍事技術を空間音響の研究とサウンドアートの文脈で蘇らせ、技術の役割と目的の変遷を問う。人間の操作を介さない非インタラクティブな自律的作曲。チェコ・ブルノのTIC galleryで2018年に発表。",
+    "tags": [
+      "ステッピングモーター",
+      "マイコン",
+      "LED",
+      "レーザー",
+      "サウンドアート",
+      "チェコ"
+    ],
+    "thumbnail": "media/perplex-jiri-suchanek.jpg",
+    "candidates": [
+      {
+        "type": "image",
+        "src": "media/candidates/perplex-jiri-suchanek/01.jpg",
+        "origin": "https://www.jiri-suchanek.net/wp-content/uploads/2018/11/PERPLEX026.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/perplex-jiri-suchanek/02.jpg",
+        "origin": "https://www.jiri-suchanek.net/wp-content/uploads/2018/11/PERPLEX027.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/perplex-jiri-suchanek/03.jpg",
+        "origin": "https://www.jiri-suchanek.net/wp-content/uploads/2018/11/PERPLEX024.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/perplex-jiri-suchanek/04.jpg",
+        "origin": "https://www.jiri-suchanek.net/wp-content/uploads/2018/11/PERPLEX020-1.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/perplex-jiri-suchanek/05.jpg",
+        "origin": "https://www.jiri-suchanek.net/wp-content/uploads/2018/11/PERPLEX021.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/perplex-jiri-suchanek/06.jpg",
+        "origin": "https://www.jiri-suchanek.net/wp-content/uploads/2018/11/PERPLEX022.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/candidates/perplex-jiri-suchanek/07.jpg",
+        "origin": "https://www.jiri-suchanek.net/wp-content/uploads/2018/11/PERPLEX019.jpg"
+      }
+    ],
+    "addedDate": "2026-12-17"
   }
 ]
